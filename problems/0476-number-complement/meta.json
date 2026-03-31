@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": 476,
+  "slug": "number-complement",
+  "title": "Number Complement",
+  "url": "https://leetcode.com/problems/number-complement/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Bit Manipulation",
+      "slug": "bit-manipulation"
+    }
+  ],
+  "acceptance": 70.7,
+  "submissions": [
+    {
+      "id": 1964892185,
+      "solvedAt": "2026-03-31T13:44:48Z",
+      "day": "2026-03-31",
+      "lang": "cpp",
+      "langName": "C++",
+      "runtime": "0 ms",
+      "runtimeMs": 0,
+      "runtimeBeats": 100,
+      "memory": "7.9 MB",
+      "memoryBytes": 7852000,
+      "memoryBeats": 50.331100000000006,
+      "file": "solutions/2026-03-31-1964892185.cpp"
+    }
+  ]
+}
