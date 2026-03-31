@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": 191,
+  "slug": "number-of-1-bits",
+  "title": "Number of 1 Bits",
+  "url": "https://leetcode.com/problems/number-of-1-bits/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Divide and Conquer",
+      "slug": "divide-and-conquer"
+    },
+    {
+      "name": "Bit Manipulation",
+      "slug": "bit-manipulation"
+    }
+  ],
+  "acceptance": 78,
+  "submissions": [
+    {
+      "id": 1964867293,
+      "solvedAt": "2026-03-31T13:17:33Z",
+      "day": "2026-03-31",
+      "lang": "cpp",
+      "langName": "C++",
+      "runtime": "0 ms",
+      "runtimeMs": 0,
+      "runtimeBeats": 100,
+      "memory": "8.2 MB",
+      "memoryBytes": 8200000,
+      "memoryBeats": 67.1039,
+      "file": "solutions/2026-03-31-1964867293.cpp"
+    }
+  ]
+}
