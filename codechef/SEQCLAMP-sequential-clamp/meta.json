@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "SEQCLAMP",
+  "contest": "START229B",
+  "slug": "sequential-clamp",
+  "title": "Sequential Clamp",
+  "url": "https://www.codechef.com/problems/SEQCLAMP",
+  "rating": 935,
+  "topics": [
+    {
+      "name": "cakewalk",
+      "slug": "cakewalk"
+    },
+    {
+      "name": "start229",
+      "slug": "start229"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1247708832,
+    "solvedAt": "2026-03-11T15:59:34Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.6M",
+    "memoryBytes": 3774874
+  },
+  "solves": [
+    {
+      "id": 1247708832,
+      "solvedAt": "2026-03-11T15:59:00Z"
+    }
+  ]
+}

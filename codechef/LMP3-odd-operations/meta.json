@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "LMP3",
+  "contest": "START221C",
+  "slug": "odd-operations",
+  "title": "Odd Operations",
+  "url": "https://www.codechef.com/problems/LMP3",
+  "rating": 1409,
+  "topics": [
+    {
+      "name": "simple",
+      "slug": "simple"
+    },
+    {
+      "name": "start221",
+      "slug": "start221"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1225598287,
+    "solvedAt": "2026-01-14T15:10:32Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.22 s",
+    "runtimeMs": 220,
+    "memory": "3.5M",
+    "memoryBytes": 3670016
+  },
+  "solves": [
+    {
+      "id": 1225598287,
+      "solvedAt": "2026-01-14T15:10:00Z"
+    }
+  ]
+}

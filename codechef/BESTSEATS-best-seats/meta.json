@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "BESTSEATS",
+  "contest": "START216D",
+  "slug": "best-seats",
+  "title": "Best Seats",
+  "url": "https://www.codechef.com/problems/BESTSEATS",
+  "rating": 848,
+  "topics": [
+    {
+      "name": "cakewalk",
+      "slug": "cakewalk"
+    },
+    {
+      "name": "start216",
+      "slug": "start216"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1217075243,
+    "solvedAt": "2025-12-10T14:39:38Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.6M",
+    "memoryBytes": 3774874
+  },
+  "solves": [
+    {
+      "id": 1217075243,
+      "solvedAt": "2025-12-10T14:39:00Z"
+    }
+  ]
+}

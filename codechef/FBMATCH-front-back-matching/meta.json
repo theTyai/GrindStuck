@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "FBMATCH",
+  "contest": "START220C",
+  "slug": "front-back-matching",
+  "title": "Front-Back Matching",
+  "url": "https://www.codechef.com/problems/FBMATCH",
+  "rating": 632,
+  "topics": [
+    {
+      "name": "cakewalk",
+      "slug": "cakewalk"
+    },
+    {
+      "name": "start220",
+      "slug": "start220"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1224199822,
+    "solvedAt": "2026-01-07T14:32:47Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.5M",
+    "memoryBytes": 3670016
+  },
+  "solves": [
+    {
+      "id": 1224199822,
+      "solvedAt": "2026-01-07T14:32:00Z"
+    }
+  ]
+}

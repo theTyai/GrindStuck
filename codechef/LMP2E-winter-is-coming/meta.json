@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "LMP2E",
+  "contest": "START221C",
+  "slug": "winter-is-coming",
+  "title": "Winter is Coming",
+  "url": "https://www.codechef.com/problems/LMP2E",
+  "rating": 723,
+  "topics": [
+    {
+      "name": "cakewalk",
+      "slug": "cakewalk"
+    },
+    {
+      "name": "start221",
+      "slug": "start221"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1225539150,
+    "solvedAt": "2026-01-14T14:35:30Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.02 s",
+    "runtimeMs": 20,
+    "memory": "3.5M",
+    "memoryBytes": 3670016
+  },
+  "solves": [
+    {
+      "id": 1225539150,
+      "solvedAt": "2026-01-14T14:35:00Z"
+    }
+  ]
+}

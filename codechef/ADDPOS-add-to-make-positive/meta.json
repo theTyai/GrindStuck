@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "ADDPOS",
+  "contest": "START217C",
+  "slug": "add-to-make-positive",
+  "title": "Add to make Positive",
+  "url": "https://www.codechef.com/problems/ADDPOS",
+  "rating": 719,
+  "topics": [
+    {
+      "name": "cakewalk",
+      "slug": "cakewalk"
+    },
+    {
+      "name": "start217",
+      "slug": "start217"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1219220864,
+    "solvedAt": "2025-12-17T15:00:51Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.6M",
+    "memoryBytes": 3774874
+  },
+  "solves": [
+    {
+      "id": 1219219282,
+      "solvedAt": "2025-12-17T15:00:00Z"
+    },
+    {
+      "id": 1219220864,
+      "solvedAt": "2025-12-17T15:00:00Z"
+    }
+  ]
+}

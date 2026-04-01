@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "MINSAME",
+  "contest": "START216D",
+  "slug": "minimum-same-difference",
+  "title": "Minimum Same Difference",
+  "url": "https://www.codechef.com/problems/MINSAME",
+  "rating": 1993,
+  "topics": [
+    {
+      "name": "binary-exponentation",
+      "slug": "binary-exponentation"
+    },
+    {
+      "name": "combinatorics",
+      "slug": "combinatorics"
+    },
+    {
+      "name": "easy",
+      "slug": "easy"
+    },
+    {
+      "name": "start216",
+      "slug": "start216"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1217120094,
+    "solvedAt": "2025-12-10T15:05:19Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.03 s",
+    "runtimeMs": 30,
+    "memory": "6.1M",
+    "memoryBytes": 6396314
+  },
+  "solves": [
+    {
+      "id": 1217119106,
+      "solvedAt": "2025-12-10T15:04:00Z"
+    },
+    {
+      "id": 1217120094,
+      "solvedAt": "2025-12-10T15:05:00Z"
+    }
+  ]
+}

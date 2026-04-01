@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "SUBAADDB",
+  "contest": "START226B",
+  "slug": "sub-a-add-b",
+  "title": "Sub A Add B",
+  "url": "https://www.codechef.com/problems/SUBAADDB",
+  "rating": 817,
+  "topics": [
+    {
+      "name": "cakewalk",
+      "slug": "cakewalk"
+    },
+    {
+      "name": "start226",
+      "slug": "start226"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1237526886,
+    "solvedAt": "2026-02-18T14:46:04Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.5M",
+    "memoryBytes": 3670016
+  },
+  "solves": [
+    {
+      "id": 1237499064,
+      "solvedAt": "2026-02-18T14:40:00Z"
+    },
+    {
+      "id": 1237506601,
+      "solvedAt": "2026-02-18T14:41:00Z"
+    },
+    {
+      "id": 1237526886,
+      "solvedAt": "2026-02-18T14:46:00Z"
+    }
+  ]
+}

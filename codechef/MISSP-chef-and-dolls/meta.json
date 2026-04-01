@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "MISSP",
+  "contest": "PRACTICE",
+  "slug": "chef-and-dolls",
+  "title": "Chef and Dolls",
+  "url": "https://www.codechef.com/problems/MISSP",
+  "rating": 1300,
+  "topics": [
+    {
+      "name": "Frequency Arrays",
+      "slug": "frequency-arrays"
+    },
+    {
+      "name": "Divisibility",
+      "slug": "divisibility"
+    },
+    {
+      "name": "Data Structures",
+      "slug": "data-structures"
+    },
+    {
+      "name": "Arrays",
+      "slug": "arrays"
+    },
+    {
+      "name": "Mathematics",
+      "slug": "mathematics"
+    },
+    {
+      "name": "Modular Arithmetic",
+      "slug": "modular-arithmetic"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1216714077,
+    "solvedAt": "2025-12-09T13:21:45Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.01 s",
+    "runtimeMs": 10,
+    "memory": "3.5M",
+    "memoryBytes": 3670016
+  },
+  "solves": [
+    {
+      "id": 1216714077,
+      "solvedAt": "2025-12-09T13:21:00Z"
+    }
+  ]
+}

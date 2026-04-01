@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "DIET",
+  "contest": "PRACTICE",
+  "slug": "chef-diet",
+  "title": "Chef Diet",
+  "url": "https://www.codechef.com/problems/DIET",
+  "rating": 1025,
+  "topics": [
+    {
+      "name": "Implementation",
+      "slug": "implementation"
+    },
+    {
+      "name": "Algorithms",
+      "slug": "algorithms"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1216798113,
+    "solvedAt": "2025-12-09T17:46:03Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.3M",
+    "memoryBytes": 3460301
+  },
+  "solves": [
+    {
+      "id": 1216798113,
+      "solvedAt": "2025-12-09T17:46:00Z"
+    }
+  ]
+}

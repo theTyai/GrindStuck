@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "EZSPEAK",
+  "contest": "PRACTICE",
+  "slug": "easy-pronunciation",
+  "title": "Easy Pronunciation",
+  "url": "https://www.codechef.com/problems/EZSPEAK",
+  "rating": 1000,
+  "topics": [
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Loops",
+      "slug": "loops"
+    },
+    {
+      "name": "Data Structures",
+      "slug": "data-structures"
+    },
+    {
+      "name": "Basic Programming Concepts",
+      "slug": "basic-programming-concepts"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1216653744,
+    "solvedAt": "2025-12-09T10:16:33Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.6M",
+    "memoryBytes": 3774874
+  },
+  "solves": [
+    {
+      "id": 1216653744,
+      "solvedAt": "2025-12-09T10:16:00Z"
+    }
+  ]
+}

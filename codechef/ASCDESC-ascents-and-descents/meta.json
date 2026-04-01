@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "ASCDESC",
+  "contest": "START222C",
+  "slug": "ascents-and-descents",
+  "title": "Ascents and Descents",
+  "url": "https://www.codechef.com/problems/ASCDESC",
+  "rating": 2187,
+  "topics": [
+    {
+      "name": "easy",
+      "slug": "easy"
+    },
+    {
+      "name": "start222",
+      "slug": "start222"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1227069536,
+    "solvedAt": "2026-01-21T15:27:41Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.7M",
+    "memoryBytes": 3879731
+  },
+  "solves": [
+    {
+      "id": 1227069536,
+      "solvedAt": "2026-01-21T15:27:00Z"
+    }
+  ]
+}

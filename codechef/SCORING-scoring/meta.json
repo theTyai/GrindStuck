@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "SCORING",
+  "contest": "START216D",
+  "slug": "scoring",
+  "title": "Scoring",
+  "url": "https://www.codechef.com/problems/SCORING",
+  "rating": 569,
+  "topics": [
+    {
+      "name": "cakewalk",
+      "slug": "cakewalk"
+    },
+    {
+      "name": "start216",
+      "slug": "start216"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1217067262,
+    "solvedAt": "2025-12-10T14:36:12Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.5M",
+    "memoryBytes": 3670016
+  },
+  "solves": [
+    {
+      "id": 1217067262,
+      "solvedAt": "2025-12-10T14:36:00Z"
+    }
+  ]
+}

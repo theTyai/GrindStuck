@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "SORTPREF",
+  "contest": "START222C",
+  "slug": "sorting-prefixes",
+  "title": "Sorting Prefixes",
+  "url": "https://www.codechef.com/problems/SORTPREF",
+  "rating": 1291,
+  "topics": [
+    {
+      "name": "simple",
+      "slug": "simple"
+    },
+    {
+      "name": "start222",
+      "slug": "start222"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1227015176,
+    "solvedAt": "2026-01-21T14:59:26Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.6M",
+    "memoryBytes": 3774874
+  },
+  "solves": [
+    {
+      "id": 1227015176,
+      "solvedAt": "2026-01-21T14:59:00Z"
+    }
+  ]
+}

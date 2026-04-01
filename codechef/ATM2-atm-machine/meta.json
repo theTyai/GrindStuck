@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "ATM2",
+  "contest": "PRACTICE",
+  "slug": "atm-machine",
+  "title": "ATM Machine",
+  "url": "https://www.codechef.com/problems/ATM2",
+  "rating": 1001,
+  "topics": [
+    {
+      "name": "Implementation",
+      "slug": "implementation"
+    },
+    {
+      "name": "Algorithms",
+      "slug": "algorithms"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1216658929,
+    "solvedAt": "2025-12-09T10:35:03Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.5M",
+    "memoryBytes": 3670016
+  },
+  "solves": [
+    {
+      "id": 1216658929,
+      "solvedAt": "2025-12-09T10:35:00Z"
+    }
+  ]
+}

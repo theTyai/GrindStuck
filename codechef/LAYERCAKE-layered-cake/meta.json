@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "LAYERCAKE",
+  "contest": "START222C",
+  "slug": "layered-cake",
+  "title": "Layered Cake",
+  "url": "https://www.codechef.com/problems/LAYERCAKE",
+  "rating": 875,
+  "topics": [
+    {
+      "name": "cakewalk",
+      "slug": "cakewalk"
+    },
+    {
+      "name": "start222",
+      "slug": "start222"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1226966260,
+    "solvedAt": "2026-01-21T14:41:14Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.5M",
+    "memoryBytes": 3670016
+  },
+  "solves": [
+    {
+      "id": 1226966260,
+      "solvedAt": "2026-01-21T14:41:00Z"
+    }
+  ]
+}

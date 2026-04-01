@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "ENTERTAIN",
+  "contest": "START216D",
+  "slug": "entertainments",
+  "title": "Entertainments",
+  "url": "https://www.codechef.com/problems/ENTERTAIN",
+  "rating": 200,
+  "topics": [
+    {
+      "name": "cakewalk",
+      "slug": "cakewalk"
+    },
+    {
+      "name": "start216",
+      "slug": "start216"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1217055677,
+    "solvedAt": "2025-12-10T14:31:08Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.5M",
+    "memoryBytes": 3670016
+  },
+  "solves": [
+    {
+      "id": 1217055677,
+      "solvedAt": "2025-12-10T14:31:00Z"
+    }
+  ]
+}

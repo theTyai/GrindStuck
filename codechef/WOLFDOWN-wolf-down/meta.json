@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "WOLFDOWN",
+  "contest": "PRACTICE",
+  "slug": "wolf-down",
+  "title": "Wolf Down",
+  "url": "https://www.codechef.com/problems/WOLFDOWN",
+  "rating": 1022,
+  "topics": [
+    {
+      "name": "cakewalk",
+      "slug": "cakewalk"
+    },
+    {
+      "name": "start211",
+      "slug": "start211"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1225497021,
+    "solvedAt": "2026-01-14T10:17:26Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.5M",
+    "memoryBytes": 3670016
+  },
+  "solves": [
+    {
+      "id": 1225497021,
+      "solvedAt": "2026-01-14T10:17:00Z"
+    }
+  ]
+}

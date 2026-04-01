@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "ASM120",
+  "contest": "PRACTICE",
+  "slug": "sub-or-swp",
+  "title": "Sub or Swp",
+  "url": "https://www.codechef.com/problems/ASM120",
+  "rating": 1021,
+  "topics": [
+    {
+      "name": "Basic Math",
+      "slug": "basic-math"
+    },
+    {
+      "name": "Mathematics",
+      "slug": "mathematics"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1216728029,
+    "solvedAt": "2025-12-09T14:07:51Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.26 s",
+    "runtimeMs": 260,
+    "memory": "3.5M",
+    "memoryBytes": 3670016
+  },
+  "solves": [
+    {
+      "id": 1216728029,
+      "solvedAt": "2025-12-09T14:07:00Z"
+    }
+  ]
+}

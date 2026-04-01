@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "ADD13",
+  "contest": "START217C",
+  "slug": "add-1-or-3",
+  "title": "Add 1 or 3",
+  "url": "https://www.codechef.com/problems/ADD13",
+  "rating": 1003,
+  "topics": [
+    {
+      "name": "cakewalk",
+      "slug": "cakewalk"
+    },
+    {
+      "name": "start217",
+      "slug": "start217"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1219253208,
+    "solvedAt": "2025-12-17T15:20:23Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.5M",
+    "memoryBytes": 3670016
+  },
+  "solves": [
+    {
+      "id": 1219253208,
+      "solvedAt": "2025-12-17T15:20:00Z"
+    }
+  ]
+}

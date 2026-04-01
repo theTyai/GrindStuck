@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "LMP2",
+  "contest": "START221C",
+  "slug": "odd-string",
+  "title": "Odd String",
+  "url": "https://www.codechef.com/problems/LMP2",
+  "rating": 1074,
+  "topics": [
+    {
+      "name": "cakewalk",
+      "slug": "cakewalk"
+    },
+    {
+      "name": "start221",
+      "slug": "start221"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1225554796,
+    "solvedAt": "2026-01-14T14:43:09Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.6M",
+    "memoryBytes": 3774874
+  },
+  "solves": [
+    {
+      "id": 1225554796,
+      "solvedAt": "2026-01-14T14:43:00Z"
+    }
+  ]
+}

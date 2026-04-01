@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "CODETOWN",
+  "contest": "PRACTICE",
+  "slug": "reach-codetown",
+  "title": "Reach Codetown",
+  "url": "https://www.codechef.com/problems/CODETOWN",
+  "rating": 1022,
+  "topics": [
+    {
+      "name": "start111",
+      "slug": "start111"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1216726370,
+    "solvedAt": "2025-12-09T14:01:55Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.01 s",
+    "runtimeMs": 10,
+    "memory": "3.5M",
+    "memoryBytes": 3670016
+  },
+  "solves": [
+    {
+      "id": 1216726370,
+      "solvedAt": "2025-12-09T14:01:00Z"
+    }
+  ]
+}

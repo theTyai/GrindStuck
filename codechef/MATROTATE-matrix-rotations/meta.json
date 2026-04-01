@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "MATROTATE",
+  "contest": "DSAMONDAY16",
+  "slug": "matrix-rotations",
+  "title": "Matrix Rotations",
+  "url": "https://www.codechef.com/problems/MATROTATE",
+  "rating": 1150,
+  "topics": [],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1218582279,
+    "solvedAt": "2025-12-15T13:46:48Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.6M",
+    "memoryBytes": 3774874
+  },
+  "solves": [
+    {
+      "id": 1218582279,
+      "solvedAt": "2025-12-15T13:46:00Z"
+    }
+  ]
+}

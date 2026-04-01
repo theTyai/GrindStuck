@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "CS2023_STK",
+  "contest": "PRACTICE",
+  "slug": "codechef-streak",
+  "title": "CodeChef Streak",
+  "url": "https://www.codechef.com/problems/CS2023_STK",
+  "rating": 1009,
+  "topics": [
+    {
+      "name": "Loops",
+      "slug": "loops"
+    },
+    {
+      "name": "Implementation",
+      "slug": "implementation"
+    },
+    {
+      "name": "Basic Programming Concepts",
+      "slug": "basic-programming-concepts"
+    },
+    {
+      "name": "Algorithms",
+      "slug": "algorithms"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1220832274,
+    "solvedAt": "2025-12-23T19:44:04Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.23 s",
+    "runtimeMs": 230,
+    "memory": "3.9M",
+    "memoryBytes": 4089446
+  },
+  "solves": [
+    {
+      "id": 1220832274,
+      "solvedAt": "2025-12-23T19:44:00Z"
+    }
+  ]
+}

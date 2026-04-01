@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "CAKEBAKE7",
+  "contest": "START219C",
+  "slug": "cake-baking",
+  "title": "Cake Baking",
+  "url": "https://www.codechef.com/problems/CAKEBAKE7",
+  "rating": 339,
+  "topics": [
+    {
+      "name": "cakewalk",
+      "slug": "cakewalk"
+    },
+    {
+      "name": "start219",
+      "slug": "start219"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1222709335,
+    "solvedAt": "2025-12-31T16:02:28Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.5M",
+    "memoryBytes": 3670016
+  },
+  "solves": [
+    {
+      "id": 1222709335,
+      "solvedAt": "2025-12-31T16:02:00Z"
+    }
+  ]
+}

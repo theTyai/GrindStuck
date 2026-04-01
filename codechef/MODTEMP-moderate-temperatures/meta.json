@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "MODTEMP",
+  "contest": "START232C",
+  "slug": "moderate-temperatures",
+  "title": "Moderate Temperatures",
+  "url": "https://www.codechef.com/problems/MODTEMP",
+  "rating": 597,
+  "topics": [
+    {
+      "name": "cakewalk",
+      "slug": "cakewalk"
+    },
+    {
+      "name": "start232",
+      "slug": "start232"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1255423674,
+    "solvedAt": "2026-04-01T14:33:22Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.6M",
+    "memoryBytes": 3774874
+  },
+  "solves": [
+    {
+      "id": 1255423674,
+      "solvedAt": "2026-04-01T14:33:00Z"
+    }
+  ]
+}

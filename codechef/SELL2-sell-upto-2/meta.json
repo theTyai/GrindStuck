@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "SELL2",
+  "contest": "START222C",
+  "slug": "sell-upto-2",
+  "title": "Sell Upto 2",
+  "url": "https://www.codechef.com/problems/SELL2",
+  "rating": 1560,
+  "topics": [
+    {
+      "name": "simple",
+      "slug": "simple"
+    },
+    {
+      "name": "start222",
+      "slug": "start222"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1227035614,
+    "solvedAt": "2026-01-21T15:08:49Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.5M",
+    "memoryBytes": 3670016
+  },
+  "solves": [
+    {
+      "id": 1227035614,
+      "solvedAt": "2026-01-21T15:08:00Z"
+    }
+  ]
+}

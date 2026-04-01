@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "SUM0",
+  "contest": "PRACTICE",
+  "slug": "sum-to-0",
+  "title": "Sum to 0",
+  "url": "https://www.codechef.com/problems/SUM0",
+  "rating": 1023,
+  "topics": [
+    {
+      "name": "cakewalk",
+      "slug": "cakewalk"
+    },
+    {
+      "name": "start184",
+      "slug": "start184"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1216733026,
+    "solvedAt": "2025-12-09T14:25:31Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.5M",
+    "memoryBytes": 3670016
+  },
+  "solves": [
+    {
+      "id": 1216733026,
+      "solvedAt": "2025-12-09T14:25:00Z"
+    }
+  ]
+}

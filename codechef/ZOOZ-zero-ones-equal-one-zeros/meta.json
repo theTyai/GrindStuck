@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "ZOOZ",
+  "contest": "PRACTICE",
+  "slug": "zero-ones-equal-one-zeros",
+  "title": "Zero Ones Equal One Zeros",
+  "url": "https://www.codechef.com/problems/ZOOZ",
+  "rating": 1009,
+  "topics": [
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "ad-hoc",
+      "slug": "ad-hoc"
+    },
+    {
+      "name": "Data Structures",
+      "slug": "data-structures"
+    },
+    {
+      "name": "Algorithms",
+      "slug": "algorithms"
+    },
+    {
+      "name": "Constructive",
+      "slug": "constructive"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1216663166,
+    "solvedAt": "2025-12-09T10:57:08Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.5M",
+    "memoryBytes": 3670016
+  },
+  "solves": [
+    {
+      "id": 1216663166,
+      "solvedAt": "2025-12-09T10:57:00Z"
+    }
+  ]
+}

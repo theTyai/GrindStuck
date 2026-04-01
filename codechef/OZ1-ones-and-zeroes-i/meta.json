@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "OZ1",
+  "contest": "START219C",
+  "slug": "ones-and-zeroes-i",
+  "title": "Ones and Zeroes I",
+  "url": "https://www.codechef.com/problems/OZ1",
+  "rating": 1323,
+  "topics": [
+    {
+      "name": "cakewalk",
+      "slug": "cakewalk"
+    },
+    {
+      "name": "start219",
+      "slug": "start219"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1222639489,
+    "solvedAt": "2025-12-31T14:46:50Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.02 s",
+    "runtimeMs": 20,
+    "memory": "3.7M",
+    "memoryBytes": 3879731
+  },
+  "solves": [
+    {
+      "id": 1222639489,
+      "solvedAt": "2025-12-31T14:46:00Z"
+    }
+  ]
+}

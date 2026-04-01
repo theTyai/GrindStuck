@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "NEWOP",
+  "contest": "START219C",
+  "slug": "new-operation",
+  "title": "New Operation",
+  "url": "https://www.codechef.com/problems/NEWOP",
+  "rating": 1276,
+  "topics": [
+    {
+      "name": "simple",
+      "slug": "simple"
+    },
+    {
+      "name": "start219",
+      "slug": "start219"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1222658705,
+    "solvedAt": "2025-12-31T15:01:49Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.6M",
+    "memoryBytes": 3774874
+  },
+  "solves": [
+    {
+      "id": 1222658705,
+      "solvedAt": "2025-12-31T15:01:00Z"
+    }
+  ]
+}

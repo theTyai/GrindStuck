@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "UPPATH",
+  "contest": "START220C",
+  "slug": "upward-path",
+  "title": "Upward Path",
+  "url": "https://www.codechef.com/problems/UPPATH",
+  "rating": 1876,
+  "topics": [
+    {
+      "name": "greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "simple",
+      "slug": "simple"
+    },
+    {
+      "name": "start220",
+      "slug": "start220"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1224331296,
+    "solvedAt": "2026-01-07T15:59:26Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.1 s",
+    "runtimeMs": 100,
+    "memory": "6.2M",
+    "memoryBytes": 6501171
+  },
+  "solves": [
+    {
+      "id": 1224331296,
+      "solvedAt": "2026-01-07T15:59:00Z"
+    }
+  ]
+}

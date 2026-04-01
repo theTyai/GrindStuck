@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "TOYS",
+  "contest": "START217C",
+  "slug": "playing-with-toys",
+  "title": "Playing with Toys",
+  "url": "https://www.codechef.com/problems/TOYS",
+  "rating": 206,
+  "topics": [
+    {
+      "name": "cakewalk",
+      "slug": "cakewalk"
+    },
+    {
+      "name": "start217",
+      "slug": "start217"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1219197804,
+    "solvedAt": "2025-12-17T14:49:03Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.5M",
+    "memoryBytes": 3670016
+  },
+  "solves": [
+    {
+      "id": 1219197804,
+      "solvedAt": "2025-12-17T14:49:00Z"
+    }
+  ]
+}

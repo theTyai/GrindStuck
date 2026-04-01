@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "MINDIS6",
+  "contest": "START226B",
+  "slug": "minimum-distinct",
+  "title": "Minimum Distinct ",
+  "url": "https://www.codechef.com/problems/MINDIS6",
+  "rating": 1586,
+  "topics": [
+    {
+      "name": "simple",
+      "slug": "simple"
+    },
+    {
+      "name": "sorting",
+      "slug": "sorting"
+    },
+    {
+      "name": "start226",
+      "slug": "start226"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1237726630,
+    "solvedAt": "2026-02-18T16:09:54Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.06 s",
+    "runtimeMs": 60,
+    "memory": "9.9M",
+    "memoryBytes": 10380902
+  },
+  "solves": [
+    {
+      "id": 1237726630,
+      "solvedAt": "2026-02-18T16:09:00Z"
+    }
+  ]
+}
