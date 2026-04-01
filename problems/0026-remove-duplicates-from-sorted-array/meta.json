@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": 26,
+  "slug": "remove-duplicates-from-sorted-array",
+  "title": "Remove Duplicates from Sorted Array",
+  "url": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    }
+  ],
+  "acceptance": 64.2,
+  "submissions": [
+    {
+      "id": 1966225536,
+      "solvedAt": "2026-04-01T19:49:59Z",
+      "day": "2026-04-02",
+      "lang": "cpp",
+      "langName": "C++",
+      "runtime": "0 ms",
+      "runtimeMs": 0,
+      "runtimeBeats": 100,
+      "memory": "22.7 MB",
+      "memoryBytes": 22712000,
+      "memoryBeats": 10.052200000000026,
+      "file": "solutions/2026-04-02-1966225536.cpp"
+    }
+  ]
+}
