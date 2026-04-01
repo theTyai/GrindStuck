@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "id": 189,
+  "slug": "rotate-array",
+  "title": "Rotate Array",
+  "url": "https://leetcode.com/problems/rotate-array/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    }
+  ],
+  "acceptance": 45.9,
+  "submissions": [
+    {
+      "id": 1966231032,
+      "solvedAt": "2026-04-01T19:58:55Z",
+      "day": "2026-04-02",
+      "lang": "cpp",
+      "langName": "C++",
+      "runtime": "0 ms",
+      "runtimeMs": 0,
+      "runtimeBeats": 100,
+      "memory": "29.6 MB",
+      "memoryBytes": 29584000,
+      "memoryBeats": 100,
+      "file": "solutions/2026-04-02-1966231032.cpp"
+    }
+  ]
+}
