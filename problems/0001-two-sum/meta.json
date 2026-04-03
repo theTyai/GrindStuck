@@ -18,6 +18,20 @@
   "acceptance": 58.2,
   "submissions": [
     {
+      "id": 1968031930,
+      "solvedAt": "2026-04-03T19:01:07Z",
+      "day": "2026-04-04",
+      "lang": "cpp",
+      "langName": "C++",
+      "runtime": "85 ms",
+      "runtimeMs": 85,
+      "runtimeBeats": 7.785300000000003,
+      "memory": "14 MB",
+      "memoryBytes": 14000000,
+      "memoryBeats": 95.43890000000009,
+      "file": "solutions/2026-04-04-1968031930.cpp"
+    },
+    {
       "id": 2219184437,
       "solvedAt": "2026-12-17T13:52:10Z",
       "day": "2026-12-17",
