@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 31,
+  "slug": "next-permutation",
+  "title": "Next Permutation",
+  "url": "https://leetcode.com/problems/next-permutation/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    }
+  ],
+  "acceptance": 46.6,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1969978344,
+    "solvedAt": "2026-04-05T19:58:38Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "15.6 MB",
+    "memoryBytes": 15580000,
+    "memoryBeats": 93.61
+  },
+  "solves": [
+    {
+      "id": 1969977934,
+      "solvedAt": "2026-04-05T19:57:57Z"
+    },
+    {
+      "id": 1969978344,
+      "solvedAt": "2026-04-05T19:58:38Z"
+    }
+  ]
+}
