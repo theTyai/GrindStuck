@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "number": 3896,
+  "slug": "minimum-operations-to-transform-array-into-alternating-prime",
+  "title": "Minimum Operations to Transform Array into Alternating Prime",
+  "url": "https://leetcode.com/problems/minimum-operations-to-transform-array-into-alternating-prime/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    },
+    {
+      "name": "Number Theory",
+      "slug": "number-theory"
+    }
+  ],
+  "acceptance": 53,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1975438875,
+    "solvedAt": "2026-04-11T14:53:17Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "89 ms",
+    "runtimeMs": 89,
+    "runtimeBeats": 81.44,
+    "memory": "116.8 MB",
+    "memoryBytes": 116784000,
+    "memoryBeats": 61.34
+  },
+  "solves": [
+    {
+      "id": 1975438875,
+      "solvedAt": "2026-04-11T14:53:16Z"
+    }
+  ]
+}
