@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 3895,
+  "slug": "count-digit-appearances",
+  "title": "Count Digit Appearances",
+  "url": "https://leetcode.com/problems/count-digit-appearances/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Math",
+      "slug": "math"
+    }
+  ],
+  "acceptance": 86,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1975417892,
+    "solvedAt": "2026-04-11T14:45:02Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "3 ms",
+    "runtimeMs": 3,
+    "runtimeBeats": 32.95,
+    "memory": "37.1 MB",
+    "memoryBytes": 37148000,
+    "memoryBeats": 11.69
+  },
+  "solves": [
+    {
+      "id": 1975417892,
+      "solvedAt": "2026-04-11T14:45:01Z"
+    }
+  ]
+}
