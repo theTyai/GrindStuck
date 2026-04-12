@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 3898,
+  "slug": "find-the-degree-of-each-vertex",
+  "title": "Find the Degree of Each Vertex",
+  "url": "https://leetcode.com/problems/find-the-degree-of-each-vertex/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Graph Theory",
+      "slug": "graph"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    }
+  ],
+  "acceptance": 92,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1975901857,
+    "solvedAt": "2026-04-12T02:34:35Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "54.5 MB",
+    "memoryBytes": 54452000,
+    "memoryBeats": 20.85
+  },
+  "solves": [
+    {
+      "id": 1975901857,
+      "solvedAt": "2026-04-12T02:34:34Z"
+    }
+  ]
+}
