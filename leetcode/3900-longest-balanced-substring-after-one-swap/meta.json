@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 3900,
+  "slug": "longest-balanced-substring-after-one-swap",
+  "title": "Longest Balanced Substring After One Swap",
+  "url": "https://leetcode.com/problems/longest-balanced-substring-after-one-swap/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum"
+    }
+  ],
+  "acceptance": 14.5,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1975921253,
+    "solvedAt": "2026-04-12T02:45:29Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "467 ms",
+    "runtimeMs": 467,
+    "runtimeBeats": 90.08,
+    "memory": "259.4 MB",
+    "memoryBytes": 259440000,
+    "memoryBeats": 33.59
+  },
+  "solves": [
+    {
+      "id": 1975921253,
+      "solvedAt": "2026-04-12T02:45:28Z"
+    }
+  ]
+}
