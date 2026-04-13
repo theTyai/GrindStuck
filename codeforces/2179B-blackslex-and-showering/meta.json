@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "platform": "codeforces",
+  "problem": "2179B",
+  "contestId": 2179,
+  "index": "B",
+  "slug": "blackslex-and-showering",
+  "title": "Blackslex and Showering",
+  "url": "https://codeforces.com/problemset/problem/2179/B",
+  "rating": 800,
+  "topics": [
+    {
+      "name": "dp",
+      "slug": "dp"
+    },
+    {
+      "name": "greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "implementation",
+      "slug": "implementation"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 354735036,
+    "solvedAt": "2025-12-23T15:05:49Z",
+    "lang": "cpp",
+    "langName": "C++20 (GCC 13-64)",
+    "runtime": "140 ms",
+    "runtimeMs": 140,
+    "memory": "0 KB",
+    "memoryBytes": 0
+  },
+  "solves": [
+    {
+      "id": 354735036,
+      "solvedAt": "2025-12-23T15:05:49Z"
+    }
+  ]
+}

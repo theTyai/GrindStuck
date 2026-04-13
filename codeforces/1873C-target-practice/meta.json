@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "platform": "codeforces",
+  "problem": "1873C",
+  "contestId": 1873,
+  "index": "C",
+  "slug": "target-practice",
+  "title": "Target Practice",
+  "url": "https://codeforces.com/problemset/problem/1873/C",
+  "rating": 800,
+  "topics": [
+    {
+      "name": "implementation",
+      "slug": "implementation"
+    },
+    {
+      "name": "math",
+      "slug": "math"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 352997534,
+    "solvedAt": "2025-12-11T12:21:52Z",
+    "lang": "cpp",
+    "langName": "C++20 (GCC 13-64)",
+    "runtime": "62 ms",
+    "runtimeMs": 62,
+    "memory": "0 KB",
+    "memoryBytes": 0
+  },
+  "solves": [
+    {
+      "id": 352997534,
+      "solvedAt": "2025-12-11T12:21:52Z"
+    }
+  ]
+}

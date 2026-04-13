@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "platform": "codeforces",
+  "problem": "2220C",
+  "contestId": 2220,
+  "index": "C",
+  "slug": "grid-l",
+  "title": "Grid L",
+  "url": "https://codeforces.com/problemset/problem/2220/C",
+  "rating": 1400,
+  "topics": [
+    {
+      "name": "brute force",
+      "slug": "brute-force"
+    },
+    {
+      "name": "math",
+      "slug": "math"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 370997044,
+    "solvedAt": "2026-04-13T15:27:41Z",
+    "lang": "cpp",
+    "langName": "C++20 (GCC 13-64)",
+    "runtime": "46 ms",
+    "runtimeMs": 46,
+    "memory": "100 KB",
+    "memoryBytes": 102400
+  },
+  "solves": [
+    {
+      "id": 370997044,
+      "solvedAt": "2026-04-13T15:27:41Z"
+    }
+  ]
+}

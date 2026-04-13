@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "platform": "codeforces",
+  "problem": "2180D",
+  "contestId": 2180,
+  "index": "D",
+  "slug": "insolvable-disks",
+  "title": "Insolvable Disks",
+  "url": "https://codeforces.com/problemset/problem/2180/D",
+  "rating": 2000,
+  "topics": [
+    {
+      "name": "data structures",
+      "slug": "data-structures"
+    },
+    {
+      "name": "dp",
+      "slug": "dp"
+    },
+    {
+      "name": "greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "math",
+      "slug": "math"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 354177519,
+    "solvedAt": "2025-12-19T15:49:39Z",
+    "lang": "cpp",
+    "langName": "C++20 (GCC 13-64)",
+    "runtime": "421 ms",
+    "runtimeMs": 421,
+    "memory": "11.6 MB",
+    "memoryBytes": 12185600
+  },
+  "solves": [
+    {
+      "id": 354177519,
+      "solvedAt": "2025-12-19T15:49:39Z"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "platform": "codeforces",
+  "problem": "2217C",
+  "contestId": 2217,
+  "index": "C",
+  "slug": "grid-covering",
+  "title": "Grid Covering",
+  "url": "https://codeforces.com/problemset/problem/2217/C",
+  "rating": 1300,
+  "topics": [
+    {
+      "name": "chinese remainder theorem",
+      "slug": "chinese-remainder-theorem"
+    },
+    {
+      "name": "math",
+      "slug": "math"
+    },
+    {
+      "name": "number theory",
+      "slug": "number-theory"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 370148534,
+    "solvedAt": "2026-04-07T15:15:13Z",
+    "lang": "cpp",
+    "langName": "C++20 (GCC 13-64)",
+    "runtime": "125 ms",
+    "runtimeMs": 125,
+    "memory": "100 KB",
+    "memoryBytes": 102400
+  },
+  "solves": [
+    {
+      "id": 370148534,
+      "solvedAt": "2026-04-07T15:15:13Z"
+    }
+  ]
+}

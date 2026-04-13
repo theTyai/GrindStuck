@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "platform": "codeforces",
+  "problem": "1904A",
+  "contestId": 1904,
+  "index": "A",
+  "slug": "forked",
+  "title": "Forked!",
+  "url": "https://codeforces.com/problemset/problem/1904/A",
+  "rating": 900,
+  "topics": [
+    {
+      "name": "brute force",
+      "slug": "brute-force"
+    },
+    {
+      "name": "implementation",
+      "slug": "implementation"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 353010674,
+    "solvedAt": "2025-12-11T13:56:44Z",
+    "lang": "cpp",
+    "langName": "C++20 (GCC 13-64)",
+    "runtime": "46 ms",
+    "runtimeMs": 46,
+    "memory": "100 KB",
+    "memoryBytes": 102400
+  },
+  "solves": [
+    {
+      "id": 353010674,
+      "solvedAt": "2025-12-11T13:56:44Z"
+    }
+  ]
+}

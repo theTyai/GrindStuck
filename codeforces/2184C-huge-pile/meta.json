@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "platform": "codeforces",
+  "problem": "2184C",
+  "contestId": 2184,
+  "index": "C",
+  "slug": "huge-pile",
+  "title": "Huge Pile",
+  "url": "https://codeforces.com/problemset/problem/2184/C",
+  "rating": 1100,
+  "topics": [
+    {
+      "name": "binary search",
+      "slug": "binary-search"
+    },
+    {
+      "name": "dfs and similar",
+      "slug": "dfs-and-similar"
+    },
+    {
+      "name": "dp",
+      "slug": "dp"
+    },
+    {
+      "name": "graphs",
+      "slug": "graphs"
+    },
+    {
+      "name": "math",
+      "slug": "math"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 357521176,
+    "solvedAt": "2026-01-12T15:19:48Z",
+    "lang": "cpp",
+    "langName": "C++20 (GCC 13-64)",
+    "runtime": "46 ms",
+    "runtimeMs": 46,
+    "memory": "100 KB",
+    "memoryBytes": 102400
+  },
+  "solves": [
+    {
+      "id": 357521176,
+      "solvedAt": "2026-01-12T15:19:48Z"
+    }
+  ]
+}

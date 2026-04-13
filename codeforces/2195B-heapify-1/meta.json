@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "platform": "codeforces",
+  "problem": "2195B",
+  "contestId": 2195,
+  "index": "B",
+  "slug": "heapify-1",
+  "title": "Heapify 1",
+  "url": "https://codeforces.com/problemset/problem/2195/B",
+  "rating": 900,
+  "topics": [
+    {
+      "name": "implementation",
+      "slug": "implementation"
+    },
+    {
+      "name": "sortings",
+      "slug": "sortings"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 363090412,
+    "solvedAt": "2026-02-15T15:07:07Z",
+    "lang": "cpp",
+    "langName": "C++20 (GCC 13-64)",
+    "runtime": "46 ms",
+    "runtimeMs": 46,
+    "memory": "100 KB",
+    "memoryBytes": 102400
+  },
+  "solves": [
+    {
+      "id": 363090412,
+      "solvedAt": "2026-02-15T15:07:07Z"
+    }
+  ]
+}

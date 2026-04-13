@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "platform": "codeforces",
+  "problem": "2185A",
+  "contestId": 2185,
+  "index": "A",
+  "slug": "perfect-root",
+  "title": "Perfect Root",
+  "url": "https://codeforces.com/problemset/problem/2185/A",
+  "rating": 800,
+  "topics": [
+    {
+      "name": "constructive algorithms",
+      "slug": "constructive-algorithms"
+    },
+    {
+      "name": "math",
+      "slug": "math"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 358477550,
+    "solvedAt": "2026-01-18T14:38:33Z",
+    "lang": "cpp",
+    "langName": "C++20 (GCC 13-64)",
+    "runtime": "15 ms",
+    "runtimeMs": 15,
+    "memory": "100 KB",
+    "memoryBytes": 102400
+  },
+  "solves": [
+    {
+      "id": 358477550,
+      "solvedAt": "2026-01-18T14:38:33Z"
+    }
+  ]
+}

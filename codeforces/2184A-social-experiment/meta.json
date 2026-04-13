@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "platform": "codeforces",
+  "problem": "2184A",
+  "contestId": 2184,
+  "index": "A",
+  "slug": "social-experiment",
+  "title": "Social Experiment",
+  "url": "https://codeforces.com/problemset/problem/2184/A",
+  "rating": 800,
+  "topics": [
+    {
+      "name": "math",
+      "slug": "math"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 357465354,
+    "solvedAt": "2026-01-12T14:43:06Z",
+    "lang": "cpp",
+    "langName": "C++20 (GCC 13-64)",
+    "runtime": "46 ms",
+    "runtimeMs": 46,
+    "memory": "0 KB",
+    "memoryBytes": 0
+  },
+  "solves": [
+    {
+      "id": 357465354,
+      "solvedAt": "2026-01-12T14:43:06Z"
+    }
+  ]
+}

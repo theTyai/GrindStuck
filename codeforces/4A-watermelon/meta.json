@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "platform": "codeforces",
+  "problem": "4A",
+  "contestId": 4,
+  "index": "A",
+  "slug": "watermelon",
+  "title": "Watermelon",
+  "url": "https://codeforces.com/problemset/problem/4/A",
+  "rating": 800,
+  "topics": [
+    {
+      "name": "brute force",
+      "slug": "brute-force"
+    },
+    {
+      "name": "math",
+      "slug": "math"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 354451323,
+    "solvedAt": "2025-12-21T15:03:12Z",
+    "lang": "cpp",
+    "langName": "C++20 (GCC 13-64)",
+    "runtime": "62 ms",
+    "runtimeMs": 62,
+    "memory": "100 KB",
+    "memoryBytes": 102400
+  },
+  "solves": [
+    {
+      "id": 354451323,
+      "solvedAt": "2025-12-21T15:03:12Z"
+    }
+  ]
+}

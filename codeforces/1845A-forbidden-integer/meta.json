@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "platform": "codeforces",
+  "problem": "1845A",
+  "contestId": 1845,
+  "index": "A",
+  "slug": "forbidden-integer",
+  "title": "Forbidden Integer",
+  "url": "https://codeforces.com/problemset/problem/1845/A",
+  "rating": 800,
+  "topics": [
+    {
+      "name": "constructive algorithms",
+      "slug": "constructive-algorithms"
+    },
+    {
+      "name": "implementation",
+      "slug": "implementation"
+    },
+    {
+      "name": "math",
+      "slug": "math"
+    },
+    {
+      "name": "number theory",
+      "slug": "number-theory"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 360448321,
+    "solvedAt": "2026-01-29T09:46:04Z",
+    "lang": "cpp",
+    "langName": "C++20 (GCC 13-64)",
+    "runtime": "46 ms",
+    "runtimeMs": 46,
+    "memory": "100 KB",
+    "memoryBytes": 102400
+  },
+  "solves": [
+    {
+      "id": 360448321,
+      "solvedAt": "2026-01-29T09:46:04Z"
+    }
+  ]
+}

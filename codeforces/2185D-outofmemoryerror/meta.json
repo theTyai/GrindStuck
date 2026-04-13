@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "platform": "codeforces",
+  "problem": "2185D",
+  "contestId": 2185,
+  "index": "D",
+  "slug": "outofmemoryerror",
+  "title": "OutOfMemoryError",
+  "url": "https://codeforces.com/problemset/problem/2185/D",
+  "rating": 1100,
+  "topics": [
+    {
+      "name": "data structures",
+      "slug": "data-structures"
+    },
+    {
+      "name": "implementation",
+      "slug": "implementation"
+    },
+    {
+      "name": "math",
+      "slug": "math"
+    },
+    {
+      "name": "two pointers",
+      "slug": "two-pointers"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 358555186,
+    "solvedAt": "2026-01-18T15:22:18Z",
+    "lang": "cpp",
+    "langName": "C++20 (GCC 13-64)",
+    "runtime": "906 ms",
+    "runtimeMs": 906,
+    "memory": "100 KB",
+    "memoryBytes": 102400
+  },
+  "solves": [
+    {
+      "id": 358555186,
+      "solvedAt": "2026-01-18T15:22:18Z"
+    }
+  ]
+}

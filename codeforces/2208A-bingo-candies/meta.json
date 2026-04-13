@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "platform": "codeforces",
+  "problem": "2208A",
+  "contestId": 2208,
+  "index": "A",
+  "slug": "bingo-candies",
+  "title": "Bingo Candies",
+  "url": "https://codeforces.com/problemset/problem/2208/A",
+  "rating": 800,
+  "topics": [
+    {
+      "name": "constructive algorithms",
+      "slug": "constructive-algorithms"
+    },
+    {
+      "name": "math",
+      "slug": "math"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 366655467,
+    "solvedAt": "2026-03-14T14:54:27Z",
+    "lang": "cpp",
+    "langName": "C++20 (GCC 13-64)",
+    "runtime": "62 ms",
+    "runtimeMs": 62,
+    "memory": "0 KB",
+    "memoryBytes": 0
+  },
+  "solves": [
+    {
+      "id": 366655467,
+      "solvedAt": "2026-03-14T14:54:27Z"
+    }
+  ]
+}

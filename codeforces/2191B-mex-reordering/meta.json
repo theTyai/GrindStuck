@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "platform": "codeforces",
+  "problem": "2191B",
+  "contestId": 2191,
+  "index": "B",
+  "slug": "mex-reordering",
+  "title": "MEX Reordering",
+  "url": "https://codeforces.com/problemset/problem/2191/B",
+  "rating": 1000,
+  "topics": [
+    {
+      "name": "constructive algorithms",
+      "slug": "constructive-algorithms"
+    },
+    {
+      "name": "sortings",
+      "slug": "sortings"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 358289259,
+    "solvedAt": "2026-01-17T15:01:13Z",
+    "lang": "cpp",
+    "langName": "C++20 (GCC 13-64)",
+    "runtime": "46 ms",
+    "runtimeMs": 46,
+    "memory": "0 KB",
+    "memoryBytes": 0
+  },
+  "solves": [
+    {
+      "id": 358289259,
+      "solvedAt": "2026-01-17T15:01:13Z"
+    }
+  ]
+}

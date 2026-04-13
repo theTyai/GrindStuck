@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "platform": "codeforces",
+  "problem": "2210C1",
+  "contestId": 2210,
+  "index": "C1",
+  "slug": "a-simple-gcd-problem-easy-version",
+  "title": "A Simple GCD Problem (Easy Version)",
+  "url": "https://codeforces.com/problemset/problem/2210/C1",
+  "rating": 1200,
+  "topics": [
+    {
+      "name": "greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "number theory",
+      "slug": "number-theory"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 368745702,
+    "solvedAt": "2026-03-29T15:46:41Z",
+    "lang": "cpp",
+    "langName": "C++20 (GCC 13-64)",
+    "runtime": "828 ms",
+    "runtimeMs": 828,
+    "memory": "100 KB",
+    "memoryBytes": 102400
+  },
+  "solves": [
+    {
+      "id": 368745702,
+      "solvedAt": "2026-03-29T15:46:41Z"
+    }
+  ]
+}
