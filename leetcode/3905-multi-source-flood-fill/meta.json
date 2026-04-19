@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 3905,
+  "slug": "multi-source-flood-fill",
+  "title": "Multi Source Flood Fill",
+  "url": "https://leetcode.com/problems/multi-source-flood-fill/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    }
+  ],
+  "acceptance": 56.3,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1982192538,
+    "solvedAt": "2026-04-19T02:42:41Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "153 ms",
+    "runtimeMs": 153,
+    "runtimeBeats": 74.01,
+    "memory": "219.2 MB",
+    "memoryBytes": 219220000,
+    "memoryBeats": 61.01
+  },
+  "solves": [
+    {
+      "id": 1982192538,
+      "solvedAt": "2026-04-19T02:42:40Z"
+    }
+  ]
+}
