@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 3904,
+  "slug": "smallest-stable-index-ii",
+  "title": "Smallest Stable Index II",
+  "url": "https://leetcode.com/problems/smallest-stable-index-ii/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum"
+    }
+  ],
+  "acceptance": 74.8,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1982182646,
+    "solvedAt": "2026-04-19T02:38:05Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "15 ms",
+    "runtimeMs": 15,
+    "runtimeBeats": 50.83,
+    "memory": "202.6 MB",
+    "memoryBytes": 202648000,
+    "memoryBeats": 53.75
+  },
+  "solves": [
+    {
+      "id": 1982182646,
+      "solvedAt": "2026-04-19T02:38:04Z"
+    }
+  ]
+}
