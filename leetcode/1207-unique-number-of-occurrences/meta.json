@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 1207,
+  "slug": "unique-number-of-occurrences",
+  "title": "Unique Number of Occurrences",
+  "url": "https://leetcode.com/problems/unique-number-of-occurrences/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    }
+  ],
+  "acceptance": 79,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1983541914,
+    "solvedAt": "2026-04-20T12:18:33Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "12 MB",
+    "memoryBytes": 11976000,
+    "memoryBeats": 67.18
+  },
+  "solves": [
+    {
+      "id": 1983541914,
+      "solvedAt": "2026-04-20T12:18:33Z"
+    }
+  ]
+}
