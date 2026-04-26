@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 3914,
+  "slug": "minimum-operations-to-make-array-non-decreasing",
+  "title": "Minimum Operations to Make Array Non Decreasing",
+  "url": "https://leetcode.com/problems/minimum-operations-to-make-array-non-decreasing/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    }
+  ],
+  "acceptance": 55.5,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1988264572,
+    "solvedAt": "2026-04-26T03:14:56Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "136.8 MB",
+    "memoryBytes": 136796000,
+    "memoryBeats": 58.51
+  },
+  "solves": [
+    {
+      "id": 1988264572,
+      "solvedAt": "2026-04-26T03:14:55Z"
+    }
+  ]
+}
