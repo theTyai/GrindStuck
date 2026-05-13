@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "number": 1175,
+  "slug": "prime-arrangements",
+  "title": "Prime Arrangements",
+  "url": "https://leetcode.com/problems/prime-arrangements/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Primality Test",
+      "slug": "primality-test"
+    },
+    {
+      "name": "Sieve Theory",
+      "slug": "sieve-theory"
+    },
+    {
+      "name": "Prime Number Sieve",
+      "slug": "prime-number-sieve"
+    }
+  ],
+  "acceptance": 64.1,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2002063020,
+    "solvedAt": "2026-05-13T10:26:17Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "2 ms",
+    "runtimeMs": 2,
+    "runtimeBeats": 1.64,
+    "memory": "8.1 MB",
+    "memoryBytes": 8056000,
+    "memoryBeats": 11.45
+  },
+  "solves": [
+    {
+      "id": 2002032051,
+      "solvedAt": "2026-05-13T09:36:55Z"
+    },
+    {
+      "id": 2002047814,
+      "solvedAt": "2026-05-13T10:02:02Z"
+    },
+    {
+      "id": 2002048478,
+      "solvedAt": "2026-05-13T10:03:10Z"
+    },
+    {
+      "id": 2002049245,
+      "solvedAt": "2026-05-13T10:04:23Z"
+    },
+    {
+      "id": 2002063020,
+      "solvedAt": "2026-05-13T10:26:17Z"
+    }
+  ]
+}
