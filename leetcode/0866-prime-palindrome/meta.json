@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 866,
+  "slug": "prime-palindrome",
+  "title": "Prime Palindrome",
+  "url": "https://leetcode.com/problems/prime-palindrome/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Number Theory",
+      "slug": "number-theory"
+    },
+    {
+      "name": "Primality Test",
+      "slug": "primality-test"
+    }
+  ],
+  "acceptance": 28.9,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2002184474,
+    "solvedAt": "2026-05-13T13:51:55Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "14 ms",
+    "runtimeMs": 14,
+    "runtimeBeats": 67.69,
+    "memory": "7.8 MB",
+    "memoryBytes": 7792000,
+    "memoryBeats": 85.37
+  },
+  "solves": [
+    {
+      "id": 2002184474,
+      "solvedAt": "2026-05-13T13:51:54Z"
+    }
+  ]
+}
