@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "number": 3913,
+  "slug": "sort-vowels-by-frequency",
+  "title": "Sort Vowels by Frequency",
+  "url": "https://leetcode.com/problems/sort-vowels-by-frequency/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    },
+    {
+      "name": "Counting",
+      "slug": "counting"
+    }
+  ],
+  "acceptance": 61.7,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2002080240,
+    "solvedAt": "2026-05-13T10:54:53Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "32 ms",
+    "runtimeMs": 32,
+    "runtimeBeats": 23.66,
+    "memory": "19.4 MB",
+    "memoryBytes": 19392000,
+    "memoryBeats": 26.34
+  },
+  "solves": [
+    {
+      "id": 1988252869,
+      "solvedAt": "2026-04-26T03:06:16Z"
+    },
+    {
+      "id": 2002067172,
+      "solvedAt": "2026-05-13T10:32:48Z"
+    },
+    {
+      "id": 2002069347,
+      "solvedAt": "2026-05-13T10:36:16Z"
+    },
+    {
+      "id": 2002071106,
+      "solvedAt": "2026-05-13T10:39:18Z"
+    },
+    {
+      "id": 2002079582,
+      "solvedAt": "2026-05-13T10:53:45Z"
+    },
+    {
+      "id": 2002080240,
+      "solvedAt": "2026-05-13T10:54:53Z"
+    }
+  ]
+}
