@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 986,
+  "slug": "interval-list-intersections",
+  "title": "Interval List Intersections",
+  "url": "https://leetcode.com/problems/interval-list-intersections/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "Sweep Line",
+      "slug": "sweep-line"
+    }
+  ],
+  "acceptance": 73.3,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2007635651,
+    "solvedAt": "2026-05-19T20:20:40Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "3 ms",
+    "runtimeMs": 3,
+    "runtimeBeats": 48.38,
+    "memory": "22.9 MB",
+    "memoryBytes": 22872000,
+    "memoryBeats": 68.98
+  },
+  "solves": [
+    {
+      "id": 2007635504,
+      "solvedAt": "2026-05-19T20:20:19Z"
+    },
+    {
+      "id": 2007635651,
+      "solvedAt": "2026-05-19T20:20:40Z"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 206,
+  "slug": "reverse-linked-list",
+  "title": "Reverse Linked List",
+  "url": "https://leetcode.com/problems/reverse-linked-list/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Linked List",
+      "slug": "linked-list"
+    },
+    {
+      "name": "Recursion",
+      "slug": "recursion"
+    }
+  ],
+  "acceptance": 81.3,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2006616065,
+    "solvedAt": "2026-05-18T17:45:01Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "13.5 MB",
+    "memoryBytes": 13476000,
+    "memoryBeats": 17.51
+  },
+  "solves": [
+    {
+      "id": 2006616065,
+      "solvedAt": "2026-05-18T17:45:00Z"
+    }
+  ]
+}

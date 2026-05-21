@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 154,
+  "slug": "find-minimum-in-rotated-sorted-array-ii",
+  "title": "Find Minimum in Rotated Sorted Array II",
+  "url": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array-ii/",
+  "difficulty": "Hard",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    }
+  ],
+  "acceptance": 47.3,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2005006325,
+    "solvedAt": "2026-05-17T02:07:02Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "16.1 MB",
+    "memoryBytes": 16100000,
+    "memoryBeats": 70.92
+  },
+  "solves": [
+    {
+      "id": 2005006325,
+      "solvedAt": "2026-05-17T02:07:02Z"
+    }
+  ]
+}

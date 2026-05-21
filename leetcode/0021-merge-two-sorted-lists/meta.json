@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 21,
+  "slug": "merge-two-sorted-lists",
+  "title": "Merge Two Sorted Lists",
+  "url": "https://leetcode.com/problems/merge-two-sorted-lists/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Linked List",
+      "slug": "linked-list"
+    },
+    {
+      "name": "Recursion",
+      "slug": "recursion"
+    }
+  ],
+  "acceptance": 69.2,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2007617754,
+    "solvedAt": "2026-05-19T19:35:09Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "19.7 MB",
+    "memoryBytes": 19740000,
+    "memoryBeats": 5.97
+  },
+  "solves": [
+    {
+      "id": 2007617754,
+      "solvedAt": "2026-05-19T19:35:08Z"
+    }
+  ]
+}

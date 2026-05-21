@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 3043,
+  "slug": "find-the-length-of-the-longest-common-prefix",
+  "title": "Find the Length of the Longest Common Prefix",
+  "url": "https://leetcode.com/problems/find-the-length-of-the-longest-common-prefix/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Trie",
+      "slug": "trie"
+    }
+  ],
+  "acceptance": 62.3,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2008758012,
+    "solvedAt": "2026-05-21T06:10:43Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "327 ms",
+    "runtimeMs": 327,
+    "runtimeBeats": 33.09,
+    "memory": "152.7 MB",
+    "memoryBytes": 152728000,
+    "memoryBeats": 54.14
+  },
+  "solves": [
+    {
+      "id": 2008758012,
+      "solvedAt": "2026-05-21T06:10:42Z"
+    }
+  ]
+}

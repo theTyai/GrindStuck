@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "number": 645,
+  "slug": "set-mismatch",
+  "title": "Set Mismatch",
+  "url": "https://leetcode.com/problems/set-mismatch/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Bit Manipulation",
+      "slug": "bit-manipulation"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ],
+  "acceptance": 43.1,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2004656771,
+    "solvedAt": "2026-05-16T14:19:19Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "25 MB",
+    "memoryBytes": 25032000,
+    "memoryBeats": 82.23
+  },
+  "solves": [
+    {
+      "id": 2004655616,
+      "solvedAt": "2026-05-16T14:17:41Z"
+    },
+    {
+      "id": 2004656771,
+      "solvedAt": "2026-05-16T14:19:18Z"
+    }
+  ]
+}

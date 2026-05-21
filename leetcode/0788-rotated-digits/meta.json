@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 788,
+  "slug": "rotated-digits",
+  "title": "Rotated Digits",
+  "url": "https://leetcode.com/problems/rotated-digits/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    }
+  ],
+  "acceptance": 64.2,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2005851367,
+    "solvedAt": "2026-05-17T19:49:02Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "7.8 MB",
+    "memoryBytes": 7816000,
+    "memoryBeats": 56.3
+  },
+  "solves": [
+    {
+      "id": 2005851367,
+      "solvedAt": "2026-05-17T19:49:01Z"
+    }
+  ]
+}

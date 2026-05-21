@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 203,
+  "slug": "remove-linked-list-elements",
+  "title": "Remove Linked List Elements",
+  "url": "https://leetcode.com/problems/remove-linked-list-elements/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Linked List",
+      "slug": "linked-list"
+    },
+    {
+      "name": "Recursion",
+      "slug": "recursion"
+    }
+  ],
+  "acceptance": 56,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2006409581,
+    "solvedAt": "2026-05-18T13:42:32Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "20.1 MB",
+    "memoryBytes": 20140000,
+    "memoryBeats": 33.99
+  },
+  "solves": [
+    {
+      "id": 2006409581,
+      "solvedAt": "2026-05-18T13:42:31Z"
+    }
+  ]
+}

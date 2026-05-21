@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "number": 2657,
+  "slug": "find-the-prefix-common-array-of-two-arrays",
+  "title": "Find the Prefix Common Array of Two Arrays",
+  "url": "https://leetcode.com/problems/find-the-prefix-common-array-of-two-arrays/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Bit Manipulation",
+      "slug": "bit-manipulation"
+    }
+  ],
+  "acceptance": 87.5,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2008098700,
+    "solvedAt": "2026-05-20T11:24:14Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "3 ms",
+    "runtimeMs": 3,
+    "runtimeBeats": 83.08,
+    "memory": "88.3 MB",
+    "memoryBytes": 88280000,
+    "memoryBeats": 26.5
+  },
+  "solves": [
+    {
+      "id": 2008081402,
+      "solvedAt": "2026-05-20T10:59:01Z"
+    },
+    {
+      "id": 2008081921,
+      "solvedAt": "2026-05-20T10:59:44Z"
+    },
+    {
+      "id": 2008087694,
+      "solvedAt": "2026-05-20T11:08:03Z"
+    },
+    {
+      "id": 2008098700,
+      "solvedAt": "2026-05-20T11:24:14Z"
+    }
+  ]
+}

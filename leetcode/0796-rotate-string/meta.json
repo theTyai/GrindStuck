@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 796,
+  "slug": "rotate-string",
+  "title": "Rotate String",
+  "url": "https://leetcode.com/problems/rotate-string/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "String Matching",
+      "slug": "string-matching"
+    }
+  ],
+  "acceptance": 66.6,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2003012633,
+    "solvedAt": "2026-05-14T13:47:35Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "7.9 MB",
+    "memoryBytes": 7900000,
+    "memoryBeats": 92.57
+  },
+  "solves": [
+    {
+      "id": 2003012633,
+      "solvedAt": "2026-05-14T13:47:34Z"
+    }
+  ]
+}

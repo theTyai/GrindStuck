@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 2215,
+  "slug": "find-the-difference-of-two-arrays",
+  "title": "Find the Difference of Two Arrays",
+  "url": "https://leetcode.com/problems/find-the-difference-of-two-arrays/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    }
+  ],
+  "acceptance": 81.8,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2007286708,
+    "solvedAt": "2026-05-19T12:37:14Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "17 ms",
+    "runtimeMs": 17,
+    "runtimeBeats": 94.42,
+    "memory": "37.4 MB",
+    "memoryBytes": 37364000,
+    "memoryBeats": 47.28
+  },
+  "solves": [
+    {
+      "id": 2007286708,
+      "solvedAt": "2026-05-19T12:37:14Z"
+    }
+  ]
+}

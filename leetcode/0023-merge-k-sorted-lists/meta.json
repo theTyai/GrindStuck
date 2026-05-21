@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "number": 23,
+  "slug": "merge-k-sorted-lists",
+  "title": "Merge k Sorted Lists",
+  "url": "https://leetcode.com/problems/merge-k-sorted-lists/",
+  "difficulty": "Hard",
+  "topics": [
+    {
+      "name": "Linked List",
+      "slug": "linked-list"
+    },
+    {
+      "name": "Divide and Conquer",
+      "slug": "divide-and-conquer"
+    },
+    {
+      "name": "Heap (Priority Queue)",
+      "slug": "heap-priority-queue"
+    },
+    {
+      "name": "Merge Sort",
+      "slug": "merge-sort"
+    },
+    {
+      "name": "Tournament Sort",
+      "slug": "tournament-sort"
+    }
+  ],
+  "acceptance": 61.1,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2007627150,
+    "solvedAt": "2026-05-19T19:52:20Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "111 ms",
+    "runtimeMs": 111,
+    "runtimeBeats": 7.68,
+    "memory": "19 MB",
+    "memoryBytes": 19004000,
+    "memoryBeats": 16.01
+  },
+  "solves": [
+    {
+      "id": 2007627150,
+      "solvedAt": "2026-05-19T19:52:19Z"
+    }
+  ]
+}

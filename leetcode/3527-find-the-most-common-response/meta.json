@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 3527,
+  "slug": "find-the-most-common-response",
+  "title": "Find the Most Common Response",
+  "url": "https://leetcode.com/problems/find-the-most-common-response/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Counting",
+      "slug": "counting"
+    }
+  ],
+  "acceptance": 74,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2005836256,
+    "solvedAt": "2026-05-17T19:20:06Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "1087 ms",
+    "runtimeMs": 1087,
+    "runtimeBeats": 94.58,
+    "memory": "475 MB",
+    "memoryBytes": 475012000,
+    "memoryBeats": 74.17
+  },
+  "solves": [
+    {
+      "id": 2005836256,
+      "solvedAt": "2026-05-17T19:20:06Z"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 121,
+  "slug": "best-time-to-buy-and-sell-stock",
+  "title": "Best Time to Buy and Sell Stock",
+  "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    }
+  ],
+  "acceptance": 57.7,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2005866545,
+    "solvedAt": "2026-05-17T20:22:51Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "4 ms",
+    "runtimeMs": 4,
+    "runtimeBeats": 8,
+    "memory": "97.4 MB",
+    "memoryBytes": 97432000,
+    "memoryBeats": 9.02
+  },
+  "solves": [
+    {
+      "id": 1968720112,
+      "solvedAt": "2026-04-04T15:31:01Z"
+    },
+    {
+      "id": 2005866545,
+      "solvedAt": "2026-05-17T20:22:51Z"
+    }
+  ]
+}

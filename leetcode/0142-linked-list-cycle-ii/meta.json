@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 142,
+  "slug": "linked-list-cycle-ii",
+  "title": "Linked List Cycle II",
+  "url": "https://leetcode.com/problems/linked-list-cycle-ii/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Linked List",
+      "slug": "linked-list"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "Floyd's Cycle Finding Algorithm",
+      "slug": "floyds-cycle-finding-algorithm"
+    }
+  ],
+  "acceptance": 59.7,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2006666143,
+    "solvedAt": "2026-05-18T18:40:24Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "3 ms",
+    "runtimeMs": 3,
+    "runtimeBeats": 99.85,
+    "memory": "11.3 MB",
+    "memoryBytes": 11272000,
+    "memoryBeats": 83.58
+  },
+  "solves": [
+    {
+      "id": 2006666143,
+      "solvedAt": "2026-05-18T18:40:24Z"
+    }
+  ]
+}

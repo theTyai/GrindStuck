@@ -1,9 +1,11 @@
 class Solution {
 public:
     void sortColors(vector<int>& nums) {
-        int c[3]={0};
-        for(int x:nums) c[x]++;
+        int z=0,o=0,d=0;
+        for(int x:nums) if(x==0) z++; else if(x==1) o++; else d++;
         int i=0;
-        for(int cl=0; cl<3; cl++) while(c[cl]--) nums[i++]=cl;
+        while(z--) nums[i++]=0;
+        while(o--) nums[i++]=1;
+        while(d--) nums[i++]=2;
     }
 };

@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 2553,
+  "slug": "separate-the-digits-in-an-array",
+  "title": "Separate the Digits in an Array",
+  "url": "https://leetcode.com/problems/separate-the-digits-in-an-array/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Simulation",
+      "slug": "simulation"
+    }
+  ],
+  "acceptance": 85.7,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2003007825,
+    "solvedAt": "2026-05-14T13:40:39Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "6 ms",
+    "runtimeMs": 6,
+    "runtimeBeats": 35.46,
+    "memory": "16 MB",
+    "memoryBytes": 15964000,
+    "memoryBeats": 25.81
+  },
+  "solves": [
+    {
+      "id": 2003003319,
+      "solvedAt": "2026-05-14T13:34:12Z"
+    },
+    {
+      "id": 2003007825,
+      "solvedAt": "2026-05-14T13:40:39Z"
+    }
+  ]
+}

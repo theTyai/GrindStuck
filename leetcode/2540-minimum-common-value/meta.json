@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "number": 2540,
+  "slug": "minimum-common-value",
+  "title": "Minimum Common Value",
+  "url": "https://leetcode.com/problems/minimum-common-value/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    }
+  ],
+  "acceptance": 60.6,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2006946825,
+    "solvedAt": "2026-05-19T05:15:25Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "54.6 MB",
+    "memoryBytes": 54560000,
+    "memoryBeats": 40.55
+  },
+  "solves": [
+    {
+      "id": 2006943626,
+      "solvedAt": "2026-05-19T05:11:24Z"
+    },
+    {
+      "id": 2006946825,
+      "solvedAt": "2026-05-19T05:15:25Z"
+    }
+  ]
+}

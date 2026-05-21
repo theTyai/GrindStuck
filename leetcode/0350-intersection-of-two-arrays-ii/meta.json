@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "number": 350,
+  "slug": "intersection-of-two-arrays-ii",
+  "title": "Intersection of Two Arrays II",
+  "url": "https://leetcode.com/problems/intersection-of-two-arrays-ii/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ],
+  "acceptance": 60.6,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2007269100,
+    "solvedAt": "2026-05-19T12:11:14Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "15 MB",
+    "memoryBytes": 15016000,
+    "memoryBeats": 10.72
+  },
+  "solves": [
+    {
+      "id": 2007269100,
+      "solvedAt": "2026-05-19T12:11:14Z"
+    }
+  ]
+}

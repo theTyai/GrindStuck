@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 2870,
+  "slug": "minimum-number-of-operations-to-make-array-empty",
+  "title": "Minimum Number of Operations to Make Array Empty",
+  "url": "https://leetcode.com/problems/minimum-number-of-operations-to-make-array-empty/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "Counting",
+      "slug": "counting"
+    }
+  ],
+  "acceptance": 62.4,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2007322771,
+    "solvedAt": "2026-05-19T13:28:52Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "19 ms",
+    "runtimeMs": 19,
+    "runtimeBeats": 65.35,
+    "memory": "95.7 MB",
+    "memoryBytes": 95728000,
+    "memoryBeats": 50
+  },
+  "solves": [
+    {
+      "id": 2007322771,
+      "solvedAt": "2026-05-19T13:28:52Z"
+    }
+  ]
+}

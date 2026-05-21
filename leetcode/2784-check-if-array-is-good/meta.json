@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "number": 2784,
+  "slug": "check-if-array-is-good",
+  "title": "Check if Array is Good",
+  "url": "https://leetcode.com/problems/check-if-array-is-good/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ],
+  "acceptance": 57.3,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2002990263,
+    "solvedAt": "2026-05-14T13:14:17Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "26.4 MB",
+    "memoryBytes": 26396000,
+    "memoryBeats": 100
+  },
+  "solves": [
+    {
+      "id": 2002985810,
+      "solvedAt": "2026-05-14T13:07:19Z"
+    },
+    {
+      "id": 2002986555,
+      "solvedAt": "2026-05-14T13:08:28Z"
+    },
+    {
+      "id": 2002988070,
+      "solvedAt": "2026-05-14T13:10:50Z"
+    },
+    {
+      "id": 2002990263,
+      "solvedAt": "2026-05-14T13:14:17Z"
+    }
+  ]
+}

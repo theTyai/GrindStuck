@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 1306,
+  "slug": "jump-game-iii",
+  "title": "Jump Game III",
+  "url": "https://leetcode.com/problems/jump-game-iii/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search"
+    }
+  ],
+  "acceptance": 70.6,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2005845970,
+    "solvedAt": "2026-05-17T19:38:01Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "3 ms",
+    "runtimeMs": 3,
+    "runtimeBeats": 7.02,
+    "memory": "38.6 MB",
+    "memoryBytes": 38604000,
+    "memoryBeats": 5.22
+  },
+  "solves": [
+    {
+      "id": 2005845970,
+      "solvedAt": "2026-05-17T19:38:00Z"
+    }
+  ]
+}

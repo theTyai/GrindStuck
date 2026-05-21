@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 41,
+  "slug": "first-missing-positive",
+  "title": "First Missing Positive",
+  "url": "https://leetcode.com/problems/first-missing-positive/",
+  "difficulty": "Hard",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    }
+  ],
+  "acceptance": 44.3,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2003929000,
+    "solvedAt": "2026-05-15T16:08:17Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "55 MB",
+    "memoryBytes": 54996000,
+    "memoryBeats": 97.99
+  },
+  "solves": [
+    {
+      "id": 2003929000,
+      "solvedAt": "2026-05-15T16:08:16Z"
+    }
+  ]
+}

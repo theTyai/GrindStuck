@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "number": 148,
+  "slug": "sort-list",
+  "title": "Sort List",
+  "url": "https://leetcode.com/problems/sort-list/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Linked List",
+      "slug": "linked-list"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "Divide and Conquer",
+      "slug": "divide-and-conquer"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    },
+    {
+      "name": "Merge Sort",
+      "slug": "merge-sort"
+    }
+  ],
+  "acceptance": 65.8,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2007598039,
+    "solvedAt": "2026-05-19T19:03:22Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "11 ms",
+    "runtimeMs": 11,
+    "runtimeBeats": 90.34,
+    "memory": "57 MB",
+    "memoryBytes": 56964000,
+    "memoryBeats": 75.63
+  },
+  "solves": [
+    {
+      "id": 2007598039,
+      "solvedAt": "2026-05-19T19:03:21Z"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "number": 268,
+  "slug": "missing-number",
+  "title": "Missing Number",
+  "url": "https://leetcode.com/problems/missing-number/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    },
+    {
+      "name": "Bit Manipulation",
+      "slug": "bit-manipulation"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ],
+  "acceptance": 73.1,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2003847048,
+    "solvedAt": "2026-05-15T14:06:11Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "215 ms",
+    "runtimeMs": 215,
+    "runtimeBeats": 5.02,
+    "memory": "21.7 MB",
+    "memoryBytes": 21720000,
+    "memoryBeats": 53.14
+  },
+  "solves": [
+    {
+      "id": 2003845706,
+      "solvedAt": "2026-05-15T14:04:02Z"
+    },
+    {
+      "id": 2003847048,
+      "solvedAt": "2026-05-15T14:06:10Z"
+    }
+  ]
+}
