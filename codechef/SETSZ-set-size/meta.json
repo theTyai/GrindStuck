@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "SETSZ",
+  "contest": "START232C",
+  "slug": "set-size",
+  "title": "Set Size",
+  "url": "https://www.codechef.com/problems/SETSZ",
+  "rating": 1583,
+  "topics": [
+    {
+      "name": "binary-search",
+      "slug": "binary-search"
+    },
+    {
+      "name": "prefix-sum",
+      "slug": "prefix-sum"
+    },
+    {
+      "name": "simple",
+      "slug": "simple"
+    },
+    {
+      "name": "sorting",
+      "slug": "sorting"
+    },
+    {
+      "name": "start232",
+      "slug": "start232"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1255647345,
+    "solvedAt": "2026-04-01T16:26:25Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.61 s",
+    "runtimeMs": 610,
+    "memory": "14.6M",
+    "memoryBytes": 15309210
+  },
+  "solves": [
+    {
+      "id": 1255647345,
+      "solvedAt": "2026-04-01T16:26:00Z"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "MUFFINS3",
+  "contest": "PRACTICE",
+  "slug": "packaging-cupcakes",
+  "title": "Packaging Cupcakes",
+  "url": "https://www.codechef.com/problems/MUFFINS3",
+  "rating": 1023,
+  "topics": [
+    {
+      "name": "Integer Division",
+      "slug": "integer-division"
+    },
+    {
+      "name": "Arithmetic",
+      "slug": "arithmetic"
+    },
+    {
+      "name": "Mathematics",
+      "slug": "mathematics"
+    },
+    {
+      "name": "Basic Math",
+      "slug": "basic-math"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1282909408,
+    "solvedAt": "2026-05-28T20:27:34Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.5M",
+    "memoryBytes": 3670016
+  },
+  "solves": [
+    {
+      "id": 1282909408,
+      "solvedAt": "2026-05-28T20:27:00Z"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "BBXJG01",
+  "contest": "PRACTICE",
+  "slug": "chef-builds-stack",
+  "title": "Chef Builds Stack",
+  "url": "https://www.codechef.com/problems/BBXJG01",
+  "rating": 1050,
+  "topics": [],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1283864403,
+    "solvedAt": "2026-05-31T17:40:22Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.01 s",
+    "runtimeMs": 10,
+    "memory": "3.6M",
+    "memoryBytes": 3774874
+  },
+  "solves": [
+    {
+      "id": 1283864403,
+      "solvedAt": "2026-05-31T17:40:00Z"
+    }
+  ]
+}

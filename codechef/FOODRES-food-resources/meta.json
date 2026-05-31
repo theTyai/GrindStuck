@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "FOODRES",
+  "contest": "START232C",
+  "slug": "food-resources",
+  "title": "Food Resources",
+  "url": "https://www.codechef.com/problems/FOODRES",
+  "rating": 1235,
+  "topics": [
+    {
+      "name": "binary-search",
+      "slug": "binary-search"
+    },
+    {
+      "name": "simple",
+      "slug": "simple"
+    },
+    {
+      "name": "start232",
+      "slug": "start232"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1255547527,
+    "solvedAt": "2026-04-01T15:22:23Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.23 s",
+    "runtimeMs": 230,
+    "memory": "3.9M",
+    "memoryBytes": 4089446
+  },
+  "solves": [
+    {
+      "id": 1255547527,
+      "solvedAt": "2026-04-01T15:22:00Z"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "LCMXE",
+  "contest": "START240C",
+  "slug": "counting-lcm-easy",
+  "title": "Counting LCM (Easy)",
+  "url": "https://www.codechef.com/problems/LCMXE",
+  "rating": 1740,
+  "topics": [
+    {
+      "name": "easy",
+      "slug": "easy"
+    },
+    {
+      "name": "math",
+      "slug": "math"
+    },
+    {
+      "name": "prime-factorization",
+      "slug": "prime-factorization"
+    },
+    {
+      "name": "start240",
+      "slug": "start240"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1282526965,
+    "solvedAt": "2026-05-27T16:22:06Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "1.77 s",
+    "runtimeMs": 1770,
+    "memory": "3.5M",
+    "memoryBytes": 3670016
+  },
+  "solves": [
+    {
+      "id": 1282492267,
+      "solvedAt": "2026-05-27T15:33:00Z"
+    },
+    {
+      "id": 1282526965,
+      "solvedAt": "2026-05-27T16:22:00Z"
+    }
+  ]
+}

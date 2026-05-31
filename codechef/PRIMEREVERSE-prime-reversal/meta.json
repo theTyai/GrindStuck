@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "PRIMEREVERSE",
+  "contest": "PRACTICE",
+  "slug": "prime-reversal",
+  "title": "Prime Reversal",
+  "url": "https://www.codechef.com/problems/PRIMEREVERSE",
+  "rating": 1053,
+  "topics": [
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "ad-hoc",
+      "slug": "ad-hoc"
+    },
+    {
+      "name": "Data Structures",
+      "slug": "data-structures"
+    },
+    {
+      "name": "Algorithms",
+      "slug": "algorithms"
+    },
+    {
+      "name": "Constructive",
+      "slug": "constructive"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1280460752,
+    "solvedAt": "2026-05-21T19:25:50Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.7M",
+    "memoryBytes": 3879731
+  },
+  "solves": [
+    {
+      "id": 1280460752,
+      "solvedAt": "2026-05-21T19:25:00Z"
+    }
+  ]
+}

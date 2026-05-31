@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "P3235",
+  "contest": "START235C",
+  "slug": "balanced-positions-in-a-permutation",
+  "title": "Balanced Positions in a Permutation",
+  "url": "https://www.codechef.com/problems/P3235",
+  "rating": 930,
+  "topics": [
+    {
+      "name": "cakewalk",
+      "slug": "cakewalk"
+    },
+    {
+      "name": "start235",
+      "slug": "start235"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1266251614,
+    "solvedAt": "2026-04-22T14:39:39Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.01 s",
+    "runtimeMs": 10,
+    "memory": "3.5M",
+    "memoryBytes": 3670016
+  },
+  "solves": [
+    {
+      "id": 1266251614,
+      "solvedAt": "2026-04-22T14:39:00Z"
+    }
+  ]
+}

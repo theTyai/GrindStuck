@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "EQBEND",
+  "contest": "START239B",
+  "slug": "beginnings-and-endings",
+  "title": "Beginnings and Endings",
+  "url": "https://www.codechef.com/problems/EQBEND",
+  "rating": 1058,
+  "topics": [
+    {
+      "name": "cakewalk",
+      "slug": "cakewalk"
+    },
+    {
+      "name": "start239",
+      "slug": "start239"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1279925151,
+    "solvedAt": "2026-05-20T14:46:11Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.6M",
+    "memoryBytes": 3774874
+  },
+  "solves": [
+    {
+      "id": 1279925151,
+      "solvedAt": "2026-05-20T14:46:00Z"
+    }
+  ]
+}

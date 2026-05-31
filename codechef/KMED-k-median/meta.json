@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "KMED",
+  "contest": "START233C",
+  "slug": "k-median",
+  "title": "K Median",
+  "url": "https://www.codechef.com/problems/KMED",
+  "rating": 1110,
+  "topics": [
+    {
+      "name": "start233",
+      "slug": "start233"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1259228014,
+    "solvedAt": "2026-04-08T14:44:59Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.5M",
+    "memoryBytes": 3670016
+  },
+  "solves": [
+    {
+      "id": 1259228014,
+      "solvedAt": "2026-04-08T14:44:00Z"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "P1235",
+  "contest": "START235C",
+  "slug": "contest-registration-fee",
+  "title": "Contest Registration Fee",
+  "url": "https://www.codechef.com/problems/P1235",
+  "rating": 172,
+  "topics": [
+    {
+      "name": "cakewalk",
+      "slug": "cakewalk"
+    },
+    {
+      "name": "start235",
+      "slug": "start235"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1266284347,
+    "solvedAt": "2026-04-22T14:58:28Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.5M",
+    "memoryBytes": 3670016
+  },
+  "solves": [
+    {
+      "id": 1266284347,
+      "solvedAt": "2026-04-22T14:58:00Z"
+    }
+  ]
+}

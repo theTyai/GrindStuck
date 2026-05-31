@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "DSCPPAS269P",
+  "contest": "PRACTICE",
+  "slug": "mountain-peak",
+  "title": "Mountain Peak",
+  "url": "https://www.codechef.com/problems/DSCPPAS269P",
+  "rating": 1000,
+  "topics": [],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1283865201,
+    "solvedAt": "2026-05-31T17:43:27Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.02 s",
+    "runtimeMs": 20,
+    "memory": "4.2M",
+    "memoryBytes": 4404019
+  },
+  "solves": [
+    {
+      "id": 1283865201,
+      "solvedAt": "2026-05-31T17:43:00Z"
+    }
+  ]
+}

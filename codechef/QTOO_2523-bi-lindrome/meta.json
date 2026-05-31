@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "QTOO_2523",
+  "contest": "PRACTICE",
+  "slug": "bi-lindrome",
+  "title": "Bi_lindrome!",
+  "url": "https://www.codechef.com/problems/QTOO_2523",
+  "rating": 1095,
+  "topics": [
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Data Structures",
+      "slug": "data-structures"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1281149285,
+    "solvedAt": "2026-05-23T17:03:34Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.5M",
+    "memoryBytes": 3670016
+  },
+  "solves": [
+    {
+      "id": 1281149285,
+      "solvedAt": "2026-05-23T17:03:00Z"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "PSEUDOSORT",
+  "contest": "PRACTICE",
+  "slug": "pseudo-sorted-array",
+  "title": "Pseudo Sorted Array",
+  "url": "https://www.codechef.com/problems/PSEUDOSORT",
+  "rating": 1067,
+  "topics": [
+    {
+      "name": "Implementation",
+      "slug": "implementation"
+    },
+    {
+      "name": "Algorithms",
+      "slug": "algorithms"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1281130922,
+    "solvedAt": "2026-05-23T15:55:34Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.04 s",
+    "runtimeMs": 40,
+    "memory": "3.9M",
+    "memoryBytes": 4089446
+  },
+  "solves": [
+    {
+      "id": 1281130922,
+      "solvedAt": "2026-05-23T15:55:00Z"
+    }
+  ]
+}

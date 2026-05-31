@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "POINTT",
+  "contest": "PRACTICE",
+  "slug": "points-table",
+  "title": "Points Table",
+  "url": "https://www.codechef.com/problems/POINTT",
+  "rating": 314,
+  "topics": [
+    {
+      "name": "cakewalk",
+      "slug": "cakewalk"
+    },
+    {
+      "name": "start240",
+      "slug": "start240"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1283863751,
+    "solvedAt": "2026-05-31T17:38:01Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.5M",
+    "memoryBytes": 3670016
+  },
+  "solves": [
+    {
+      "id": 1283863751,
+      "solvedAt": "2026-05-31T17:38:00Z"
+    }
+  ]
+}

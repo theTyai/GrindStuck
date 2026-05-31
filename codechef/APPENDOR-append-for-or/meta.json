@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "APPENDOR",
+  "contest": "PRACTICE",
+  "slug": "append-for-or",
+  "title": "Append for OR",
+  "url": "https://www.codechef.com/problems/APPENDOR",
+  "rating": 1201,
+  "topics": [
+    {
+      "name": "Bitwise Operation",
+      "slug": "bitwise-operation"
+    },
+    {
+      "name": "Mathematics",
+      "slug": "mathematics"
+    },
+    {
+      "name": "Bit Manipulation",
+      "slug": "bit-manipulation"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1282879084,
+    "solvedAt": "2026-05-28T17:58:47Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.04 s",
+    "runtimeMs": 40,
+    "memory": "3.6M",
+    "memoryBytes": 3774874
+  },
+  "solves": [
+    {
+      "id": 1282879084,
+      "solvedAt": "2026-05-28T17:58:00Z"
+    }
+  ]
+}

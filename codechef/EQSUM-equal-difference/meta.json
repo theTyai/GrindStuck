@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "EQSUM",
+  "contest": "START232C",
+  "slug": "equal-difference",
+  "title": "Equal Difference",
+  "url": "https://www.codechef.com/problems/EQSUM",
+  "rating": 979,
+  "topics": [
+    {
+      "name": "cakewalk",
+      "slug": "cakewalk"
+    },
+    {
+      "name": "map",
+      "slug": "map"
+    },
+    {
+      "name": "sorting",
+      "slug": "sorting"
+    },
+    {
+      "name": "start232",
+      "slug": "start232"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1255465774,
+    "solvedAt": "2026-04-01T14:46:51Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.1 s",
+    "runtimeMs": 100,
+    "memory": "5.4M",
+    "memoryBytes": 5662310
+  },
+  "solves": [
+    {
+      "id": 1255465774,
+      "solvedAt": "2026-04-01T14:46:00Z"
+    }
+  ]
+}

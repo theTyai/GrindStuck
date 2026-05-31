@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "P5235",
+  "contest": "START235C",
+  "slug": "mex-spectrum",
+  "title": "MEX Spectrum",
+  "url": "https://www.codechef.com/problems/P5235",
+  "rating": 1426,
+  "topics": [
+    {
+      "name": "easy",
+      "slug": "easy"
+    },
+    {
+      "name": "start235",
+      "slug": "start235"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1266261038,
+    "solvedAt": "2026-04-22T14:44:37Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.04 s",
+    "runtimeMs": 40,
+    "memory": "3.8M",
+    "memoryBytes": 3984589
+  },
+  "solves": [
+    {
+      "id": 1266261038,
+      "solvedAt": "2026-04-22T14:44:00Z"
+    }
+  ]
+}

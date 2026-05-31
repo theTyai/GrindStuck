@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "COUNTP",
+  "contest": "PRACTICE",
+  "slug": "counting-problem",
+  "title": "Counting Problem",
+  "url": "https://www.codechef.com/problems/COUNTP",
+  "rating": 1065,
+  "topics": [
+    {
+      "name": "Basic Math",
+      "slug": "basic-math"
+    },
+    {
+      "name": "Mathematics",
+      "slug": "mathematics"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1282139670,
+    "solvedAt": "2026-05-26T18:10:13Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.26 s",
+    "runtimeMs": 260,
+    "memory": "3.8M",
+    "memoryBytes": 3984589
+  },
+  "solves": [
+    {
+      "id": 1281133090,
+      "solvedAt": "2026-05-23T16:04:00Z"
+    },
+    {
+      "id": 1282139670,
+      "solvedAt": "2026-05-26T18:10:00Z"
+    }
+  ]
+}

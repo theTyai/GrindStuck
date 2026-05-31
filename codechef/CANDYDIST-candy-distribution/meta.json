@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "CANDYDIST",
+  "contest": "PRACTICE",
+  "slug": "candy-distribution",
+  "title": "Candy Distribution",
+  "url": "https://www.codechef.com/problems/CANDYDIST",
+  "rating": 668,
+  "topics": [
+    {
+      "name": "Basic Programming Concepts",
+      "slug": "basic-programming-concepts"
+    },
+    {
+      "name": "Basic Math",
+      "slug": "basic-math"
+    },
+    {
+      "name": "Mathematics",
+      "slug": "mathematics"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1266232000,
+    "solvedAt": "2026-04-22T14:24:02Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.5M",
+    "memoryBytes": 3670016
+  },
+  "solves": [
+    {
+      "id": 1266232000,
+      "solvedAt": "2026-04-22T14:24:00Z"
+    }
+  ]
+}

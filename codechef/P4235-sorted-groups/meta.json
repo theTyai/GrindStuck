@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "P4235",
+  "contest": "START235C",
+  "slug": "sorted-groups",
+  "title": "Sorted Groups",
+  "url": "https://www.codechef.com/problems/P4235",
+  "rating": 1786,
+  "topics": [
+    {
+      "name": "simple",
+      "slug": "simple"
+    },
+    {
+      "name": "sorting",
+      "slug": "sorting"
+    },
+    {
+      "name": "start235",
+      "slug": "start235"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1266324379,
+    "solvedAt": "2026-04-22T15:28:43Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.01 s",
+    "runtimeMs": 10,
+    "memory": "4.2M",
+    "memoryBytes": 4404019
+  },
+  "solves": [
+    {
+      "id": 1266324379,
+      "solvedAt": "2026-04-22T15:28:00Z"
+    }
+  ]
+}

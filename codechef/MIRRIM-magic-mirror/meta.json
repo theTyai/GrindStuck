@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "MIRRIM",
+  "contest": "START239B",
+  "slug": "magic-mirror",
+  "title": "Magic Mirror",
+  "url": "https://www.codechef.com/problems/MIRRIM",
+  "rating": 1178,
+  "topics": [
+    {
+      "name": "simple",
+      "slug": "simple"
+    },
+    {
+      "name": "start239",
+      "slug": "start239"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1280459515,
+    "solvedAt": "2026-05-21T19:19:41Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.04 s",
+    "runtimeMs": 40,
+    "memory": "3.5M",
+    "memoryBytes": 3670016
+  },
+  "solves": [
+    {
+      "id": 1279975293,
+      "solvedAt": "2026-05-20T15:29:00Z"
+    },
+    {
+      "id": 1280459515,
+      "solvedAt": "2026-05-21T19:19:00Z"
+    }
+  ]
+}

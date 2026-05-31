@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "CHEFSTUD",
+  "contest": "PRACTICE",
+  "slug": "chef-and-his-students",
+  "title": "Chef and his Students",
+  "url": "https://www.codechef.com/problems/CHEFSTUD",
+  "rating": 1047,
+  "topics": [
+    {
+      "name": "ad-hoc",
+      "slug": "ad-hoc"
+    },
+    {
+      "name": "Implementation",
+      "slug": "implementation"
+    },
+    {
+      "name": "Algorithms",
+      "slug": "algorithms"
+    },
+    {
+      "name": "Constructive",
+      "slug": "constructive"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1280456460,
+    "solvedAt": "2026-05-21T19:07:02Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.01 s",
+    "runtimeMs": 10,
+    "memory": "3.6M",
+    "memoryBytes": 3774874
+  },
+  "solves": [
+    {
+      "id": 1280456460,
+      "solvedAt": "2026-05-21T19:07:00Z"
+    }
+  ]
+}

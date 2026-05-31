@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "COUNTAB",
+  "contest": "START240C",
+  "slug": "counting-characters",
+  "title": "Counting Characters ",
+  "url": "https://www.codechef.com/problems/COUNTAB",
+  "rating": 541,
+  "topics": [
+    {
+      "name": "cakewalk",
+      "slug": "cakewalk"
+    },
+    {
+      "name": "start240",
+      "slug": "start240"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1282410379,
+    "solvedAt": "2026-05-27T14:31:42Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.5M",
+    "memoryBytes": 3670016
+  },
+  "solves": [
+    {
+      "id": 1282410379,
+      "solvedAt": "2026-05-27T14:31:00Z"
+    }
+  ]
+}

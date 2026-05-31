@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "CARDSWIPE",
+  "contest": "PRACTICE",
+  "slug": "card-swipe",
+  "title": "Card Swipe",
+  "url": "https://www.codechef.com/problems/CARDSWIPE",
+  "rating": 1172,
+  "topics": [
+    {
+      "name": "Arrays",
+      "slug": "arrays"
+    },
+    {
+      "name": "Simple Algos",
+      "slug": "simple-algos"
+    },
+    {
+      "name": "Data Structures",
+      "slug": "data-structures"
+    },
+    {
+      "name": "Algorithms",
+      "slug": "algorithms"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1276321611,
+    "solvedAt": "2026-05-12T15:54:16Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.25 s",
+    "runtimeMs": 250,
+    "memory": "12.6M",
+    "memoryBytes": 13212058
+  },
+  "solves": [
+    {
+      "id": 1276321611,
+      "solvedAt": "2026-05-12T15:54:00Z"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "ELECTION1",
+  "contest": "PRACTICE",
+  "slug": "election",
+  "title": "Election",
+  "url": "https://www.codechef.com/problems/ELECTION1",
+  "rating": 241,
+  "topics": [
+    {
+      "name": "cakewalk",
+      "slug": "cakewalk"
+    },
+    {
+      "name": "start237",
+      "slug": "start237"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1283106361,
+    "solvedAt": "2026-05-29T10:11:48Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.5M",
+    "memoryBytes": 3670016
+  },
+  "solves": [
+    {
+      "id": 1273607124,
+      "solvedAt": "2026-05-06T21:38:00Z"
+    },
+    {
+      "id": 1283106361,
+      "solvedAt": "2026-05-29T10:11:00Z"
+    }
+  ]
+}

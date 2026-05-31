@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "MAKETRIANGLE",
+  "contest": "PRACTICE",
+  "slug": "make-triangle",
+  "title": "Make Triangle",
+  "url": "https://www.codechef.com/problems/MAKETRIANGLE",
+  "rating": 714,
+  "topics": [
+    {
+      "name": "cakewalk",
+      "slug": "cakewalk"
+    },
+    {
+      "name": "start237",
+      "slug": "start237"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1273764080,
+    "solvedAt": "2026-05-07T06:55:10Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.4M",
+    "memoryBytes": 3565158
+  },
+  "solves": [
+    {
+      "id": 1273764080,
+      "solvedAt": "2026-05-07T06:55:00Z"
+    }
+  ]
+}

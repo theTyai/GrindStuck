@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "ABC7",
+  "contest": "START233C",
+  "slug": "ab-or-c",
+  "title": "AB or C",
+  "url": "https://www.codechef.com/problems/ABC7",
+  "rating": 1373,
+  "topics": [
+    {
+      "name": "set",
+      "slug": "set"
+    },
+    {
+      "name": "start233",
+      "slug": "start233"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1259251657,
+    "solvedAt": "2026-04-08T14:55:03Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.23 s",
+    "runtimeMs": 230,
+    "memory": "11.3M",
+    "memoryBytes": 11848909
+  },
+  "solves": [
+    {
+      "id": 1259251657,
+      "solvedAt": "2026-04-08T14:55:00Z"
+    }
+  ]
+}

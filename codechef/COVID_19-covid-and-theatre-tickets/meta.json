@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "COVID_19",
+  "contest": "PRACTICE",
+  "slug": "covid-and-theatre-tickets",
+  "title": "Covid and Theatre Tickets",
+  "url": "https://www.codechef.com/problems/COVID_19",
+  "rating": 1077,
+  "topics": [
+    {
+      "name": "Integer Division",
+      "slug": "integer-division"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "Observation",
+      "slug": "observation"
+    },
+    {
+      "name": "Mathematics",
+      "slug": "mathematics"
+    },
+    {
+      "name": "Basic Math",
+      "slug": "basic-math"
+    },
+    {
+      "name": "Algorithms",
+      "slug": "algorithms"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1281143774,
+    "solvedAt": "2026-05-23T16:45:26Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.6M",
+    "memoryBytes": 3774874
+  },
+  "solves": [
+    {
+      "id": 1281143774,
+      "solvedAt": "2026-05-23T16:45:00Z"
+    }
+  ]
+}

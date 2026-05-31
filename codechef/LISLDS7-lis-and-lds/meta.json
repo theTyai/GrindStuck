@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "LISLDS7",
+  "contest": "PRACTICE",
+  "slug": "lis-and-lds",
+  "title": "LIS and LDS",
+  "url": "https://www.codechef.com/problems/LISLDS7",
+  "rating": 1822,
+  "topics": [
+    {
+      "name": "simple",
+      "slug": "simple"
+    },
+    {
+      "name": "start216",
+      "slug": "start216"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1283548983,
+    "solvedAt": "2026-05-30T16:59:51Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.01 s",
+    "runtimeMs": 10,
+    "memory": "4.6M",
+    "memoryBytes": 4823450
+  },
+  "solves": [
+    {
+      "id": 1283548983,
+      "solvedAt": "2026-05-30T16:59:00Z"
+    }
+  ]
+}

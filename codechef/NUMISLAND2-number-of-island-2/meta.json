@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "NUMISLAND2",
+  "contest": "PRACTICE",
+  "slug": "number-of-island-2",
+  "title": "Number of island 2",
+  "url": "https://www.codechef.com/problems/NUMISLAND2",
+  "rating": 1850,
+  "topics": [],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1283864935,
+    "solvedAt": "2026-05-31T17:42:29Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.02 s",
+    "runtimeMs": 20,
+    "memory": "11.6M",
+    "memoryBytes": 12163482
+  },
+  "solves": [
+    {
+      "id": 1283864935,
+      "solvedAt": "2026-05-31T17:42:00Z"
+    }
+  ]
+}

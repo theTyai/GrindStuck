@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "LINCHESS",
+  "contest": "PRACTICE",
+  "slug": "chef-and-linear-chess",
+  "title": "Chef and Linear Chess",
+  "url": "https://www.codechef.com/problems/LINCHESS",
+  "rating": 1200,
+  "topics": [
+    {
+      "name": "Basic Math",
+      "slug": "basic-math"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    },
+    {
+      "name": "Mathematics",
+      "slug": "mathematics"
+    },
+    {
+      "name": "Algorithms",
+      "slug": "algorithms"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1282878820,
+    "solvedAt": "2026-05-28T17:57:51Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.5M",
+    "memoryBytes": 3670016
+  },
+  "solves": [
+    {
+      "id": 1282878820,
+      "solvedAt": "2026-05-28T17:57:00Z"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "WECREC",
+  "contest": "START238B",
+  "slug": "wec-rec",
+  "title": "WEC-REC",
+  "url": "https://www.codechef.com/problems/WECREC",
+  "rating": 968,
+  "topics": [
+    {
+      "name": "cakewalk",
+      "slug": "cakewalk"
+    },
+    {
+      "name": "start238",
+      "slug": "start238"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1276798991,
+    "solvedAt": "2026-05-13T14:39:30Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.5M",
+    "memoryBytes": 3670016
+  },
+  "solves": [
+    {
+      "id": 1276798991,
+      "solvedAt": "2026-05-13T14:39:00Z"
+    }
+  ]
+}

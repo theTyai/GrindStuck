@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "CYCYC",
+  "contest": "START240C",
+  "slug": "comfortable-seating",
+  "title": "Comfortable Seating",
+  "url": "https://www.codechef.com/problems/CYCYC",
+  "rating": 874,
+  "topics": [
+    {
+      "name": "cakewalk",
+      "slug": "cakewalk"
+    },
+    {
+      "name": "start240",
+      "slug": "start240"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1282421758,
+    "solvedAt": "2026-05-27T14:37:08Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.5M",
+    "memoryBytes": 3670016
+  },
+  "solves": [
+    {
+      "id": 1282421758,
+      "solvedAt": "2026-05-27T14:37:00Z"
+    }
+  ]
+}

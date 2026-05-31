@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "STRP",
+  "contest": "PRACTICE",
+  "slug": "string-protocol",
+  "title": "String protocol",
+  "url": "https://www.codechef.com/problems/STRP",
+  "rating": 1065,
+  "topics": [
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "Algorithms",
+      "slug": "algorithms"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1280463158,
+    "solvedAt": "2026-05-21T19:37:54Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.6M",
+    "memoryBytes": 3774874
+  },
+  "solves": [
+    {
+      "id": 1280463158,
+      "solvedAt": "2026-05-21T19:37:00Z"
+    }
+  ]
+}

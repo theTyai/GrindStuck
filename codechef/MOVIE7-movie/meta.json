@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "MOVIE7",
+  "contest": "START233C",
+  "slug": "movie",
+  "title": "Movie",
+  "url": "https://www.codechef.com/problems/MOVIE7",
+  "rating": 576,
+  "topics": [
+    {
+      "name": "start233",
+      "slug": "start233"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1259213794,
+    "solvedAt": "2026-04-08T14:39:45Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.5M",
+    "memoryBytes": 3670016
+  },
+  "solves": [
+    {
+      "id": 1259213794,
+      "solvedAt": "2026-04-08T14:39:00Z"
+    }
+  ]
+}

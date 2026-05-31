@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "RVBS",
+  "contest": "START240C",
+  "slug": "binary-smile",
+  "title": "Binary Smile",
+  "url": "https://www.codechef.com/problems/RVBS",
+  "rating": 1257,
+  "topics": [
+    {
+      "name": "simple",
+      "slug": "simple"
+    },
+    {
+      "name": "start240",
+      "slug": "start240"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1282441763,
+    "solvedAt": "2026-05-27T14:48:34Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.02 s",
+    "runtimeMs": 20,
+    "memory": "4M",
+    "memoryBytes": 4194304
+  },
+  "solves": [
+    {
+      "id": 1282441763,
+      "solvedAt": "2026-05-27T14:48:00Z"
+    }
+  ]
+}

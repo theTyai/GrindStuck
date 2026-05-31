@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "ODDPREFSUM",
+  "contest": "PRACTICE",
+  "slug": "all-odd-prefix-sums",
+  "title": "All Odd Prefix Sums",
+  "url": "https://www.codechef.com/problems/ODDPREFSUM",
+  "rating": 1085,
+  "topics": [
+    {
+      "name": "cakewalk",
+      "slug": "cakewalk"
+    },
+    {
+      "name": "start197",
+      "slug": "start197"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1281465743,
+    "solvedAt": "2026-05-24T17:54:31Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.5M",
+    "memoryBytes": 3670016
+  },
+  "solves": [
+    {
+      "id": 1281465743,
+      "solvedAt": "2026-05-24T17:54:00Z"
+    }
+  ]
+}

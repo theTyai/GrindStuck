@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "P2235",
+  "contest": "START235C",
+  "slug": "recover-palindrome",
+  "title": "Recover Palindrome",
+  "url": "https://www.codechef.com/problems/P2235",
+  "rating": 825,
+  "topics": [
+    {
+      "name": "cakewalk",
+      "slug": "cakewalk"
+    },
+    {
+      "name": "start235",
+      "slug": "start235"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1266242829,
+    "solvedAt": "2026-04-22T14:35:13Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.04 s",
+    "runtimeMs": 40,
+    "memory": "3.6M",
+    "memoryBytes": 3774874
+  },
+  "solves": [
+    {
+      "id": 1266242829,
+      "solvedAt": "2026-04-22T14:35:00Z"
+    }
+  ]
+}
