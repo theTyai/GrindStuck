@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 1004,
+  "slug": "max-consecutive-ones-iii",
+  "title": "Max Consecutive Ones III",
+  "url": "https://leetcode.com/problems/max-consecutive-ones-iii/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    },
+    {
+      "name": "Sliding Window",
+      "slug": "sliding-window"
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum"
+    }
+  ],
+  "acceptance": 68.7,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2021059296,
+    "solvedAt": "2026-06-03T09:05:09Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "69.6 MB",
+    "memoryBytes": 69576000,
+    "memoryBeats": 100
+  },
+  "solves": [
+    {
+      "id": 2021059296,
+      "solvedAt": "2026-06-03T09:05:08Z"
+    }
+  ]
+}

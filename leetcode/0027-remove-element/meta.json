@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 27,
+  "slug": "remove-element",
+  "title": "Remove Element",
+  "url": "https://leetcode.com/problems/remove-element/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    }
+  ],
+  "acceptance": 62.9,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2014953428,
+    "solvedAt": "2026-05-27T21:21:12Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "11.8 MB",
+    "memoryBytes": 11812000,
+    "memoryBeats": 24.68
+  },
+  "solves": [
+    {
+      "id": 2014953428,
+      "solvedAt": "2026-05-27T21:21:11Z"
+    }
+  ]
+}

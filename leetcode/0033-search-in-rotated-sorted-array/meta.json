@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 33,
+  "slug": "search-in-rotated-sorted-array",
+  "title": "Search in Rotated Sorted Array",
+  "url": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    }
+  ],
+  "acceptance": 46,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2009710393,
+    "solvedAt": "2026-05-22T07:42:44Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "15.1 MB",
+    "memoryBytes": 15112000,
+    "memoryBeats": 44.07
+  },
+  "solves": [
+    {
+      "id": 2009710393,
+      "solvedAt": "2026-05-22T07:42:44Z"
+    }
+  ]
+}

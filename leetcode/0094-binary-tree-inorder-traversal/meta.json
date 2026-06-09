@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 94,
+  "slug": "binary-tree-inorder-traversal",
+  "title": "Binary Tree Inorder Traversal",
+  "url": "https://leetcode.com/problems/binary-tree-inorder-traversal/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Stack",
+      "slug": "stack"
+    },
+    {
+      "name": "Tree",
+      "slug": "tree"
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree"
+    }
+  ],
+  "acceptance": 80.9,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2020593454,
+    "solvedAt": "2026-06-02T20:07:13Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "10.8 MB",
+    "memoryBytes": 10788000,
+    "memoryBeats": 75.58
+  },
+  "solves": [
+    {
+      "id": 2020593454,
+      "solvedAt": "2026-06-02T20:07:13Z"
+    }
+  ]
+}

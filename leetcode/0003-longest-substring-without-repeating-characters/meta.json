@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 3,
+  "slug": "longest-substring-without-repeating-characters",
+  "title": "Longest Substring Without Repeating Characters",
+  "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Sliding Window",
+      "slug": "sliding-window"
+    }
+  ],
+  "acceptance": 40.3,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2018877873,
+    "solvedAt": "2026-06-01T08:02:24Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "15 ms",
+    "runtimeMs": 15,
+    "runtimeBeats": 72.08,
+    "memory": "14.2 MB",
+    "memoryBytes": 14236000,
+    "memoryBeats": 100
+  },
+  "solves": [
+    {
+      "id": 2018877873,
+      "solvedAt": "2026-06-01T08:02:23Z"
+    }
+  ]
+}

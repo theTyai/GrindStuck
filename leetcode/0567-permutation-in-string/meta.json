@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "number": 567,
+  "slug": "permutation-in-string",
+  "title": "Permutation in String",
+  "url": "https://leetcode.com/problems/permutation-in-string/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Sliding Window",
+      "slug": "sliding-window"
+    }
+  ],
+  "acceptance": 50.1,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2017529443,
+    "solvedAt": "2026-05-30T19:13:36Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "8 ms",
+    "runtimeMs": 8,
+    "runtimeBeats": 30.71,
+    "memory": "10.8 MB",
+    "memoryBytes": 10752000,
+    "memoryBeats": 22.26
+  },
+  "solves": [
+    {
+      "id": 2015565169,
+      "solvedAt": "2026-05-28T14:26:08Z"
+    },
+    {
+      "id": 2017529443,
+      "solvedAt": "2026-05-30T19:13:35Z"
+    }
+  ]
+}

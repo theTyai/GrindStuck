@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 5,
+  "slug": "longest-palindromic-substring",
+  "title": "Longest Palindromic Substring",
+  "url": "https://leetcode.com/problems/longest-palindromic-substring/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    },
+    {
+      "name": "Manacher",
+      "slug": "manacher"
+    }
+  ],
+  "acceptance": 39.1,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2010205243,
+    "solvedAt": "2026-05-22T19:14:50Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "1013 ms",
+    "runtimeMs": 1013,
+    "runtimeBeats": 5,
+    "memory": "22.2 MB",
+    "memoryBytes": 22164000,
+    "memoryBeats": 24.08
+  },
+  "solves": [
+    {
+      "id": 2010205243,
+      "solvedAt": "2026-05-22T19:14:50Z"
+    }
+  ]
+}

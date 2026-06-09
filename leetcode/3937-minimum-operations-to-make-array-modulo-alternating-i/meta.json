@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 3937,
+  "slug": "minimum-operations-to-make-array-modulo-alternating-i",
+  "title": "Minimum Operations to Make Array Modulo Alternating I",
+  "url": "https://leetcode.com/problems/minimum-operations-to-make-array-modulo-alternating-i/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Enumeration",
+      "slug": "enumeration"
+    }
+  ],
+  "acceptance": 46.1,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2010850351,
+    "solvedAt": "2026-05-23T14:57:44Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "218 ms",
+    "runtimeMs": 218,
+    "runtimeBeats": 14.82,
+    "memory": "23.9 MB",
+    "memoryBytes": 23920000,
+    "memoryBeats": 69.44
+  },
+  "solves": [
+    {
+      "id": 2010850351,
+      "solvedAt": "2026-05-23T14:57:44Z"
+    }
+  ]
+}

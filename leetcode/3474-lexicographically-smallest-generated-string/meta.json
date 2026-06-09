@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 3474,
+  "slug": "lexicographically-smallest-generated-string",
+  "title": "Lexicographically Smallest Generated String",
+  "url": "https://leetcode.com/problems/lexicographically-smallest-generated-string/",
+  "difficulty": "Hard",
+  "topics": [
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "String Matching",
+      "slug": "string-matching"
+    }
+  ],
+  "acceptance": 53.5,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2023629052,
+    "solvedAt": "2026-06-05T19:38:02Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "35 ms",
+    "runtimeMs": 35,
+    "runtimeBeats": 44.86,
+    "memory": "12.4 MB",
+    "memoryBytes": 12404000,
+    "memoryBeats": 32.71
+  },
+  "solves": [
+    {
+      "id": 2023629052,
+      "solvedAt": "2026-06-05T19:38:02Z"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 3954,
+  "slug": "sum-of-compatible-numbers-in-range-i",
+  "title": "Sum of Compatible Numbers in Range I",
+  "url": "https://leetcode.com/problems/sum-of-compatible-numbers-in-range-i/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    },
+    {
+      "name": "Bit Manipulation",
+      "slug": "bit-manipulation"
+    },
+    {
+      "name": "Enumeration",
+      "slug": "enumeration"
+    }
+  ],
+  "acceptance": 58.8,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2024838957,
+    "solvedAt": "2026-06-07T02:33:37Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "8.5 MB",
+    "memoryBytes": 8504000,
+    "memoryBeats": 66.08
+  },
+  "solves": [
+    {
+      "id": 2024838957,
+      "solvedAt": "2026-06-07T02:33:37Z"
+    }
+  ]
+}

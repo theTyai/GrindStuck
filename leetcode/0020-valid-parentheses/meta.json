@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 20,
+  "slug": "valid-parentheses",
+  "title": "Valid Parentheses",
+  "url": "https://leetcode.com/problems/valid-parentheses/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Stack",
+      "slug": "stack"
+    },
+    {
+      "name": "Bracket Sequences",
+      "slug": "bracket-sequences"
+    }
+  ],
+  "acceptance": 45.6,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2019230932,
+    "solvedAt": "2026-06-01T15:05:18Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "8.9 MB",
+    "memoryBytes": 8944000,
+    "memoryBeats": 23.48
+  },
+  "solves": [
+    {
+      "id": 2019230932,
+      "solvedAt": "2026-06-01T15:05:17Z"
+    }
+  ]
+}

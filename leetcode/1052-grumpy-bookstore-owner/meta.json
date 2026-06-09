@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 1052,
+  "slug": "grumpy-bookstore-owner",
+  "title": "Grumpy Bookstore Owner",
+  "url": "https://leetcode.com/problems/grumpy-bookstore-owner/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Sliding Window",
+      "slug": "sliding-window"
+    }
+  ],
+  "acceptance": 64.3,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2015882300,
+    "solvedAt": "2026-05-28T21:25:44Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "35.9 MB",
+    "memoryBytes": 35888000,
+    "memoryBeats": 18.74
+  },
+  "solves": [
+    {
+      "id": 2015882300,
+      "solvedAt": "2026-05-28T21:25:44Z"
+    }
+  ]
+}

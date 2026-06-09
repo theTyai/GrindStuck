@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 2196,
+  "slug": "create-binary-tree-from-descriptions",
+  "title": "Create Binary Tree From Descriptions",
+  "url": "https://leetcode.com/problems/create-binary-tree-from-descriptions/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Tree",
+      "slug": "tree"
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree"
+    }
+  ],
+  "acceptance": 83.9,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2026618269,
+    "solvedAt": "2026-06-08T16:58:01Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "196 ms",
+    "runtimeMs": 196,
+    "runtimeBeats": 85.91,
+    "memory": "279 MB",
+    "memoryBytes": 279016000,
+    "memoryBeats": 45.25
+  },
+  "solves": [
+    {
+      "id": 2026618269,
+      "solvedAt": "2026-06-08T16:58:00Z"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 73,
+  "slug": "set-matrix-zeroes",
+  "title": "Set Matrix Zeroes",
+  "url": "https://leetcode.com/problems/set-matrix-zeroes/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    }
+  ],
+  "acceptance": 64,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2022453413,
+    "solvedAt": "2026-06-04T16:01:32Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "20.8 MB",
+    "memoryBytes": 20772000,
+    "memoryBeats": 95.93
+  },
+  "solves": [
+    {
+      "id": 1969990449,
+      "solvedAt": "2026-04-05T20:20:54Z"
+    },
+    {
+      "id": 2022453413,
+      "solvedAt": "2026-06-04T16:01:32Z"
+    }
+  ]
+}

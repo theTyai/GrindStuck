@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 3946,
+  "slug": "maximum-number-of-items-from-sale-i",
+  "title": "Maximum Number of Items From Sale I",
+  "url": "https://leetcode.com/problems/maximum-number-of-items-from-sale-i/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    }
+  ],
+  "acceptance": 57.6,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2017697309,
+    "solvedAt": "2026-05-31T02:46:36Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "176 ms",
+    "runtimeMs": 176,
+    "runtimeBeats": 32.99,
+    "memory": "131.7 MB",
+    "memoryBytes": 131736000,
+    "memoryBeats": 17.13
+  },
+  "solves": [
+    {
+      "id": 2017697309,
+      "solvedAt": "2026-05-31T02:46:35Z"
+    }
+  ]
+}

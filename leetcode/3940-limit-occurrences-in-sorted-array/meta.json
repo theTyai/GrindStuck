@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 3940,
+  "slug": "limit-occurrences-in-sorted-array",
+  "title": "Limit Occurrences in Sorted Array",
+  "url": "https://leetcode.com/problems/limit-occurrences-in-sorted-array/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    }
+  ],
+  "acceptance": 72.7,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2011251330,
+    "solvedAt": "2026-05-24T02:34:13Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "33.9 MB",
+    "memoryBytes": 33896000,
+    "memoryBeats": 13.28
+  },
+  "solves": [
+    {
+      "id": 2011251330,
+      "solvedAt": "2026-05-24T02:34:13Z"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 633,
+  "slug": "sum-of-square-numbers",
+  "title": "Sum of Square Numbers",
+  "url": "https://leetcode.com/problems/sum-of-square-numbers/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    }
+  ],
+  "acceptance": 37.2,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2008842865,
+    "solvedAt": "2026-05-21T08:09:54Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "203 ms",
+    "runtimeMs": 203,
+    "runtimeBeats": 5.06,
+    "memory": "73.5 MB",
+    "memoryBytes": 73508000,
+    "memoryBeats": 19.41
+  },
+  "solves": [
+    {
+      "id": 2008842865,
+      "solvedAt": "2026-05-21T08:09:54Z"
+    }
+  ]
+}

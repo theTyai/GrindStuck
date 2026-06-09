@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 24,
+  "slug": "swap-nodes-in-pairs",
+  "title": "Swap Nodes in Pairs",
+  "url": "https://leetcode.com/problems/swap-nodes-in-pairs/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Linked List",
+      "slug": "linked-list"
+    },
+    {
+      "name": "Recursion",
+      "slug": "recursion"
+    }
+  ],
+  "acceptance": 70.6,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2014952473,
+    "solvedAt": "2026-05-27T21:18:27Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "11.2 MB",
+    "memoryBytes": 11196000,
+    "memoryBeats": 41.31
+  },
+  "solves": [
+    {
+      "id": 2014952473,
+      "solvedAt": "2026-05-27T21:18:26Z"
+    }
+  ]
+}

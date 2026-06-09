@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 3121,
+  "slug": "count-the-number-of-special-characters-ii",
+  "title": "Count the Number of Special Characters II",
+  "url": "https://leetcode.com/problems/count-the-number-of-special-characters-ii/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    }
+  ],
+  "acceptance": 60.4,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2014583408,
+    "solvedAt": "2026-05-27T12:57:52Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "62 ms",
+    "runtimeMs": 62,
+    "runtimeBeats": 94.92,
+    "memory": "24.2 MB",
+    "memoryBytes": 24172000,
+    "memoryBeats": 80.74
+  },
+  "solves": [
+    {
+      "id": 2014583408,
+      "solvedAt": "2026-05-27T12:57:52Z"
+    }
+  ]
+}

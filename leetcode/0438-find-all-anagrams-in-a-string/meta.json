@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 438,
+  "slug": "find-all-anagrams-in-a-string",
+  "title": "Find All Anagrams in a String",
+  "url": "https://leetcode.com/problems/find-all-anagrams-in-a-string/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Sliding Window",
+      "slug": "sliding-window"
+    }
+  ],
+  "acceptance": 54.9,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2015552725,
+    "solvedAt": "2026-05-28T14:10:27Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "26 ms",
+    "runtimeMs": 26,
+    "runtimeBeats": 19.05,
+    "memory": "14.8 MB",
+    "memoryBytes": 14772000,
+    "memoryBeats": 17.45
+  },
+  "solves": [
+    {
+      "id": 2015529493,
+      "solvedAt": "2026-05-28T13:40:54Z"
+    },
+    {
+      "id": 2015552725,
+      "solvedAt": "2026-05-28T14:10:27Z"
+    }
+  ]
+}

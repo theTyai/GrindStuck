@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 3941,
+  "slug": "password-strength",
+  "title": "Password Strength",
+  "url": "https://leetcode.com/problems/password-strength/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    }
+  ],
+  "acceptance": 74.9,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2011279364,
+    "solvedAt": "2026-05-24T02:47:33Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "11 ms",
+    "runtimeMs": 11,
+    "runtimeBeats": 77.04,
+    "memory": "17.6 MB",
+    "memoryBytes": 17552000,
+    "memoryBeats": 49.81
+  },
+  "solves": [
+    {
+      "id": 2011279364,
+      "solvedAt": "2026-05-24T02:47:32Z"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 3936,
+  "slug": "minimum-swaps-to-move-zeros-to-end",
+  "title": "Minimum Swaps to Move Zeros to End",
+  "url": "https://leetcode.com/problems/minimum-swaps-to-move-zeros-to-end/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    }
+  ],
+  "acceptance": 59.7,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2010830109,
+    "solvedAt": "2026-05-23T14:40:44Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "31.6 MB",
+    "memoryBytes": 31616000,
+    "memoryBeats": 74.4
+  },
+  "solves": [
+    {
+      "id": 2010830109,
+      "solvedAt": "2026-05-23T14:40:43Z"
+    }
+  ]
+}

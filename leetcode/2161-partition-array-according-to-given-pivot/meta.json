@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 2161,
+  "slug": "partition-array-according-to-given-pivot",
+  "title": "Partition Array According to Given Pivot",
+  "url": "https://leetcode.com/problems/partition-array-according-to-given-pivot/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "Simulation",
+      "slug": "simulation"
+    }
+  ],
+  "acceptance": 90.7,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2026616154,
+    "solvedAt": "2026-06-08T16:56:08Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "10 ms",
+    "runtimeMs": 10,
+    "runtimeBeats": 60.18,
+    "memory": "133.5 MB",
+    "memoryBytes": 133488000,
+    "memoryBeats": 44.25
+  },
+  "solves": [
+    {
+      "id": 2026616154,
+      "solvedAt": "2026-06-08T16:56:08Z"
+    }
+  ]
+}

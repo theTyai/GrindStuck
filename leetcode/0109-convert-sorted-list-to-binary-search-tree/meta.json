@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "number": 109,
+  "slug": "convert-sorted-list-to-binary-search-tree",
+  "title": "Convert Sorted List to Binary Search Tree",
+  "url": "https://leetcode.com/problems/convert-sorted-list-to-binary-search-tree/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Linked List",
+      "slug": "linked-list"
+    },
+    {
+      "name": "Divide and Conquer",
+      "slug": "divide-and-conquer"
+    },
+    {
+      "name": "Tree",
+      "slug": "tree"
+    },
+    {
+      "name": "Binary Search Tree",
+      "slug": "binary-search-tree"
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree"
+    }
+  ],
+  "acceptance": 67.8,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2026620763,
+    "solvedAt": "2026-06-08T17:00:04Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "4 ms",
+    "runtimeMs": 4,
+    "runtimeBeats": 98.51,
+    "memory": "33.5 MB",
+    "memoryBytes": 33472000,
+    "memoryBeats": 7.74
+  },
+  "solves": [
+    {
+      "id": 2026620763,
+      "solvedAt": "2026-06-08T17:00:04Z"
+    }
+  ]
+}

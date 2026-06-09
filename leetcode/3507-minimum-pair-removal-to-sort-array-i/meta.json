@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "number": 3507,
+  "slug": "minimum-pair-removal-to-sort-array-i",
+  "title": "Minimum Pair Removal to Sort Array I",
+  "url": "https://leetcode.com/problems/minimum-pair-removal-to-sort-array-i/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Linked List",
+      "slug": "linked-list"
+    },
+    {
+      "name": "Heap (Priority Queue)",
+      "slug": "heap-priority-queue"
+    },
+    {
+      "name": "Simulation",
+      "slug": "simulation"
+    },
+    {
+      "name": "Doubly-Linked List",
+      "slug": "doubly-linked-list"
+    },
+    {
+      "name": "Ordered Set",
+      "slug": "ordered-set"
+    }
+  ],
+  "acceptance": 65.2,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2010227554,
+    "solvedAt": "2026-05-22T19:59:37Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "5 ms",
+    "runtimeMs": 5,
+    "runtimeBeats": 10.7,
+    "memory": "27.8 MB",
+    "memoryBytes": 27768000,
+    "memoryBeats": 12.81
+  },
+  "solves": [
+    {
+      "id": 2010227382,
+      "solvedAt": "2026-05-22T19:59:13Z"
+    },
+    {
+      "id": 2010227554,
+      "solvedAt": "2026-05-22T19:59:37Z"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 643,
+  "slug": "maximum-average-subarray-i",
+  "title": "Maximum Average Subarray I",
+  "url": "https://leetcode.com/problems/maximum-average-subarray-i/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Sliding Window",
+      "slug": "sliding-window"
+    }
+  ],
+  "acceptance": 49.7,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2015466193,
+    "solvedAt": "2026-05-28T12:16:19Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "113.8 MB",
+    "memoryBytes": 113780000,
+    "memoryBeats": 23.66
+  },
+  "solves": [
+    {
+      "id": 2015466193,
+      "solvedAt": "2026-05-28T12:16:18Z"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 3945,
+  "slug": "digit-frequency-score",
+  "title": "Digit Frequency Score",
+  "url": "https://leetcode.com/problems/digit-frequency-score/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Math",
+      "slug": "math"
+    }
+  ],
+  "acceptance": 90.7,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2017673891,
+    "solvedAt": "2026-05-31T02:31:52Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "2 ms",
+    "runtimeMs": 2,
+    "runtimeBeats": 25.87,
+    "memory": "9.2 MB",
+    "memoryBytes": 9220000,
+    "memoryBeats": 19.05
+  },
+  "solves": [
+    {
+      "id": 2017673891,
+      "solvedAt": "2026-05-31T02:31:51Z"
+    }
+  ]
+}

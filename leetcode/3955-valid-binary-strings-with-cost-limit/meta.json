@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 3955,
+  "slug": "valid-binary-strings-with-cost-limit",
+  "title": "Valid Binary Strings With Cost Limit",
+  "url": "https://leetcode.com/problems/valid-binary-strings-with-cost-limit/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Backtracking",
+      "slug": "backtracking"
+    },
+    {
+      "name": "Bit Manipulation",
+      "slug": "bit-manipulation"
+    },
+    {
+      "name": "Enumeration",
+      "slug": "enumeration"
+    }
+  ],
+  "acceptance": 78.6,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2024850850,
+    "solvedAt": "2026-06-07T02:37:47Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "31 ms",
+    "runtimeMs": 31,
+    "runtimeBeats": 23.02,
+    "memory": "31.5 MB",
+    "memoryBytes": 31508000,
+    "memoryBeats": 43.77
+  },
+  "solves": [
+    {
+      "id": 2024850850,
+      "solvedAt": "2026-06-07T02:37:46Z"
+    }
+  ]
+}

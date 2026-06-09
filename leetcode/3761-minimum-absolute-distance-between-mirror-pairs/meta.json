@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 3761,
+  "slug": "minimum-absolute-distance-between-mirror-pairs",
+  "title": "Minimum Absolute Distance Between Mirror Pairs",
+  "url": "https://leetcode.com/problems/minimum-absolute-distance-between-mirror-pairs/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Math",
+      "slug": "math"
+    }
+  ],
+  "acceptance": 59,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2019453830,
+    "solvedAt": "2026-06-01T18:32:35Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "95 ms",
+    "runtimeMs": 95,
+    "runtimeBeats": 98.7,
+    "memory": "131.7 MB",
+    "memoryBytes": 131732000,
+    "memoryBeats": 99.57
+  },
+  "solves": [
+    {
+      "id": 2019453830,
+      "solvedAt": "2026-06-01T18:32:35Z"
+    }
+  ]
+}

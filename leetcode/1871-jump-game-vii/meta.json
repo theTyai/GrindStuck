@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 1871,
+  "slug": "jump-game-vii",
+  "title": "Jump Game VII",
+  "url": "https://leetcode.com/problems/jump-game-vii/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    },
+    {
+      "name": "Sliding Window",
+      "slug": "sliding-window"
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum"
+    }
+  ],
+  "acceptance": 35.8,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2012834674,
+    "solvedAt": "2026-05-25T17:04:58Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "9 ms",
+    "runtimeMs": 9,
+    "runtimeBeats": 82.7,
+    "memory": "24.7 MB",
+    "memoryBytes": 24660000,
+    "memoryBeats": 30.2
+  },
+  "solves": [
+    {
+      "id": 2012834674,
+      "solvedAt": "2026-05-25T17:04:57Z"
+    }
+  ]
+}

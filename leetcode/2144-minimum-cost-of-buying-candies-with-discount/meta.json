@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 2144,
+  "slug": "minimum-cost-of-buying-candies-with-discount",
+  "title": "Minimum Cost of Buying Candies With Discount",
+  "url": "https://leetcode.com/problems/minimum-cost-of-buying-candies-with-discount/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ],
+  "acceptance": 71.6,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2018792174,
+    "solvedAt": "2026-06-01T06:29:52Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "3 ms",
+    "runtimeMs": 3,
+    "runtimeBeats": 7.06,
+    "memory": "14.3 MB",
+    "memoryBytes": 14288000,
+    "memoryBeats": 45.36
+  },
+  "solves": [
+    {
+      "id": 2018792174,
+      "solvedAt": "2026-06-01T06:29:51Z"
+    }
+  ]
+}
