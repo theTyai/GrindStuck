@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "platform": "codeforces",
+  "problem": "2236B",
+  "contestId": 2236,
+  "index": "B",
+  "slug": "tatar-tv-show",
+  "title": "Tatar TV Show",
+  "url": "https://codeforces.com/problemset/problem/2236/B",
+  "rating": 800,
+  "topics": [
+    {
+      "name": "greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "math",
+      "slug": "math"
+    },
+    {
+      "name": "strings",
+      "slug": "strings"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 378353564,
+    "solvedAt": "2026-06-12T14:59:52Z",
+    "lang": "cpp",
+    "langName": "C++20 (GCC 13-64)",
+    "runtime": "62 ms",
+    "runtimeMs": 62,
+    "memory": "0 KB",
+    "memoryBytes": 0
+  },
+  "solves": [
+    {
+      "id": 378353564,
+      "solvedAt": "2026-06-12T14:59:52Z"
+    }
+  ]
+}
