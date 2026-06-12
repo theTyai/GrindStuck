@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "platform": "codeforces",
+  "problem": "2004A",
+  "contestId": 2004,
+  "index": "A",
+  "slug": "closest-point",
+  "title": "Closest Point",
+  "url": "https://codeforces.com/problemset/problem/2004/A",
+  "rating": 800,
+  "topics": [
+    {
+      "name": "implementation",
+      "slug": "implementation"
+    },
+    {
+      "name": "math",
+      "slug": "math"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 374638700,
+    "solvedAt": "2026-05-15T16:53:53Z",
+    "lang": "cpp",
+    "langName": "C++20 (GCC 13-64)",
+    "runtime": "46 ms",
+    "runtimeMs": 46,
+    "memory": "100 KB",
+    "memoryBytes": 102400
+  },
+  "solves": [
+    {
+      "id": 374638700,
+      "solvedAt": "2026-05-15T16:53:53Z"
+    }
+  ]
+}

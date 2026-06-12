@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "platform": "codeforces",
+  "problem": "514A",
+  "contestId": 514,
+  "index": "A",
+  "slug": "chewba-ca-and-number",
+  "title": "Chewbaсca and Number",
+  "url": "https://codeforces.com/problemset/problem/514/A",
+  "rating": 1200,
+  "topics": [
+    {
+      "name": "greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "implementation",
+      "slug": "implementation"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 376915292,
+    "solvedAt": "2026-06-01T16:03:56Z",
+    "lang": "cpp",
+    "langName": "C++20 (GCC 13-64)",
+    "runtime": "46 ms",
+    "runtimeMs": 46,
+    "memory": "100 KB",
+    "memoryBytes": 102400
+  },
+  "solves": [
+    {
+      "id": 376915292,
+      "solvedAt": "2026-06-01T16:03:56Z"
+    }
+  ]
+}

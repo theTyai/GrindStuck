@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "platform": "codeforces",
+  "problem": "1788A",
+  "contestId": 1788,
+  "index": "A",
+  "slug": "one-and-two",
+  "title": "One and Two",
+  "url": "https://codeforces.com/problemset/problem/1788/A",
+  "rating": 800,
+  "topics": [
+    {
+      "name": "brute force",
+      "slug": "brute-force"
+    },
+    {
+      "name": "implementation",
+      "slug": "implementation"
+    },
+    {
+      "name": "math",
+      "slug": "math"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 374525838,
+    "solvedAt": "2026-05-14T15:53:06Z",
+    "lang": "cpp",
+    "langName": "C++20 (GCC 13-64)",
+    "runtime": "78 ms",
+    "runtimeMs": 78,
+    "memory": "100 KB",
+    "memoryBytes": 102400
+  },
+  "solves": [
+    {
+      "id": 374525838,
+      "solvedAt": "2026-05-14T15:53:06Z"
+    }
+  ]
+}

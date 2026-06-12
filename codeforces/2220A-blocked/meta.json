@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "platform": "codeforces",
+  "problem": "2220A",
+  "contestId": 2220,
+  "index": "A",
+  "slug": "blocked",
+  "title": "Blocked",
+  "url": "https://codeforces.com/problemset/problem/2220/A",
+  "rating": 800,
+  "topics": [
+    {
+      "name": "greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "sortings",
+      "slug": "sortings"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 374644354,
+    "solvedAt": "2026-05-15T17:46:02Z",
+    "lang": "cpp",
+    "langName": "C++20 (GCC 13-64)",
+    "runtime": "62 ms",
+    "runtimeMs": 62,
+    "memory": "100 KB",
+    "memoryBytes": 102400
+  },
+  "solves": [
+    {
+      "id": 370970023,
+      "solvedAt": "2026-04-13T14:47:25Z"
+    },
+    {
+      "id": 374644354,
+      "solvedAt": "2026-05-15T17:46:02Z"
+    }
+  ]
+}

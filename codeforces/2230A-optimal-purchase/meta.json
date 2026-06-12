@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "platform": "codeforces",
+  "problem": "2230A",
+  "contestId": 2230,
+  "index": "A",
+  "slug": "optimal-purchase",
+  "title": "Optimal Purchase",
+  "url": "https://codeforces.com/problemset/problem/2230/A",
+  "rating": 800,
+  "topics": [
+    {
+      "name": "implementation",
+      "slug": "implementation"
+    },
+    {
+      "name": "math",
+      "slug": "math"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 375081679,
+    "solvedAt": "2026-05-18T14:41:32Z",
+    "lang": "cpp",
+    "langName": "C++20 (GCC 13-64)",
+    "runtime": "93 ms",
+    "runtimeMs": 93,
+    "memory": "0 KB",
+    "memoryBytes": 0
+  },
+  "solves": [
+    {
+      "id": 375081679,
+      "solvedAt": "2026-05-18T14:41:32Z"
+    }
+  ]
+}

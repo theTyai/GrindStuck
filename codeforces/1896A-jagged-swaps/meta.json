@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "platform": "codeforces",
+  "problem": "1896A",
+  "contestId": 1896,
+  "index": "A",
+  "slug": "jagged-swaps",
+  "title": "Jagged Swaps",
+  "url": "https://codeforces.com/problemset/problem/1896/A",
+  "rating": 800,
+  "topics": [
+    {
+      "name": "sortings",
+      "slug": "sortings"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 375578839,
+    "solvedAt": "2026-05-21T22:56:32Z",
+    "lang": "cpp",
+    "langName": "C++20 (GCC 13-64)",
+    "runtime": "62 ms",
+    "runtimeMs": 62,
+    "memory": "0 KB",
+    "memoryBytes": 0
+  },
+  "solves": [
+    {
+      "id": 352445240,
+      "solvedAt": "2025-12-07T19:10:24Z"
+    },
+    {
+      "id": 375578839,
+      "solvedAt": "2026-05-21T22:56:32Z"
+    }
+  ]
+}

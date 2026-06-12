@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "platform": "codeforces",
+  "problem": "1903A",
+  "contestId": 1903,
+  "index": "A",
+  "slug": "halloumi-boxes",
+  "title": "Halloumi Boxes",
+  "url": "https://codeforces.com/problemset/problem/1903/A",
+  "rating": 800,
+  "topics": [
+    {
+      "name": "brute force",
+      "slug": "brute-force"
+    },
+    {
+      "name": "greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "sortings",
+      "slug": "sortings"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 375575430,
+    "solvedAt": "2026-05-21T21:50:19Z",
+    "lang": "cpp",
+    "langName": "C++20 (GCC 13-64)",
+    "runtime": "46 ms",
+    "runtimeMs": 46,
+    "memory": "100 KB",
+    "memoryBytes": 102400
+  },
+  "solves": [
+    {
+      "id": 352439480,
+      "solvedAt": "2025-12-07T18:17:30Z"
+    },
+    {
+      "id": 375575430,
+      "solvedAt": "2026-05-21T21:50:19Z"
+    }
+  ]
+}

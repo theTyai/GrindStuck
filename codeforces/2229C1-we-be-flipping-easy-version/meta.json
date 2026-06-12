@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "platform": "codeforces",
+  "problem": "2229C1",
+  "contestId": 2229,
+  "index": "C1",
+  "slug": "we-be-flipping-easy-version",
+  "title": "We Be Flipping (Easy Version)",
+  "url": "https://codeforces.com/problemset/problem/2229/C1",
+  "rating": 900,
+  "topics": [
+    {
+      "name": "constructive algorithms",
+      "slug": "constructive-algorithms"
+    },
+    {
+      "name": "greedy",
+      "slug": "greedy"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 376504007,
+    "solvedAt": "2026-05-29T10:14:11Z",
+    "lang": "cpp",
+    "langName": "C++20 (GCC 13-64)",
+    "runtime": "93 ms",
+    "runtimeMs": 93,
+    "memory": "100 KB",
+    "memoryBytes": 102400
+  },
+  "solves": [
+    {
+      "id": 376504007,
+      "solvedAt": "2026-05-29T10:14:11Z"
+    }
+  ]
+}

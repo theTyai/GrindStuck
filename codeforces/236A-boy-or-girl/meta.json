@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "platform": "codeforces",
+  "problem": "236A",
+  "contestId": 236,
+  "index": "A",
+  "slug": "boy-or-girl",
+  "title": "Boy or Girl",
+  "url": "https://codeforces.com/problemset/problem/236/A",
+  "rating": 800,
+  "topics": [
+    {
+      "name": "brute force",
+      "slug": "brute-force"
+    },
+    {
+      "name": "implementation",
+      "slug": "implementation"
+    },
+    {
+      "name": "strings",
+      "slug": "strings"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 374545327,
+    "solvedAt": "2026-05-14T19:32:11Z",
+    "lang": "cpp",
+    "langName": "C++20 (GCC 13-64)",
+    "runtime": "92 ms",
+    "runtimeMs": 92,
+    "memory": "100 KB",
+    "memoryBytes": 102400
+  },
+  "solves": [
+    {
+      "id": 374545327,
+      "solvedAt": "2026-05-14T19:32:11Z"
+    }
+  ]
+}

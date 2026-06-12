@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "platform": "codeforces",
+  "problem": "50A",
+  "contestId": 50,
+  "index": "A",
+  "slug": "domino-piling",
+  "title": "Domino piling",
+  "url": "https://codeforces.com/problemset/problem/50/A",
+  "rating": 800,
+  "topics": [
+    {
+      "name": "greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "math",
+      "slug": "math"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 374544917,
+    "solvedAt": "2026-05-14T19:25:50Z",
+    "lang": "cpp",
+    "langName": "C++20 (GCC 13-64)",
+    "runtime": "92 ms",
+    "runtimeMs": 92,
+    "memory": "100 KB",
+    "memoryBytes": 102400
+  },
+  "solves": [
+    {
+      "id": 374544917,
+      "solvedAt": "2026-05-14T19:25:50Z"
+    }
+  ]
+}

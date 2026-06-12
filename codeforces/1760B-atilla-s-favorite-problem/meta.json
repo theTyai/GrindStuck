@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "platform": "codeforces",
+  "problem": "1760B",
+  "contestId": 1760,
+  "index": "B",
+  "slug": "atilla-s-favorite-problem",
+  "title": "Atilla's Favorite Problem",
+  "url": "https://codeforces.com/problemset/problem/1760/B",
+  "rating": 800,
+  "topics": [
+    {
+      "name": "greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "implementation",
+      "slug": "implementation"
+    },
+    {
+      "name": "strings",
+      "slug": "strings"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 374546638,
+    "solvedAt": "2026-05-14T19:53:25Z",
+    "lang": "cpp",
+    "langName": "C++20 (GCC 13-64)",
+    "runtime": "31 ms",
+    "runtimeMs": 31,
+    "memory": "100 KB",
+    "memoryBytes": 102400
+  },
+  "solves": [
+    {
+      "id": 374546638,
+      "solvedAt": "2026-05-14T19:53:25Z"
+    }
+  ]
+}

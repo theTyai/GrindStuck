@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "platform": "codeforces",
+  "problem": "1426A",
+  "contestId": 1426,
+  "index": "A",
+  "slug": "floor-number",
+  "title": "Floor Number",
+  "url": "https://codeforces.com/problemset/problem/1426/A",
+  "rating": 800,
+  "topics": [
+    {
+      "name": "implementation",
+      "slug": "implementation"
+    },
+    {
+      "name": "math",
+      "slug": "math"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 373741979,
+    "solvedAt": "2026-05-06T16:09:12Z",
+    "lang": "cpp",
+    "langName": "C++20 (GCC 13-64)",
+    "runtime": "31 ms",
+    "runtimeMs": 31,
+    "memory": "0 KB",
+    "memoryBytes": 0
+  },
+  "solves": [
+    {
+      "id": 373741979,
+      "solvedAt": "2026-05-06T16:09:12Z"
+    }
+  ]
+}

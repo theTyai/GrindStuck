@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "platform": "codeforces",
+  "problem": "2227A",
+  "contestId": 2227,
+  "index": "A",
+  "slug": "koshary",
+  "title": "Koshary",
+  "url": "https://codeforces.com/problemset/problem/2227/A",
+  "rating": 800,
+  "topics": [
+    {
+      "name": "implementation",
+      "slug": "implementation"
+    },
+    {
+      "name": "math",
+      "slug": "math"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 375966447,
+    "solvedAt": "2026-05-24T17:46:18Z",
+    "lang": "cpp",
+    "langName": "C++20 (GCC 13-64)",
+    "runtime": "46 ms",
+    "runtimeMs": 46,
+    "memory": "0 KB",
+    "memoryBytes": 0
+  },
+  "solves": [
+    {
+      "id": 375966447,
+      "solvedAt": "2026-05-24T17:46:18Z"
+    }
+  ]
+}

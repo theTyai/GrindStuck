@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "platform": "codeforces",
+  "problem": "2226A",
+  "contestId": 2226,
+  "index": "A",
+  "slug": "disturbing-distribution",
+  "title": "Disturbing Distribution",
+  "url": "https://codeforces.com/problemset/problem/2226/A",
+  "rating": 800,
+  "topics": [
+    {
+      "name": "greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "math",
+      "slug": "math"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 376077365,
+    "solvedAt": "2026-05-25T18:11:08Z",
+    "lang": "cpp",
+    "langName": "C++20 (GCC 13-64)",
+    "runtime": "62 ms",
+    "runtimeMs": 62,
+    "memory": "0 KB",
+    "memoryBytes": 0
+  },
+  "solves": [
+    {
+      "id": 376077365,
+      "solvedAt": "2026-05-25T18:11:08Z"
+    }
+  ]
+}

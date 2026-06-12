@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "platform": "codeforces",
+  "problem": "1877A",
+  "contestId": 1877,
+  "index": "A",
+  "slug": "goals-of-victory",
+  "title": "Goals of Victory",
+  "url": "https://codeforces.com/problemset/problem/1877/A",
+  "rating": 800,
+  "topics": [
+    {
+      "name": "math",
+      "slug": "math"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 377531618,
+    "solvedAt": "2026-06-06T18:05:28Z",
+    "lang": "cpp",
+    "langName": "C++20 (GCC 13-64)",
+    "runtime": "31 ms",
+    "runtimeMs": 31,
+    "memory": "0 KB",
+    "memoryBytes": 0
+  },
+  "solves": [
+    {
+      "id": 352994890,
+      "solvedAt": "2025-12-11T12:03:08Z"
+    },
+    {
+      "id": 377531618,
+      "solvedAt": "2026-06-06T18:05:28Z"
+    }
+  ]
+}

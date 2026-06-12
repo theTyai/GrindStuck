@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "platform": "codeforces",
+  "problem": "2207A",
+  "contestId": 2207,
+  "index": "A",
+  "slug": "1-1",
+  "title": "1-1",
+  "url": "https://codeforces.com/problemset/problem/2207/A",
+  "rating": 800,
+  "topics": [
+    {
+      "name": "greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "strings",
+      "slug": "strings"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 374546273,
+    "solvedAt": "2026-05-14T19:46:48Z",
+    "lang": "cpp",
+    "langName": "C++20 (GCC 13-64)",
+    "runtime": "31 ms",
+    "runtimeMs": 31,
+    "memory": "0 KB",
+    "memoryBytes": 0
+  },
+  "solves": [
+    {
+      "id": 374546273,
+      "solvedAt": "2026-05-14T19:46:48Z"
+    }
+  ]
+}
