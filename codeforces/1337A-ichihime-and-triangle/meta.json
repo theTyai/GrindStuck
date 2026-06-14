@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "platform": "codeforces",
+  "problem": "1337A",
+  "contestId": 1337,
+  "index": "A",
+  "slug": "ichihime-and-triangle",
+  "title": "Ichihime and Triangle",
+  "url": "https://codeforces.com/problemset/problem/1337/A",
+  "rating": 800,
+  "topics": [
+    {
+      "name": "constructive algorithms",
+      "slug": "constructive-algorithms"
+    },
+    {
+      "name": "math",
+      "slug": "math"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 378728659,
+    "solvedAt": "2026-06-14T14:53:35Z",
+    "lang": "cpp",
+    "langName": "C++20 (GCC 13-64)",
+    "runtime": "46 ms",
+    "runtimeMs": 46,
+    "memory": "100 KB",
+    "memoryBytes": 102400
+  },
+  "solves": [
+    {
+      "id": 378728659,
+      "solvedAt": "2026-06-14T14:53:35Z"
+    }
+  ]
+}
