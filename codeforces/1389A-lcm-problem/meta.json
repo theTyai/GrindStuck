@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "platform": "codeforces",
+  "problem": "1389A",
+  "contestId": 1389,
+  "index": "A",
+  "slug": "lcm-problem",
+  "title": "LCM Problem",
+  "url": "https://codeforces.com/problemset/problem/1389/A",
+  "rating": 800,
+  "topics": [
+    {
+      "name": "constructive algorithms",
+      "slug": "constructive-algorithms"
+    },
+    {
+      "name": "greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "math",
+      "slug": "math"
+    },
+    {
+      "name": "number theory",
+      "slug": "number-theory"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 378914183,
+    "solvedAt": "2026-06-15T03:52:57Z",
+    "lang": "cpp",
+    "langName": "C++20 (GCC 13-64)",
+    "runtime": "78 ms",
+    "runtimeMs": 78,
+    "memory": "0 KB",
+    "memoryBytes": 0
+  },
+  "solves": [
+    {
+      "id": 378914183,
+      "solvedAt": "2026-06-15T03:52:57Z"
+    }
+  ]
+}
