@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 167,
+  "slug": "two-sum-ii-input-array-is-sorted",
+  "title": "Two Sum II - Input Array Is Sorted",
+  "url": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    }
+  ],
+  "acceptance": 66.2,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2038141070,
+    "solvedAt": "2026-06-19T02:43:53Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "19.6 MB",
+    "memoryBytes": 19592000,
+    "memoryBeats": 100
+  },
+  "solves": [
+    {
+      "id": 2038141070,
+      "solvedAt": "2026-06-19T02:43:52Z"
+    }
+  ]
+}

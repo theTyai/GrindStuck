@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 162,
+  "slug": "find-peak-element",
+  "title": "Find Peak Element",
+  "url": "https://leetcode.com/problems/find-peak-element/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    }
+  ],
+  "acceptance": 47.4,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2033596406,
+    "solvedAt": "2026-06-15T07:00:24Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "12.5 MB",
+    "memoryBytes": 12544000,
+    "memoryBeats": 81.95
+  },
+  "solves": [
+    {
+      "id": 2033596406,
+      "solvedAt": "2026-06-15T07:00:24Z"
+    }
+  ]
+}

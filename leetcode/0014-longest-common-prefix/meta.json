@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 14,
+  "slug": "longest-common-prefix",
+  "title": "Longest Common Prefix",
+  "url": "https://leetcode.com/problems/longest-common-prefix/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Trie",
+      "slug": "trie"
+    }
+  ],
+  "acceptance": 48.8,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2032757011,
+    "solvedAt": "2026-06-14T11:31:04Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "11.6 MB",
+    "memoryBytes": 11632000,
+    "memoryBeats": 84.07
+  },
+  "solves": [
+    {
+      "id": 2032757011,
+      "solvedAt": "2026-06-14T11:31:04Z"
+    }
+  ]
+}

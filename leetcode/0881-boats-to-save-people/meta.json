@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "number": 881,
+  "slug": "boats-to-save-people",
+  "title": "Boats to Save People",
+  "url": "https://leetcode.com/problems/boats-to-save-people/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    },
+    {
+      "name": "Timsort",
+      "slug": "timsort"
+    }
+  ],
+  "acceptance": 62.9,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2029097580,
+    "solvedAt": "2026-06-10T21:46:24Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "21 ms",
+    "runtimeMs": 21,
+    "runtimeBeats": 7.34,
+    "memory": "45.7 MB",
+    "memoryBytes": 45716000,
+    "memoryBeats": 66.52
+  },
+  "solves": [
+    {
+      "id": 2029097580,
+      "solvedAt": "2026-06-10T21:46:24Z"
+    }
+  ]
+}

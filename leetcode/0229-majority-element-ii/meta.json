@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "number": 229,
+  "slug": "majority-element-ii",
+  "title": "Majority Element II",
+  "url": "https://leetcode.com/problems/majority-element-ii/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    },
+    {
+      "name": "Counting",
+      "slug": "counting"
+    },
+    {
+      "name": "Boyer–Moore Majority Vote Algorithm",
+      "slug": "boyer-moore-majority-vote-algorithm"
+    }
+  ],
+  "acceptance": 57.1,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2030235572,
+    "solvedAt": "2026-06-12T00:14:17Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "3 ms",
+    "runtimeMs": 3,
+    "runtimeBeats": 44.21,
+    "memory": "23.6 MB",
+    "memoryBytes": 23644000,
+    "memoryBeats": 77.22
+  },
+  "solves": [
+    {
+      "id": 2030235572,
+      "solvedAt": "2026-06-12T00:14:17Z"
+    }
+  ]
+}

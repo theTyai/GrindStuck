@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 2091,
+  "slug": "removing-minimum-and-maximum-from-array",
+  "title": "Removing Minimum and Maximum From Array",
+  "url": "https://leetcode.com/problems/removing-minimum-and-maximum-from-array/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    }
+  ],
+  "acceptance": 67.7,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2029101268,
+    "solvedAt": "2026-06-10T21:57:30Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "91.9 MB",
+    "memoryBytes": 91876000,
+    "memoryBeats": 87.67
+  },
+  "solves": [
+    {
+      "id": 2029101268,
+      "solvedAt": "2026-06-10T21:57:30Z"
+    }
+  ]
+}

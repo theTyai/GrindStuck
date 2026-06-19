@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 744,
+  "slug": "find-smallest-letter-greater-than-target",
+  "title": "Find Smallest Letter Greater Than Target",
+  "url": "https://leetcode.com/problems/find-smallest-letter-greater-than-target/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    }
+  ],
+  "acceptance": 60,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2037677937,
+    "solvedAt": "2026-06-18T14:37:04Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "19.7 MB",
+    "memoryBytes": 19744000,
+    "memoryBeats": 28.33
+  },
+  "solves": [
+    {
+      "id": 2037677937,
+      "solvedAt": "2026-06-18T14:37:03Z"
+    }
+  ]
+}

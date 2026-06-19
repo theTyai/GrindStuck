@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "number": 315,
+  "slug": "count-of-smaller-numbers-after-self",
+  "title": "Count of Smaller Numbers After Self",
+  "url": "https://leetcode.com/problems/count-of-smaller-numbers-after-self/",
+  "difficulty": "Hard",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    },
+    {
+      "name": "Divide and Conquer",
+      "slug": "divide-and-conquer"
+    },
+    {
+      "name": "Binary Indexed Tree",
+      "slug": "binary-indexed-tree"
+    },
+    {
+      "name": "Segment Tree",
+      "slug": "segment-tree"
+    },
+    {
+      "name": "Merge Sort",
+      "slug": "merge-sort"
+    },
+    {
+      "name": "Ordered Set",
+      "slug": "ordered-set"
+    },
+    {
+      "name": "Treap",
+      "slug": "treap"
+    }
+  ],
+  "acceptance": 44.5,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2037373971,
+    "solvedAt": "2026-06-18T09:26:51Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "922 ms",
+    "runtimeMs": 922,
+    "runtimeBeats": 39.02,
+    "memory": "517.3 MB",
+    "memoryBytes": 517268000,
+    "memoryBeats": 7.41
+  },
+  "solves": [
+    {
+      "id": 2037373971,
+      "solvedAt": "2026-06-18T09:26:51Z"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 205,
+  "slug": "isomorphic-strings",
+  "title": "Isomorphic Strings",
+  "url": "https://leetcode.com/problems/isomorphic-strings/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    }
+  ],
+  "acceptance": 49.4,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2032832837,
+    "solvedAt": "2026-06-14T13:02:49Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "9.5 MB",
+    "memoryBytes": 9500000,
+    "memoryBeats": 19.19
+  },
+  "solves": [
+    {
+      "id": 2032832837,
+      "solvedAt": "2026-06-14T13:02:49Z"
+    }
+  ]
+}

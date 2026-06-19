@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 2410,
+  "slug": "maximum-matching-of-players-with-trainers",
+  "title": "Maximum Matching of Players With Trainers",
+  "url": "https://leetcode.com/problems/maximum-matching-of-players-with-trainers/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ],
+  "acceptance": 75.6,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2030735170,
+    "solvedAt": "2026-06-12T11:06:40Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "31 ms",
+    "runtimeMs": 31,
+    "runtimeBeats": 23.92,
+    "memory": "80.5 MB",
+    "memoryBytes": 80472000,
+    "memoryBeats": 20.29
+  },
+  "solves": [
+    {
+      "id": 2030735170,
+      "solvedAt": "2026-06-12T11:06:39Z"
+    }
+  ]
+}

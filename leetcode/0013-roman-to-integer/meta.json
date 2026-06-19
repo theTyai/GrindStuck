@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 13,
+  "slug": "roman-to-integer",
+  "title": "Roman to Integer",
+  "url": "https://leetcode.com/problems/roman-to-integer/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    }
+  ],
+  "acceptance": 67.4,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2034517308,
+    "solvedAt": "2026-06-16T02:25:51Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "18 ms",
+    "runtimeMs": 18,
+    "runtimeBeats": 5.57,
+    "memory": "13.3 MB",
+    "memoryBytes": 13324000,
+    "memoryBeats": 17.58
+  },
+  "solves": [
+    {
+      "id": 2034517308,
+      "solvedAt": "2026-06-16T02:25:50Z"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 1903,
+  "slug": "largest-odd-number-in-string",
+  "title": "Largest Odd Number in String",
+  "url": "https://leetcode.com/problems/largest-odd-number-in-string/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    }
+  ],
+  "acceptance": 68.3,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2032664749,
+    "solvedAt": "2026-06-14T09:34:13Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "17.7 MB",
+    "memoryBytes": 17680000,
+    "memoryBeats": 70.73
+  },
+  "solves": [
+    {
+      "id": 2032664749,
+      "solvedAt": "2026-06-14T09:34:13Z"
+    }
+  ]
+}

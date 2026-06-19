@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 32,
+  "slug": "longest-valid-parentheses",
+  "title": "Longest Valid Parentheses",
+  "url": "https://leetcode.com/problems/longest-valid-parentheses/",
+  "difficulty": "Hard",
+  "topics": [
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    },
+    {
+      "name": "Stack",
+      "slug": "stack"
+    },
+    {
+      "name": "Bracket Sequences",
+      "slug": "bracket-sequences"
+    }
+  ],
+  "acceptance": 41.7,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2028981442,
+    "solvedAt": "2026-06-10T18:27:18Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "11.6 MB",
+    "memoryBytes": 11604000,
+    "memoryBeats": 79.28
+  },
+  "solves": [
+    {
+      "id": 2028981442,
+      "solvedAt": "2026-06-10T18:27:18Z"
+    }
+  ]
+}

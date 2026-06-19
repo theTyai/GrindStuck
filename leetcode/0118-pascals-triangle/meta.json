@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 118,
+  "slug": "pascals-triangle",
+  "title": "Pascal's Triangle",
+  "url": "https://leetcode.com/problems/pascals-triangle/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    }
+  ],
+  "acceptance": 79.6,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2030224149,
+    "solvedAt": "2026-06-11T23:24:46Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "9.6 MB",
+    "memoryBytes": 9648000,
+    "memoryBeats": 53.28
+  },
+  "solves": [
+    {
+      "id": 2030224149,
+      "solvedAt": "2026-06-11T23:24:46Z"
+    }
+  ]
+}

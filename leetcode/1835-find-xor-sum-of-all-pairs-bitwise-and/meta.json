@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 1835,
+  "slug": "find-xor-sum-of-all-pairs-bitwise-and",
+  "title": "Find XOR Sum of All Pairs Bitwise AND",
+  "url": "https://leetcode.com/problems/find-xor-sum-of-all-pairs-bitwise-and/",
+  "difficulty": "Hard",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Bit Manipulation",
+      "slug": "bit-manipulation"
+    }
+  ],
+  "acceptance": 63,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2029112982,
+    "solvedAt": "2026-06-10T22:37:13Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "97.3 MB",
+    "memoryBytes": 97264000,
+    "memoryBeats": 50.99
+  },
+  "solves": [
+    {
+      "id": 2029112982,
+      "solvedAt": "2026-06-10T22:37:13Z"
+    }
+  ]
+}

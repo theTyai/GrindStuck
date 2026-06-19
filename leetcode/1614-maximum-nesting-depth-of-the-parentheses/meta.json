@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 1614,
+  "slug": "maximum-nesting-depth-of-the-parentheses",
+  "title": "Maximum Nesting Depth of the Parentheses",
+  "url": "https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Stack",
+      "slug": "stack"
+    },
+    {
+      "name": "Bracket Sequences",
+      "slug": "bracket-sequences"
+    }
+  ],
+  "acceptance": 86.2,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2034521716,
+    "solvedAt": "2026-06-16T02:34:26Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "8.5 MB",
+    "memoryBytes": 8452000,
+    "memoryBeats": 9.31
+  },
+  "solves": [
+    {
+      "id": 2034521716,
+      "solvedAt": "2026-06-16T02:34:26Z"
+    }
+  ]
+}

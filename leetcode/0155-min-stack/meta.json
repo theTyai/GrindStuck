@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 155,
+  "slug": "min-stack",
+  "title": "Min Stack",
+  "url": "https://leetcode.com/problems/min-stack/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Stack",
+      "slug": "stack"
+    },
+    {
+      "name": "Design",
+      "slug": "design"
+    }
+  ],
+  "acceptance": 59,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2028359949,
+    "solvedAt": "2026-06-10T07:43:55Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "66 ms",
+    "runtimeMs": 66,
+    "runtimeBeats": 99.91,
+    "memory": "151.1 MB",
+    "memoryBytes": 151076000,
+    "memoryBeats": 70.09
+  },
+  "solves": [
+    {
+      "id": 2028359949,
+      "solvedAt": "2026-06-10T07:43:55Z"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 844,
+  "slug": "backspace-string-compare",
+  "title": "Backspace String Compare",
+  "url": "https://leetcode.com/problems/backspace-string-compare/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Stack",
+      "slug": "stack"
+    },
+    {
+      "name": "Simulation",
+      "slug": "simulation"
+    }
+  ],
+  "acceptance": 50.4,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2035716918,
+    "solvedAt": "2026-06-17T00:46:55Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "8.5 MB",
+    "memoryBytes": 8460000,
+    "memoryBeats": 56.58
+  },
+  "solves": [
+    {
+      "id": 2035716918,
+      "solvedAt": "2026-06-17T00:46:54Z"
+    }
+  ]
+}

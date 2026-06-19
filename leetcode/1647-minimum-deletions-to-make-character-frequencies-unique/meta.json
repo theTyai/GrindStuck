@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 1647,
+  "slug": "minimum-deletions-to-make-character-frequencies-unique",
+  "title": "Minimum Deletions to Make Character Frequencies Unique",
+  "url": "https://leetcode.com/problems/minimum-deletions-to-make-character-frequencies-unique/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ],
+  "acceptance": 61.6,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2029105762,
+    "solvedAt": "2026-06-10T22:12:43Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "6 ms",
+    "runtimeMs": 6,
+    "runtimeBeats": 78.97,
+    "memory": "20.4 MB",
+    "memoryBytes": 20432000,
+    "memoryBeats": 30.29
+  },
+  "solves": [
+    {
+      "id": 2029105762,
+      "solvedAt": "2026-06-10T22:12:43Z"
+    }
+  ]
+}

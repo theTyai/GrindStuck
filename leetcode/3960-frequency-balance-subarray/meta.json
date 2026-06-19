@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 3960,
+  "slug": "frequency-balance-subarray",
+  "title": "Frequency Balance Subarray",
+  "url": "https://leetcode.com/problems/frequency-balance-subarray/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Counting",
+      "slug": "counting"
+    }
+  ],
+  "acceptance": 29.6,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2032281863,
+    "solvedAt": "2026-06-14T02:40:26Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "1410 ms",
+    "runtimeMs": 1410,
+    "runtimeBeats": 77.02,
+    "memory": "467.9 MB",
+    "memoryBytes": 467948000,
+    "memoryBeats": 67.08
+  },
+  "solves": [
+    {
+      "id": 2032281863,
+      "solvedAt": "2026-06-14T02:40:26Z"
+    }
+  ]
+}

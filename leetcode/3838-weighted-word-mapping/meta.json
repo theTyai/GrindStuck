@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 3838,
+  "slug": "weighted-word-mapping",
+  "title": "Weighted Word Mapping",
+  "url": "https://leetcode.com/problems/weighted-word-mapping/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Simulation",
+      "slug": "simulation"
+    }
+  ],
+  "acceptance": 90.3,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2032254298,
+    "solvedAt": "2026-06-14T02:13:25Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "43.9 MB",
+    "memoryBytes": 43852000,
+    "memoryBeats": 9.95
+  },
+  "solves": [
+    {
+      "id": 2032254298,
+      "solvedAt": "2026-06-14T02:13:25Z"
+    }
+  ]
+}

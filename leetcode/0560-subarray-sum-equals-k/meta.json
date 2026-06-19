@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 560,
+  "slug": "subarray-sum-equals-k",
+  "title": "Subarray Sum Equals K",
+  "url": "https://leetcode.com/problems/subarray-sum-equals-k/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum"
+    }
+  ],
+  "acceptance": 48.5,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2029973010,
+    "solvedAt": "2026-06-11T16:47:11Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "35 ms",
+    "runtimeMs": 35,
+    "runtimeBeats": 99.11,
+    "memory": "45.5 MB",
+    "memoryBytes": 45540000,
+    "memoryBeats": 35.71
+  },
+  "solves": [
+    {
+      "id": 2029973010,
+      "solvedAt": "2026-06-11T16:47:10Z"
+    }
+  ]
+}

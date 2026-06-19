@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 11,
+  "slug": "container-with-most-water",
+  "title": "Container With Most Water",
+  "url": "https://leetcode.com/problems/container-with-most-water/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    }
+  ],
+  "acceptance": 61.3,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2038134410,
+    "solvedAt": "2026-06-19T02:29:10Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "3 ms",
+    "runtimeMs": 3,
+    "runtimeBeats": 17.31,
+    "memory": "62.8 MB",
+    "memoryBytes": 62848000,
+    "memoryBeats": 42.5
+  },
+  "solves": [
+    {
+      "id": 2038134410,
+      "solvedAt": "2026-06-19T02:29:09Z"
+    }
+  ]
+}

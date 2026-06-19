@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 1021,
+  "slug": "remove-outermost-parentheses",
+  "title": "Remove Outermost Parentheses",
+  "url": "https://leetcode.com/problems/remove-outermost-parentheses/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Stack",
+      "slug": "stack"
+    },
+    {
+      "name": "Bracket Sequences",
+      "slug": "bracket-sequences"
+    }
+  ],
+  "acceptance": 88.4,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2031933850,
+    "solvedAt": "2026-06-13T15:57:04Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "8.9 MB",
+    "memoryBytes": 8940000,
+    "memoryBeats": 36.58
+  },
+  "solves": [
+    {
+      "id": 2031933850,
+      "solvedAt": "2026-06-13T15:57:04Z"
+    }
+  ]
+}

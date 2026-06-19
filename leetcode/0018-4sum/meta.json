@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 18,
+  "slug": "4sum",
+  "title": "4Sum",
+  "url": "https://leetcode.com/problems/4sum/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ],
+  "acceptance": 42.3,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2030872512,
+    "solvedAt": "2026-06-12T14:00:50Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "23 ms",
+    "runtimeMs": 23,
+    "runtimeBeats": 43.99,
+    "memory": "17.3 MB",
+    "memoryBytes": 17280000,
+    "memoryBeats": 81.36
+  },
+  "solves": [
+    {
+      "id": 2030872512,
+      "solvedAt": "2026-06-12T14:00:49Z"
+    }
+  ]
+}

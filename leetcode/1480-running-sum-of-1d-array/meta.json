@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 1480,
+  "slug": "running-sum-of-1d-array",
+  "title": "Running Sum of 1d Array",
+  "url": "https://leetcode.com/problems/running-sum-of-1d-array/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum"
+    }
+  ],
+  "acceptance": 87.2,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2035955887,
+    "solvedAt": "2026-06-17T06:04:11Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "12.4 MB",
+    "memoryBytes": 12440000,
+    "memoryBeats": 73.73
+  },
+  "solves": [
+    {
+      "id": 2035955887,
+      "solvedAt": "2026-06-17T06:04:10Z"
+    }
+  ]
+}

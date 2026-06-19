@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 925,
+  "slug": "long-pressed-name",
+  "title": "Long Pressed Name",
+  "url": "https://leetcode.com/problems/long-pressed-name/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    }
+  ],
+  "acceptance": 33.3,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2030727031,
+    "solvedAt": "2026-06-12T10:56:32Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "8.7 MB",
+    "memoryBytes": 8748000,
+    "memoryBeats": 15.25
+  },
+  "solves": [
+    {
+      "id": 2030727031,
+      "solvedAt": "2026-06-12T10:56:31Z"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 47,
+  "slug": "permutations-ii",
+  "title": "Permutations II",
+  "url": "https://leetcode.com/problems/permutations-ii/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Backtracking",
+      "slug": "backtracking"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ],
+  "acceptance": 64.7,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2036082604,
+    "solvedAt": "2026-06-17T07:50:31Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "11.2 MB",
+    "memoryBytes": 11156000,
+    "memoryBeats": 97.31
+  },
+  "solves": [
+    {
+      "id": 2036082604,
+      "solvedAt": "2026-06-17T07:50:30Z"
+    }
+  ]
+}

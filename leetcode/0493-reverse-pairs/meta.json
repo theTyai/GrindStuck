@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "number": 493,
+  "slug": "reverse-pairs",
+  "title": "Reverse Pairs",
+  "url": "https://leetcode.com/problems/reverse-pairs/",
+  "difficulty": "Hard",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    },
+    {
+      "name": "Divide and Conquer",
+      "slug": "divide-and-conquer"
+    },
+    {
+      "name": "Binary Indexed Tree",
+      "slug": "binary-indexed-tree"
+    },
+    {
+      "name": "Segment Tree",
+      "slug": "segment-tree"
+    },
+    {
+      "name": "Merge Sort",
+      "slug": "merge-sort"
+    },
+    {
+      "name": "Ordered Set",
+      "slug": "ordered-set"
+    },
+    {
+      "name": "Treap",
+      "slug": "treap"
+    }
+  ],
+  "acceptance": 35.7,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2037369894,
+    "solvedAt": "2026-06-18T09:23:24Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "626 ms",
+    "runtimeMs": 626,
+    "runtimeBeats": 21.89,
+    "memory": "243.4 MB",
+    "memoryBytes": 243404000,
+    "memoryBeats": 15.47
+  },
+  "solves": [
+    {
+      "id": 2037369894,
+      "solvedAt": "2026-06-18T09:23:23Z"
+    }
+  ]
+}
