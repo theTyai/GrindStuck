@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 1539,
+  "slug": "kth-missing-positive-number",
+  "title": "Kth Missing Positive Number",
+  "url": "https://leetcode.com/problems/kth-missing-positive-number/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    }
+  ],
+  "acceptance": 64.1,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2046403321,
+    "solvedAt": "2026-06-26T05:00:49Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "3 ms",
+    "runtimeMs": 3,
+    "runtimeBeats": 8.87,
+    "memory": "15.3 MB",
+    "memoryBytes": 15316000,
+    "memoryBeats": 5.33
+  },
+  "solves": [
+    {
+      "id": 2046403321,
+      "solvedAt": "2026-06-26T05:00:48Z"
+    }
+  ]
+}

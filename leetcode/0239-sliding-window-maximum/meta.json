@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "number": 239,
+  "slug": "sliding-window-maximum",
+  "title": "Sliding Window Maximum",
+  "url": "https://leetcode.com/problems/sliding-window-maximum/",
+  "difficulty": "Hard",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Queue",
+      "slug": "queue"
+    },
+    {
+      "name": "Sliding Window",
+      "slug": "sliding-window"
+    },
+    {
+      "name": "Heap (Priority Queue)",
+      "slug": "heap-priority-queue"
+    },
+    {
+      "name": "Monotonic Queue",
+      "slug": "monotonic-queue"
+    },
+    {
+      "name": "Range Minimum/Maximum Query",
+      "slug": "range-minimum-maximum-query"
+    }
+  ],
+  "acceptance": 49.5,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2039805075,
+    "solvedAt": "2026-06-20T13:36:42Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "19 ms",
+    "runtimeMs": 19,
+    "runtimeBeats": 99.15,
+    "memory": "146 MB",
+    "memoryBytes": 145972000,
+    "memoryBeats": 17.69
+  },
+  "solves": [
+    {
+      "id": 2039805075,
+      "solvedAt": "2026-06-20T13:36:41Z"
+    }
+  ]
+}

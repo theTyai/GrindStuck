@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 3975,
+  "slug": "filter-occupied-intervals",
+  "title": "Filter Occupied Intervals",
+  "url": "https://leetcode.com/problems/filter-occupied-intervals/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ],
+  "acceptance": 44.3,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2048390021,
+    "solvedAt": "2026-06-28T02:47:28Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "89 ms",
+    "runtimeMs": 89,
+    "runtimeBeats": 92.86,
+    "memory": "192.3 MB",
+    "memoryBytes": 192260000,
+    "memoryBeats": 72.08
+  },
+  "solves": [
+    {
+      "id": 2048390021,
+      "solvedAt": "2026-06-28T02:47:27Z"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 930,
+  "slug": "binary-subarrays-with-sum",
+  "title": "Binary Subarrays With Sum",
+  "url": "https://leetcode.com/problems/binary-subarrays-with-sum/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Sliding Window",
+      "slug": "sliding-window"
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum"
+    }
+  ],
+  "acceptance": 70.2,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2049031641,
+    "solvedAt": "2026-06-28T14:30:28Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "32.7 MB",
+    "memoryBytes": 32724000,
+    "memoryBeats": 40.8
+  },
+  "solves": [
+    {
+      "id": 2049031641,
+      "solvedAt": "2026-06-28T14:30:28Z"
+    }
+  ]
+}

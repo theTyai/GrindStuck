@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 1283,
+  "slug": "find-the-smallest-divisor-given-a-threshold",
+  "title": "Find the Smallest Divisor Given a Threshold",
+  "url": "https://leetcode.com/problems/find-the-smallest-divisor-given-a-threshold/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    }
+  ],
+  "acceptance": 67,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2045626220,
+    "solvedAt": "2026-06-25T09:46:38Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "5 ms",
+    "runtimeMs": 5,
+    "runtimeBeats": 83.92,
+    "memory": "26.2 MB",
+    "memoryBytes": 26200000,
+    "memoryBeats": 18.17
+  },
+  "solves": [
+    {
+      "id": 2045626220,
+      "solvedAt": "2026-06-25T09:46:37Z"
+    }
+  ]
+}

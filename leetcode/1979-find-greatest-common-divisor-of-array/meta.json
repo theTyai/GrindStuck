@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "number": 1979,
+  "slug": "find-greatest-common-divisor-of-array",
+  "title": "Find Greatest Common Divisor of Array",
+  "url": "https://leetcode.com/problems/find-greatest-common-divisor-of-array/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Number Theory",
+      "slug": "number-theory"
+    },
+    {
+      "name": "Euclidean Algorithm",
+      "slug": "euclidean-algorithm"
+    },
+    {
+      "name": "Greatest Common Divisor",
+      "slug": "greatest-common-divisor"
+    }
+  ],
+  "acceptance": 83.5,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2071797360,
+    "solvedAt": "2026-07-18T05:31:56Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "16.4 MB",
+    "memoryBytes": 16356000,
+    "memoryBeats": 8.25
+  },
+  "solves": [
+    {
+      "id": 2071797360,
+      "solvedAt": "2026-07-18T05:31:55Z"
+    }
+  ]
+}

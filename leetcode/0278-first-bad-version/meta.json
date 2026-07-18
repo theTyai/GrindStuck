@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 278,
+  "slug": "first-bad-version",
+  "title": "First Bad Version",
+  "url": "https://leetcode.com/problems/first-bad-version/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    },
+    {
+      "name": "Interactive",
+      "slug": "interactive"
+    }
+  ],
+  "acceptance": 48,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2040435011,
+    "solvedAt": "2026-06-21T03:00:50Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "3 ms",
+    "runtimeMs": 3,
+    "runtimeBeats": 5.46,
+    "memory": "8 MB",
+    "memoryBytes": 7964000,
+    "memoryBeats": 31.55
+  },
+  "solves": [
+    {
+      "id": 2040435011,
+      "solvedAt": "2026-06-21T03:00:50Z"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 1846,
+  "slug": "maximum-element-after-decreasing-and-rearranging",
+  "title": "Maximum Element After Decreasing and Rearranging",
+  "url": "https://leetcode.com/problems/maximum-element-after-decreasing-and-rearranging/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ],
+  "acceptance": 69.2,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2048904370,
+    "solvedAt": "2026-06-28T11:58:37Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "7 ms",
+    "runtimeMs": 7,
+    "runtimeBeats": 89.62,
+    "memory": "55.3 MB",
+    "memoryBytes": 55272000,
+    "memoryBeats": 24.86
+  },
+  "solves": [
+    {
+      "id": 2048904370,
+      "solvedAt": "2026-06-28T11:58:36Z"
+    }
+  ]
+}

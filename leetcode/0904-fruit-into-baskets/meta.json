@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 904,
+  "slug": "fruit-into-baskets",
+  "title": "Fruit Into Baskets",
+  "url": "https://leetcode.com/problems/fruit-into-baskets/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Sliding Window",
+      "slug": "sliding-window"
+    }
+  ],
+  "acceptance": 53,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2039682002,
+    "solvedAt": "2026-06-20T11:03:17Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "39 ms",
+    "runtimeMs": 39,
+    "runtimeBeats": 89.94,
+    "memory": "84.9 MB",
+    "memoryBytes": 84916000,
+    "memoryBeats": 32
+  },
+  "solves": [
+    {
+      "id": 2039682002,
+      "solvedAt": "2026-06-20T11:03:16Z"
+    }
+  ]
+}

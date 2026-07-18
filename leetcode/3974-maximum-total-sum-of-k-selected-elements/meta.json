@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 3974,
+  "slug": "maximum-total-sum-of-k-selected-elements",
+  "title": "Maximum Total Sum of K Selected Elements",
+  "url": "https://leetcode.com/problems/maximum-total-sum-of-k-selected-elements/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ],
+  "acceptance": 49.2,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2048369056,
+    "solvedAt": "2026-06-28T02:37:46Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "63 ms",
+    "runtimeMs": 63,
+    "runtimeBeats": 95.79,
+    "memory": "186.2 MB",
+    "memoryBytes": 186228000,
+    "memoryBeats": 47.13
+  },
+  "solves": [
+    {
+      "id": 2048369056,
+      "solvedAt": "2026-06-28T02:37:45Z"
+    }
+  ]
+}

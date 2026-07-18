@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 3982,
+  "slug": "sum-of-integers-with-maximum-digit-range",
+  "title": "Sum of Integers with Maximum Digit Range",
+  "url": "https://leetcode.com/problems/sum-of-integers-with-maximum-digit-range/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Math",
+      "slug": "math"
+    }
+  ],
+  "acceptance": 72.3,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2056343611,
+    "solvedAt": "2026-07-05T02:33:35Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "31 MB",
+    "memoryBytes": 30960000,
+    "memoryBeats": 54.52
+  },
+  "solves": [
+    {
+      "id": 2056343611,
+      "solvedAt": "2026-07-05T02:33:34Z"
+    }
+  ]
+}

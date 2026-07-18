@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 76,
+  "slug": "minimum-window-substring",
+  "title": "Minimum Window Substring",
+  "url": "https://leetcode.com/problems/minimum-window-substring/",
+  "difficulty": "Hard",
+  "topics": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Sliding Window",
+      "slug": "sliding-window"
+    }
+  ],
+  "acceptance": 49,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2049072153,
+    "solvedAt": "2026-06-28T15:17:03Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "11.2 MB",
+    "memoryBytes": 11200000,
+    "memoryBeats": 91.72
+  },
+  "solves": [
+    {
+      "id": 2049072153,
+      "solvedAt": "2026-06-28T15:17:03Z"
+    }
+  ]
+}

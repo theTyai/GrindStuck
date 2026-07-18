@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 1358,
+  "slug": "number-of-substrings-containing-all-three-characters",
+  "title": "Number of Substrings Containing All Three Characters",
+  "url": "https://leetcode.com/problems/number-of-substrings-containing-all-three-characters/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Sliding Window",
+      "slug": "sliding-window"
+    }
+  ],
+  "acceptance": 74.5,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2051198081,
+    "solvedAt": "2026-06-30T12:22:39Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "15 ms",
+    "runtimeMs": 15,
+    "runtimeBeats": 28.95,
+    "memory": "11.1 MB",
+    "memoryBytes": 11064000,
+    "memoryBeats": 46.35
+  },
+  "solves": [
+    {
+      "id": 2048919223,
+      "solvedAt": "2026-06-28T12:16:55Z"
+    },
+    {
+      "id": 2051198081,
+      "solvedAt": "2026-06-30T12:22:39Z"
+    }
+  ]
+}

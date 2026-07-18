@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 3979,
+  "slug": "maximum-valid-pair-sum",
+  "title": "Maximum Valid Pair Sum",
+  "url": "https://leetcode.com/problems/maximum-valid-pair-sum/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Enumeration",
+      "slug": "enumeration"
+    }
+  ],
+  "acceptance": 48.7,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2056026307,
+    "solvedAt": "2026-07-04T16:33:03Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "205.6 MB",
+    "memoryBytes": 205636000,
+    "memoryBeats": 47.7
+  },
+  "solves": [
+    {
+      "id": 2056026307,
+      "solvedAt": "2026-07-04T16:33:03Z"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 232,
+  "slug": "implement-queue-using-stacks",
+  "title": "Implement Queue using Stacks",
+  "url": "https://leetcode.com/problems/implement-queue-using-stacks/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Stack",
+      "slug": "stack"
+    },
+    {
+      "name": "Design",
+      "slug": "design"
+    },
+    {
+      "name": "Queue",
+      "slug": "queue"
+    }
+  ],
+  "acceptance": 70.4,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2054851618,
+    "solvedAt": "2026-07-03T16:09:32Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "10.1 MB",
+    "memoryBytes": 10104000,
+    "memoryBeats": 18.49
+  },
+  "solves": [
+    {
+      "id": 2054851618,
+      "solvedAt": "2026-07-03T16:09:32Z"
+    }
+  ]
+}

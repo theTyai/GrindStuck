@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 2279,
+  "slug": "maximum-bags-with-full-capacity-of-rocks",
+  "title": "Maximum Bags With Full Capacity of Rocks",
+  "url": "https://leetcode.com/problems/maximum-bags-with-full-capacity-of-rocks/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ],
+  "acceptance": 68.4,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2046306569,
+    "solvedAt": "2026-06-26T02:04:02Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "7 ms",
+    "runtimeMs": 7,
+    "runtimeBeats": 99.85,
+    "memory": "88.5 MB",
+    "memoryBytes": 88544000,
+    "memoryBeats": 88.81
+  },
+  "solves": [
+    {
+      "id": 2046306569,
+      "solvedAt": "2026-06-26T02:04:01Z"
+    }
+  ]
+}

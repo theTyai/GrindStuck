@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 1189,
+  "slug": "maximum-number-of-balloons",
+  "title": "Maximum Number of Balloons",
+  "url": "https://leetcode.com/problems/maximum-number-of-balloons/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Counting",
+      "slug": "counting"
+    }
+  ],
+  "acceptance": 64.5,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2042310457,
+    "solvedAt": "2026-06-22T15:01:20Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "8.7 MB",
+    "memoryBytes": 8720000,
+    "memoryBeats": 82.77
+  },
+  "solves": [
+    {
+      "id": 2042310457,
+      "solvedAt": "2026-06-22T15:01:19Z"
+    }
+  ]
+}

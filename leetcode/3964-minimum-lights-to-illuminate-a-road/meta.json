@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 3964,
+  "slug": "minimum-lights-to-illuminate-a-road",
+  "title": "Minimum Lights to Illuminate a Road",
+  "url": "https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum"
+    }
+  ],
+  "acceptance": 37.8,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2039874761,
+    "solvedAt": "2026-06-20T14:42:53Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "15 ms",
+    "runtimeMs": 15,
+    "runtimeBeats": 91.15,
+    "memory": "288.8 MB",
+    "memoryBytes": 288816000,
+    "memoryBeats": 17.19
+  },
+  "solves": [
+    {
+      "id": 2039874761,
+      "solvedAt": "2026-06-20T14:42:52Z"
+    }
+  ]
+}

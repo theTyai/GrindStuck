@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 16,
+  "slug": "3sum-closest",
+  "title": "3Sum Closest",
+  "url": "https://leetcode.com/problems/3sum-closest/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ],
+  "acceptance": 48,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2040540427,
+    "solvedAt": "2026-06-21T04:17:45Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "15 ms",
+    "runtimeMs": 15,
+    "runtimeBeats": 25.88,
+    "memory": "14.2 MB",
+    "memoryBytes": 14160000,
+    "memoryBeats": 23.9
+  },
+  "solves": [
+    {
+      "id": 2040540427,
+      "solvedAt": "2026-06-21T04:17:45Z"
+    }
+  ]
+}

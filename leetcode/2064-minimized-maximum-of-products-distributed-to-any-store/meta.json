@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 2064,
+  "slug": "minimized-maximum-of-products-distributed-to-any-store",
+  "title": "Minimized Maximum of Products Distributed to Any Store",
+  "url": "https://leetcode.com/problems/minimized-maximum-of-products-distributed-to-any-store/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    }
+  ],
+  "acceptance": 63.3,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2045678607,
+    "solvedAt": "2026-06-25T10:32:21Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "30 ms",
+    "runtimeMs": 30,
+    "runtimeBeats": 56.26,
+    "memory": "88.5 MB",
+    "memoryBytes": 88460000,
+    "memoryBeats": 21.07
+  },
+  "solves": [
+    {
+      "id": 2045678607,
+      "solvedAt": "2026-06-25T10:32:20Z"
+    }
+  ]
+}

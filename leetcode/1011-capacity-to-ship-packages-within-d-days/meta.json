@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 1011,
+  "slug": "capacity-to-ship-packages-within-d-days",
+  "title": "Capacity To Ship Packages Within D Days",
+  "url": "https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    }
+  ],
+  "acceptance": 75,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2045776090,
+    "solvedAt": "2026-06-25T12:24:03Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "7 ms",
+    "runtimeMs": 7,
+    "runtimeBeats": 98.41,
+    "memory": "35 MB",
+    "memoryBytes": 35020000,
+    "memoryBeats": 25.65
+  },
+  "solves": [
+    {
+      "id": 2045776090,
+      "solvedAt": "2026-06-25T12:24:02Z"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 35,
+  "slug": "search-insert-position",
+  "title": "Search Insert Position",
+  "url": "https://leetcode.com/problems/search-insert-position/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    }
+  ],
+  "acceptance": 52.8,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2052628233,
+    "solvedAt": "2026-07-01T17:10:59Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "13.7 MB",
+    "memoryBytes": 13748000,
+    "memoryBeats": 5.61
+  },
+  "solves": [
+    {
+      "id": 2033582107,
+      "solvedAt": "2026-06-15T06:48:48Z"
+    },
+    {
+      "id": 2052628233,
+      "solvedAt": "2026-07-01T17:10:58Z"
+    }
+  ]
+}

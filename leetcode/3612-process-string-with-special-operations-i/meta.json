@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 3612,
+  "slug": "process-string-with-special-operations-i",
+  "title": "Process String with Special Operations I",
+  "url": "https://leetcode.com/problems/process-string-with-special-operations-i/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Simulation",
+      "slug": "simulation"
+    }
+  ],
+  "acceptance": 71.3,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2038463465,
+    "solvedAt": "2026-06-19T07:59:21Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "3 ms",
+    "runtimeMs": 3,
+    "runtimeBeats": 100,
+    "memory": "39.8 MB",
+    "memoryBytes": 39840000,
+    "memoryBeats": 31.11
+  },
+  "solves": [
+    {
+      "id": 2038463465,
+      "solvedAt": "2026-06-19T07:59:21Z"
+    }
+  ]
+}

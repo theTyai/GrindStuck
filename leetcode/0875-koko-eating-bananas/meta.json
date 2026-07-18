@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 875,
+  "slug": "koko-eating-bananas",
+  "title": "Koko Eating Bananas",
+  "url": "https://leetcode.com/problems/koko-eating-bananas/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    }
+  ],
+  "acceptance": 51,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2043194551,
+    "solvedAt": "2026-06-23T09:28:55Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "22.8 MB",
+    "memoryBytes": 22796000,
+    "memoryBeats": 93.75
+  },
+  "solves": [
+    {
+      "id": 2043194551,
+      "solvedAt": "2026-06-23T09:28:55Z"
+    }
+  ]
+}

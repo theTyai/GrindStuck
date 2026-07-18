@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "number": 3867,
+  "slug": "sum-of-gcd-of-formed-pairs",
+  "title": "Sum of GCD of Formed Pairs",
+  "url": "https://leetcode.com/problems/sum-of-gcd-of-formed-pairs/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    },
+    {
+      "name": "Simulation",
+      "slug": "simulation"
+    },
+    {
+      "name": "Number Theory",
+      "slug": "number-theory"
+    }
+  ],
+  "acceptance": 74.6,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2069890794,
+    "solvedAt": "2026-07-16T13:13:21Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "82 ms",
+    "runtimeMs": 82,
+    "runtimeBeats": 30.94,
+    "memory": "162.8 MB",
+    "memoryBytes": 162760000,
+    "memoryBeats": 25.2
+  },
+  "solves": [
+    {
+      "id": 2069890794,
+      "solvedAt": "2026-07-16T13:13:20Z"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 3992,
+  "slug": "rearrange-string-to-avoid-character-pair",
+  "title": "Rearrange String to Avoid Character Pair",
+  "url": "https://leetcode.com/problems/rearrange-string-to-avoid-character-pair/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ],
+  "acceptance": 78.4,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2072324806,
+    "solvedAt": "2026-07-18T14:36:34Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "3 ms",
+    "runtimeMs": 3,
+    "runtimeBeats": 17.43,
+    "memory": "10.4 MB",
+    "memoryBytes": 10416000,
+    "memoryBeats": 6
+  },
+  "solves": [
+    {
+      "id": 2072324806,
+      "solvedAt": "2026-07-18T14:36:33Z"
+    }
+  ]
+}

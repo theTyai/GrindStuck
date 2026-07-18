@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 1482,
+  "slug": "minimum-number-of-days-to-make-m-bouquets",
+  "title": "Minimum Number of Days to Make m Bouquets",
+  "url": "https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    }
+  ],
+  "acceptance": 57.5,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2045596400,
+    "solvedAt": "2026-06-25T09:22:08Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "15 ms",
+    "runtimeMs": 15,
+    "runtimeBeats": 99,
+    "memory": "70.5 MB",
+    "memoryBytes": 70508000,
+    "memoryBeats": 22.11
+  },
+  "solves": [
+    {
+      "id": 2045596400,
+      "solvedAt": "2026-06-25T09:22:08Z"
+    }
+  ]
+}

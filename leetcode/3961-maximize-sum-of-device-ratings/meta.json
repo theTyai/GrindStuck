@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 3961,
+  "slug": "maximize-sum-of-device-ratings",
+  "title": "Maximize Sum of Device Ratings",
+  "url": "https://leetcode.com/problems/maximize-sum-of-device-ratings/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    }
+  ],
+  "acceptance": 40,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2040457154,
+    "solvedAt": "2026-06-21T03:13:06Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "43 ms",
+    "runtimeMs": 43,
+    "runtimeBeats": 59.6,
+    "memory": "156.9 MB",
+    "memoryBytes": 156860000,
+    "memoryBeats": 43.43
+  },
+  "solves": [
+    {
+      "id": 2040457154,
+      "solvedAt": "2026-06-21T03:13:06Z"
+    }
+  ]
+}

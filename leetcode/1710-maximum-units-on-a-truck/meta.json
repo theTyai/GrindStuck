@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 1710,
+  "slug": "maximum-units-on-a-truck",
+  "title": "Maximum Units on a Truck",
+  "url": "https://leetcode.com/problems/maximum-units-on-a-truck/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ],
+  "acceptance": 75.5,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2046311575,
+    "solvedAt": "2026-06-26T02:18:01Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "19.9 MB",
+    "memoryBytes": 19916000,
+    "memoryBeats": 32.67
+  },
+  "solves": [
+    {
+      "id": 2046311575,
+      "solvedAt": "2026-06-26T02:18:01Z"
+    }
+  ]
+}

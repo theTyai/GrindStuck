@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 503,
+  "slug": "next-greater-element-ii",
+  "title": "Next Greater Element II",
+  "url": "https://leetcode.com/problems/next-greater-element-ii/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Stack",
+      "slug": "stack"
+    },
+    {
+      "name": "Monotonic Stack",
+      "slug": "monotonic-stack"
+    }
+  ],
+  "acceptance": 69.5,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2054866667,
+    "solvedAt": "2026-07-03T16:24:00Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "3 ms",
+    "runtimeMs": 3,
+    "runtimeBeats": 87.62,
+    "memory": "28.6 MB",
+    "memoryBytes": 28564000,
+    "memoryBeats": 25.84
+  },
+  "solves": [
+    {
+      "id": 2054866667,
+      "solvedAt": "2026-07-03T16:23:59Z"
+    }
+  ]
+}

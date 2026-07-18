@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "number": 1248,
+  "slug": "count-number-of-nice-subarrays",
+  "title": "Count Number of Nice Subarrays",
+  "url": "https://leetcode.com/problems/count-number-of-nice-subarrays/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Sliding Window",
+      "slug": "sliding-window"
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum"
+    }
+  ],
+  "acceptance": 75.9,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2039769252,
+    "solvedAt": "2026-06-20T12:51:40Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "10 ms",
+    "runtimeMs": 10,
+    "runtimeBeats": 42.16,
+    "memory": "71.6 MB",
+    "memoryBytes": 71564000,
+    "memoryBeats": 41.28
+  },
+  "solves": [
+    {
+      "id": 2039769252,
+      "solvedAt": "2026-06-20T12:51:40Z"
+    }
+  ]
+}

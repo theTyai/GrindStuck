@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 992,
+  "slug": "subarrays-with-k-different-integers",
+  "title": "Subarrays with K Different Integers",
+  "url": "https://leetcode.com/problems/subarrays-with-k-different-integers/",
+  "difficulty": "Hard",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Sliding Window",
+      "slug": "sliding-window"
+    },
+    {
+      "name": "Counting",
+      "slug": "counting"
+    }
+  ],
+  "acceptance": 69.3,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2038439354,
+    "solvedAt": "2026-06-19T07:32:48Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "80 ms",
+    "runtimeMs": 80,
+    "runtimeBeats": 79.97,
+    "memory": "56.1 MB",
+    "memoryBytes": 56052000,
+    "memoryBeats": 52.84
+  },
+  "solves": [
+    {
+      "id": 2038439354,
+      "solvedAt": "2026-06-19T07:32:47Z"
+    }
+  ]
+}

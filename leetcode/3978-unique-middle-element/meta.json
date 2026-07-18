@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 3978,
+  "slug": "unique-middle-element",
+  "title": "Unique Middle Element",
+  "url": "https://leetcode.com/problems/unique-middle-element/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Counting",
+      "slug": "counting"
+    }
+  ],
+  "acceptance": 71.7,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2056023175,
+    "solvedAt": "2026-07-04T16:30:11Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "31.2 MB",
+    "memoryBytes": 31216000,
+    "memoryBeats": 24.21
+  },
+  "solves": [
+    {
+      "id": 2056023175,
+      "solvedAt": "2026-07-04T16:30:10Z"
+    }
+  ]
+}

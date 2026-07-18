@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 2845,
+  "slug": "count-of-interesting-subarrays",
+  "title": "Count of Interesting Subarrays",
+  "url": "https://leetcode.com/problems/count-of-interesting-subarrays/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum"
+    }
+  ],
+  "acceptance": 57.8,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2039923492,
+    "solvedAt": "2026-06-20T15:02:55Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "47 ms",
+    "runtimeMs": 47,
+    "runtimeBeats": 89.47,
+    "memory": "126.8 MB",
+    "memoryBytes": 126840000,
+    "memoryBeats": 12.11
+  },
+  "solves": [
+    {
+      "id": 2039923492,
+      "solvedAt": "2026-06-20T15:02:54Z"
+    }
+  ]
+}

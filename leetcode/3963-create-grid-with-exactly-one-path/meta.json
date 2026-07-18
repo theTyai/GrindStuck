@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "number": 3963,
+  "slug": "create-grid-with-exactly-one-path",
+  "title": "Create Grid With Exactly One Path",
+  "url": "https://leetcode.com/problems/create-grid-with-exactly-one-path/",
+  "difficulty": "Easy",
+  "topics": [],
+  "acceptance": 86,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2039862488,
+    "solvedAt": "2026-06-20T14:37:57Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "11.1 MB",
+    "memoryBytes": 11128000,
+    "memoryBeats": 45.09
+  },
+  "solves": [
+    {
+      "id": 2039862488,
+      "solvedAt": "2026-06-20T14:37:56Z"
+    }
+  ]
+}
