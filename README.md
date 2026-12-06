@@ -48,10 +48,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [2121-find-if-path-exists-in-graph](https://github.com/theTyai/GrindStuck/tree/master/2121-find-if-path-exists-in-graph) |
 | [2201-valid-arrangement-of-pairs](https://github.com/theTyai/GrindStuck/tree/master/2201-valid-arrangement-of-pairs) |
 ## Graph Theory
 |  |
 | ------- |
+| [2121-find-if-path-exists-in-graph](https://github.com/theTyai/GrindStuck/tree/master/2121-find-if-path-exists-in-graph) |
 | [2201-valid-arrangement-of-pairs](https://github.com/theTyai/GrindStuck/tree/master/2201-valid-arrangement-of-pairs) |
 ## Eulerian Circuit
 |  |
@@ -65,4 +67,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2201-valid-arrangement-of-pairs](https://github.com/theTyai/GrindStuck/tree/master/2201-valid-arrangement-of-pairs) |
+## Breadth-First Search
+|  |
+| ------- |
+| [2121-find-if-path-exists-in-graph](https://github.com/theTyai/GrindStuck/tree/master/2121-find-if-path-exists-in-graph) |
+## Union-Find
+|  |
+| ------- |
+| [2121-find-if-path-exists-in-graph](https://github.com/theTyai/GrindStuck/tree/master/2121-find-if-path-exists-in-graph) |
 <!---LeetCode Topics End-->
