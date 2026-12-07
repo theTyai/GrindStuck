@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [1916-find-center-of-star-graph](https://github.com/theTyai/GrindStuck/tree/master/1916-find-center-of-star-graph) |
 | [2121-find-if-path-exists-in-graph](https://github.com/theTyai/GrindStuck/tree/master/2121-find-if-path-exists-in-graph) |
 | [2201-valid-arrangement-of-pairs](https://github.com/theTyai/GrindStuck/tree/master/2201-valid-arrangement-of-pairs) |
 ## Eulerian Circuit
