@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0040-combination-sum-ii](https://github.com/theTyai/GrindStuck/tree/master/0040-combination-sum-ii) |
+| [0724-find-pivot-index](https://github.com/theTyai/GrindStuck/tree/master/0724-find-pivot-index) |
 | [1791-richest-customer-wealth](https://github.com/theTyai/GrindStuck/tree/master/1791-richest-customer-wealth) |
 | [2102-find-the-middle-index-in-array](https://github.com/theTyai/GrindStuck/tree/master/2102-find-the-middle-index-in-array) |
 | [2201-valid-arrangement-of-pairs](https://github.com/theTyai/GrindStuck/tree/master/2201-valid-arrangement-of-pairs) |
@@ -99,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0724-find-pivot-index](https://github.com/theTyai/GrindStuck/tree/master/0724-find-pivot-index) |
 | [2102-find-the-middle-index-in-array](https://github.com/theTyai/GrindStuck/tree/master/2102-find-the-middle-index-in-array) |
 | [2342-minimum-average-difference](https://github.com/theTyai/GrindStuck/tree/master/2342-minimum-average-difference) |
 | [2358-number-of-ways-to-split-array](https://github.com/theTyai/GrindStuck/tree/master/2358-number-of-ways-to-split-array) |
