@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "platform": "codeforces",
+  "problem": "2295D",
+  "contestId": 2295,
+  "index": "D",
+  "slug": "big-jumps",
+  "title": "Big Jumps",
+  "url": "https://codeforces.com/problemset/problem/2295/D",
+  "rating": null,
+  "topics": [
+    {
+      "name": "bitmasks",
+      "slug": "bitmasks"
+    },
+    {
+      "name": "constructive algorithms",
+      "slug": "constructive-algorithms"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 401751917,
+    "solvedAt": "2026-12-11T15:48:05Z",
+    "lang": "cpp",
+    "langName": "C++20 (GCC 13-64)",
+    "runtime": "62 ms",
+    "runtimeMs": 62,
+    "memory": "500 KB",
+    "memoryBytes": 512000
+  },
+  "solves": [
+    {
+      "id": 401751917,
+      "solvedAt": "2026-12-11T15:48:05Z"
+    }
+  ]
+}
