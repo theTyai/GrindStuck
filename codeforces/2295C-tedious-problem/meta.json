@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "platform": "codeforces",
+  "problem": "2295C",
+  "contestId": 2295,
+  "index": "C",
+  "slug": "tedious-problem",
+  "title": "Tedious Problem",
+  "url": "https://codeforces.com/problemset/problem/2295/C",
+  "rating": null,
+  "topics": [
+    {
+      "name": "dp",
+      "slug": "dp"
+    },
+    {
+      "name": "greedy",
+      "slug": "greedy"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 401735103,
+    "solvedAt": "2026-12-11T15:25:43Z",
+    "lang": "cpp",
+    "langName": "C++20 (GCC 13-64)",
+    "runtime": "78 ms",
+    "runtimeMs": 78,
+    "memory": "2 MB",
+    "memoryBytes": 2048000
+  },
+  "solves": [
+    {
+      "id": 401735103,
+      "solvedAt": "2026-12-11T15:25:43Z"
+    }
+  ]
+}
