@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "platform": "codeforces",
+  "problem": "2295B",
+  "contestId": 2295,
+  "index": "B",
+  "slug": "banana-boxes",
+  "title": "Banana Boxes",
+  "url": "https://codeforces.com/problemset/problem/2295/B",
+  "rating": null,
+  "topics": [
+    {
+      "name": "implementation",
+      "slug": "implementation"
+    },
+    {
+      "name": "math",
+      "slug": "math"
+    },
+    {
+      "name": "sortings",
+      "slug": "sortings"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 401714920,
+    "solvedAt": "2026-12-11T15:05:36Z",
+    "lang": "cpp",
+    "langName": "C++20 (GCC 13-64)",
+    "runtime": "109 ms",
+    "runtimeMs": 109,
+    "memory": "10.6 MB",
+    "memoryBytes": 11161600
+  },
+  "solves": [
+    {
+      "id": 401714920,
+      "solvedAt": "2026-12-11T15:05:36Z"
+    }
+  ]
+}
