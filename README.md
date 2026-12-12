@@ -28,12 +28,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/theTyai/GrindStuck/tree/master/0412-fizz-buzz) |
+| [0495-teemo-attacking](https://github.com/theTyai/GrindStuck/tree/master/0495-teemo-attacking) |
 | [2388-replace-elements-in-an-array](https://github.com/theTyai/GrindStuck/tree/master/2388-replace-elements-in-an-array) |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/theTyai/GrindStuck/tree/master/3860-resulting-string-after-adjacent-removals) |
 ## Array
 |  |
 | ------- |
 | [0040-combination-sum-ii](https://github.com/theTyai/GrindStuck/tree/master/0040-combination-sum-ii) |
+| [0495-teemo-attacking](https://github.com/theTyai/GrindStuck/tree/master/0495-teemo-attacking) |
 | [0724-find-pivot-index](https://github.com/theTyai/GrindStuck/tree/master/0724-find-pivot-index) |
 | [1036-rotting-oranges](https://github.com/theTyai/GrindStuck/tree/master/1036-rotting-oranges) |
 | [1791-richest-customer-wealth](https://github.com/theTyai/GrindStuck/tree/master/1791-richest-customer-wealth) |
