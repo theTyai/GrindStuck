@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0040-combination-sum-ii](https://github.com/theTyai/GrindStuck/tree/master/0040-combination-sum-ii) |
+| [0152-maximum-product-subarray](https://github.com/theTyai/GrindStuck/tree/master/0152-maximum-product-subarray) |
 | [0495-teemo-attacking](https://github.com/theTyai/GrindStuck/tree/master/0495-teemo-attacking) |
 | [0628-maximum-product-of-three-numbers](https://github.com/theTyai/GrindStuck/tree/master/0628-maximum-product-of-three-numbers) |
 | [0724-find-pivot-index](https://github.com/theTyai/GrindStuck/tree/master/0724-find-pivot-index) |
@@ -107,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0152-maximum-product-subarray](https://github.com/theTyai/GrindStuck/tree/master/0152-maximum-product-subarray) |
 | [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/theTyai/GrindStuck/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Greedy
 |  |
