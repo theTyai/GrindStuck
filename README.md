@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0040-combination-sum-ii](https://github.com/theTyai/GrindStuck/tree/master/0040-combination-sum-ii) |
 | [0495-teemo-attacking](https://github.com/theTyai/GrindStuck/tree/master/0495-teemo-attacking) |
+| [0628-maximum-product-of-three-numbers](https://github.com/theTyai/GrindStuck/tree/master/0628-maximum-product-of-three-numbers) |
 | [0724-find-pivot-index](https://github.com/theTyai/GrindStuck/tree/master/0724-find-pivot-index) |
 | [1036-rotting-oranges](https://github.com/theTyai/GrindStuck/tree/master/1036-rotting-oranges) |
 | [1791-richest-customer-wealth](https://github.com/theTyai/GrindStuck/tree/master/1791-richest-customer-wealth) |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/theTyai/GrindStuck/tree/master/0412-fizz-buzz) |
+| [0628-maximum-product-of-three-numbers](https://github.com/theTyai/GrindStuck/tree/master/0628-maximum-product-of-three-numbers) |
 | [1444-number-of-steps-to-reduce-a-number-to-zero](https://github.com/theTyai/GrindStuck/tree/master/1444-number-of-steps-to-reduce-a-number-to-zero) |
 | [2305-append-k-integers-with-minimal-sum](https://github.com/theTyai/GrindStuck/tree/master/2305-append-k-integers-with-minimal-sum) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/theTyai/GrindStuck/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
@@ -138,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0628-maximum-product-of-three-numbers](https://github.com/theTyai/GrindStuck/tree/master/0628-maximum-product-of-three-numbers) |
 | [0726-number-of-atoms](https://github.com/theTyai/GrindStuck/tree/master/0726-number-of-atoms) |
 | [2305-append-k-integers-with-minimal-sum](https://github.com/theTyai/GrindStuck/tree/master/2305-append-k-integers-with-minimal-sum) |
 | [2640-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/theTyai/GrindStuck/tree/master/2640-maximum-number-of-integers-to-choose-from-a-range-i) |
