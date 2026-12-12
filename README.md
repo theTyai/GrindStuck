@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0394-decode-string](https://github.com/theTyai/GrindStuck/tree/master/0394-decode-string) |
 | [0412-fizz-buzz](https://github.com/theTyai/GrindStuck/tree/master/0412-fizz-buzz) |
+| [0649-dota2-senate](https://github.com/theTyai/GrindStuck/tree/master/0649-dota2-senate) |
 | [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/theTyai/GrindStuck/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/theTyai/GrindStuck/tree/master/3860-resulting-string-after-adjacent-removals) |
 | [4264-first-matching-character-from-both-ends](https://github.com/theTyai/GrindStuck/tree/master/4264-first-matching-character-from-both-ends) |
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0649-dota2-senate](https://github.com/theTyai/GrindStuck/tree/master/0649-dota2-senate) |
 | [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/theTyai/GrindStuck/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2305-append-k-integers-with-minimal-sum](https://github.com/theTyai/GrindStuck/tree/master/2305-append-k-integers-with-minimal-sum) |
 | [2640-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/theTyai/GrindStuck/tree/master/2640-maximum-number-of-integers-to-choose-from-a-range-i) |
@@ -134,4 +136,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0394-decode-string](https://github.com/theTyai/GrindStuck/tree/master/0394-decode-string) |
+## Queue
+|  |
+| ------- |
+| [0649-dota2-senate](https://github.com/theTyai/GrindStuck/tree/master/0649-dota2-senate) |
 <!---LeetCode Topics End-->
