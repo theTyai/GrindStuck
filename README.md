@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0394-decode-string](https://github.com/theTyai/GrindStuck/tree/master/0394-decode-string) |
 | [0412-fizz-buzz](https://github.com/theTyai/GrindStuck/tree/master/0412-fizz-buzz) |
 | [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/theTyai/GrindStuck/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/theTyai/GrindStuck/tree/master/3860-resulting-string-after-adjacent-removals) |
@@ -18,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0394-decode-string](https://github.com/theTyai/GrindStuck/tree/master/0394-decode-string) |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/theTyai/GrindStuck/tree/master/3860-resulting-string-after-adjacent-removals) |
 ## Simulation
 |  |
@@ -125,4 +127,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2305-append-k-integers-with-minimal-sum](https://github.com/theTyai/GrindStuck/tree/master/2305-append-k-integers-with-minimal-sum) |
 | [2640-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/theTyai/GrindStuck/tree/master/2640-maximum-number-of-integers-to-choose-from-a-range-i) |
+## Recursion
+|  |
+| ------- |
+| [0394-decode-string](https://github.com/theTyai/GrindStuck/tree/master/0394-decode-string) |
 <!---LeetCode Topics End-->
