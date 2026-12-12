@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0040-combination-sum-ii](https://github.com/theTyai/GrindStuck/tree/master/0040-combination-sum-ii) |
 | [0724-find-pivot-index](https://github.com/theTyai/GrindStuck/tree/master/0724-find-pivot-index) |
+| [1036-rotting-oranges](https://github.com/theTyai/GrindStuck/tree/master/1036-rotting-oranges) |
 | [1791-richest-customer-wealth](https://github.com/theTyai/GrindStuck/tree/master/1791-richest-customer-wealth) |
 | [2102-find-the-middle-index-in-array](https://github.com/theTyai/GrindStuck/tree/master/2102-find-the-middle-index-in-array) |
 | [2201-valid-arrangement-of-pairs](https://github.com/theTyai/GrindStuck/tree/master/2201-valid-arrangement-of-pairs) |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [1036-rotting-oranges](https://github.com/theTyai/GrindStuck/tree/master/1036-rotting-oranges) |
 | [1791-richest-customer-wealth](https://github.com/theTyai/GrindStuck/tree/master/1791-richest-customer-wealth) |
 ## Math
 |  |
@@ -87,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0871-keys-and-rooms](https://github.com/theTyai/GrindStuck/tree/master/0871-keys-and-rooms) |
+| [1036-rotting-oranges](https://github.com/theTyai/GrindStuck/tree/master/1036-rotting-oranges) |
 | [2121-find-if-path-exists-in-graph](https://github.com/theTyai/GrindStuck/tree/master/2121-find-if-path-exists-in-graph) |
 ## Union-Find
 |  |
