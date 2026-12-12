@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2358-number-of-ways-to-split-array](https://github.com/theTyai/GrindStuck/tree/master/2358-number-of-ways-to-split-array) |
 | [2388-replace-elements-in-an-array](https://github.com/theTyai/GrindStuck/tree/master/2388-replace-elements-in-an-array) |
 | [2640-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/theTyai/GrindStuck/tree/master/2640-maximum-number-of-integers-to-choose-from-a-range-i) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/theTyai/GrindStuck/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Matrix
 |  |
 | ------- |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/theTyai/GrindStuck/tree/master/0412-fizz-buzz) |
 | [1444-number-of-steps-to-reduce-a-number-to-zero](https://github.com/theTyai/GrindStuck/tree/master/1444-number-of-steps-to-reduce-a-number-to-zero) |
 | [2305-append-k-integers-with-minimal-sum](https://github.com/theTyai/GrindStuck/tree/master/2305-append-k-integers-with-minimal-sum) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/theTyai/GrindStuck/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -111,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/theTyai/GrindStuck/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2305-append-k-integers-with-minimal-sum](https://github.com/theTyai/GrindStuck/tree/master/2305-append-k-integers-with-minimal-sum) |
 | [2640-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/theTyai/GrindStuck/tree/master/2640-maximum-number-of-integers-to-choose-from-a-range-i) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/theTyai/GrindStuck/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Backtracking
 |  |
 | ------- |
@@ -138,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0726-number-of-atoms](https://github.com/theTyai/GrindStuck/tree/master/0726-number-of-atoms) |
 | [2305-append-k-integers-with-minimal-sum](https://github.com/theTyai/GrindStuck/tree/master/2305-append-k-integers-with-minimal-sum) |
 | [2640-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/theTyai/GrindStuck/tree/master/2640-maximum-number-of-integers-to-choose-from-a-range-i) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/theTyai/GrindStuck/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Recursion
 |  |
 | ------- |
