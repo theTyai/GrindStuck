@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "number": 4131,
+  "slug": "decrypt-the-message",
+  "title": "Decrypt the Message",
+  "url": "https://leetcode.com/problems/decrypt-the-message/",
+  "difficulty": "Medium",
+  "topics": [],
+  "acceptance": 68.9,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2210067663,
+    "solvedAt": "2026-12-05T14:54:07Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "132 ms",
+    "runtimeMs": 132,
+    "runtimeBeats": 59.41,
+    "memory": "132.9 MB",
+    "memoryBytes": 132924000,
+    "memoryBeats": 41.29
+  },
+  "solves": [
+    {
+      "id": 2210067663,
+      "solvedAt": "2026-12-05T14:54:07Z"
+    }
+  ]
+}

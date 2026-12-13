@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "number": 1523,
+  "slug": "count-odd-numbers-in-an-interval-range",
+  "title": "Count Odd Numbers in an Interval Range",
+  "url": "https://leetcode.com/problems/count-odd-numbers-in-an-interval-range/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Math",
+      "slug": "math"
+    }
+  ],
+  "acceptance": 55,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2160256670,
+    "solvedAt": "2026-10-02T14:58:24Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "2022 ms",
+    "runtimeMs": 2022,
+    "runtimeBeats": 10.44,
+    "memory": "7.8 MB",
+    "memoryBytes": 7780000,
+    "memoryBeats": 51.4
+  },
+  "solves": [
+    {
+      "id": 2160256670,
+      "solvedAt": "2026-10-02T14:58:24Z"
+    }
+  ]
+}

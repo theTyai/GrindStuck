@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "number": 4130,
+  "slug": "time-needed-to-receive-candy",
+  "title": "Time Needed to Receive Candy",
+  "url": "https://leetcode.com/problems/time-needed-to-receive-candy/",
+  "difficulty": "Medium",
+  "topics": [],
+  "acceptance": 46.3,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2210047074,
+    "solvedAt": "2026-12-05T14:40:22Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "1 ms",
+    "runtimeMs": 1,
+    "runtimeBeats": 31,
+    "memory": "8.4 MB",
+    "memoryBytes": 8400000,
+    "memoryBeats": 97.96
+  },
+  "solves": [
+    {
+      "id": 2210047074,
+      "solvedAt": "2026-12-05T14:40:21Z"
+    }
+  ]
+}

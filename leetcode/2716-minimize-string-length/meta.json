@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 2716,
+  "slug": "minimize-string-length",
+  "title": "Minimize String Length",
+  "url": "https://leetcode.com/problems/minimize-string-length/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    }
+  ],
+  "acceptance": 77.1,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2186806725,
+    "solvedAt": "2026-11-01T07:28:54Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "25 ms",
+    "runtimeMs": 25,
+    "runtimeBeats": 38.54,
+    "memory": "16.9 MB",
+    "memoryBytes": 16852000,
+    "memoryBeats": 36.61
+  },
+  "solves": [
+    {
+      "id": 2186806725,
+      "solvedAt": "2026-11-01T07:28:54Z"
+    }
+  ]
+}

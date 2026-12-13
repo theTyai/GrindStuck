@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 326,
+  "slug": "power-of-three",
+  "title": "Power of Three",
+  "url": "https://leetcode.com/problems/power-of-three/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Recursion",
+      "slug": "recursion"
+    }
+  ],
+  "acceptance": 51.5,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2173793179,
+    "solvedAt": "2026-10-16T11:47:45Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "18 ms",
+    "runtimeMs": 18,
+    "runtimeBeats": 12.97,
+    "memory": "9 MB",
+    "memoryBytes": 9032000,
+    "memoryBeats": 9.16
+  },
+  "solves": [
+    {
+      "id": 2173793179,
+      "solvedAt": "2026-10-16T11:47:44Z"
+    }
+  ]
+}

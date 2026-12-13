@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 1047,
+  "slug": "remove-all-adjacent-duplicates-in-string",
+  "title": "Remove All Adjacent Duplicates In String",
+  "url": "https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Stack",
+      "slug": "stack"
+    }
+  ],
+  "acceptance": 74.5,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2186804799,
+    "solvedAt": "2026-11-01T07:25:30Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "5 ms",
+    "runtimeMs": 5,
+    "runtimeBeats": 73.07,
+    "memory": "14.3 MB",
+    "memoryBytes": 14320000,
+    "memoryBeats": 23.92
+  },
+  "solves": [
+    {
+      "id": 2186804799,
+      "solvedAt": "2026-11-01T07:25:29Z"
+    }
+  ]
+}

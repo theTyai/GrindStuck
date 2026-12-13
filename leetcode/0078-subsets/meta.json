@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 78,
+  "slug": "subsets",
+  "title": "Subsets",
+  "url": "https://leetcode.com/problems/subsets/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Backtracking",
+      "slug": "backtracking"
+    },
+    {
+      "name": "Bit Manipulation",
+      "slug": "bit-manipulation"
+    }
+  ],
+  "acceptance": 83.1,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2183649224,
+    "solvedAt": "2026-10-28T05:48:43Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "3 ms",
+    "runtimeMs": 3,
+    "runtimeBeats": 21.4,
+    "memory": "12.7 MB",
+    "memoryBytes": 12748000,
+    "memoryBeats": 18.72
+  },
+  "solves": [
+    {
+      "id": 2126196440,
+      "solvedAt": "2026-08-31T14:27:37Z"
+    },
+    {
+      "id": 2183649224,
+      "solvedAt": "2026-10-28T05:48:42Z"
+    }
+  ]
+}

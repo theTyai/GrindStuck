@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 784,
+  "slug": "letter-case-permutation",
+  "title": "Letter Case Permutation",
+  "url": "https://leetcode.com/problems/letter-case-permutation/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Backtracking",
+      "slug": "backtracking"
+    },
+    {
+      "name": "Bit Manipulation",
+      "slug": "bit-manipulation"
+    }
+  ],
+  "acceptance": 76.3,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2126220987,
+    "solvedAt": "2026-08-31T14:50:11Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "3 ms",
+    "runtimeMs": 3,
+    "runtimeBeats": 61.36,
+    "memory": "14 MB",
+    "memoryBytes": 14032000,
+    "memoryBeats": 53.98
+  },
+  "solves": [
+    {
+      "id": 2126220987,
+      "solvedAt": "2026-08-31T14:50:11Z"
+    }
+  ]
+}

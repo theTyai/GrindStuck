@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 258,
+  "slug": "add-digits",
+  "title": "Add Digits",
+  "url": "https://leetcode.com/problems/add-digits/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Simulation",
+      "slug": "simulation"
+    },
+    {
+      "name": "Number Theory",
+      "slug": "number-theory"
+    }
+  ],
+  "acceptance": 69.5,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2173778539,
+    "solvedAt": "2026-10-16T11:20:02Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "8.5 MB",
+    "memoryBytes": 8480000,
+    "memoryBeats": 85.49
+  },
+  "solves": [
+    {
+      "id": 2173778539,
+      "solvedAt": "2026-10-16T11:20:02Z"
+    }
+  ]
+}

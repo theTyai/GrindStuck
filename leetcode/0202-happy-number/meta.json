@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "number": 202,
+  "slug": "happy-number",
+  "title": "Happy Number",
+  "url": "https://leetcode.com/problems/happy-number/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "Floyd's Cycle Finding Algorithm",
+      "slug": "floyds-cycle-finding-algorithm"
+    }
+  ],
+  "acceptance": 60.6,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2162485469,
+    "solvedAt": "2026-10-04T19:36:38Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "1 ms",
+    "runtimeMs": 1,
+    "runtimeBeats": 45.04,
+    "memory": "8.5 MB",
+    "memoryBytes": 8484000,
+    "memoryBeats": 18.34
+  },
+  "solves": [
+    {
+      "id": 2039945887,
+      "solvedAt": "2026-06-20T15:12:32Z"
+    },
+    {
+      "id": 2162485469,
+      "solvedAt": "2026-10-04T19:36:38Z"
+    }
+  ]
+}

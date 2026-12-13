@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 3998,
+  "slug": "transform-binary-string-using-subsequence-sort",
+  "title": "Transform Binary String Using Subsequence Sort",
+  "url": "https://leetcode.com/problems/transform-binary-string-using-subsequence-sort/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    }
+  ],
+  "acceptance": 37.5,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2073005803,
+    "solvedAt": "2026-07-19T03:46:43Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "83 ms",
+    "runtimeMs": 83,
+    "runtimeBeats": 56.84,
+    "memory": "89.3 MB",
+    "memoryBytes": 89308000,
+    "memoryBeats": 26.62
+  },
+  "solves": [
+    {
+      "id": 2073005803,
+      "solvedAt": "2026-07-19T03:46:42Z"
+    }
+  ]
+}

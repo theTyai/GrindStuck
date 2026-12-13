@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "number": 4,
+  "slug": "median-of-two-sorted-arrays",
+  "title": "Median of Two Sorted Arrays",
+  "url": "https://leetcode.com/problems/median-of-two-sorted-arrays/",
+  "difficulty": "Hard",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    },
+    {
+      "name": "Divide and Conquer",
+      "slug": "divide-and-conquer"
+    }
+  ],
+  "acceptance": 48,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2078865970,
+    "solvedAt": "2026-07-23T20:37:23Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "95.5 MB",
+    "memoryBytes": 95520000,
+    "memoryBeats": 23.79
+  },
+  "solves": [
+    {
+      "id": 2003219498,
+      "solvedAt": "2026-05-14T18:08:41Z"
+    },
+    {
+      "id": 2003223806,
+      "solvedAt": "2026-05-14T18:13:52Z"
+    },
+    {
+      "id": 2024740578,
+      "solvedAt": "2026-06-06T21:00:00Z"
+    },
+    {
+      "id": 2078865970,
+      "solvedAt": "2026-07-23T20:37:22Z"
+    }
+  ]
+}

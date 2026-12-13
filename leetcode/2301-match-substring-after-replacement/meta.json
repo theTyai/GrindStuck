@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 2301,
+  "slug": "match-substring-after-replacement",
+  "title": "Match Substring After Replacement",
+  "url": "https://leetcode.com/problems/match-substring-after-replacement/",
+  "difficulty": "Hard",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "String Matching",
+      "slug": "string-matching"
+    }
+  ],
+  "acceptance": 65.9,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2213172727,
+    "solvedAt": "2026-12-09T13:02:22Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "306 ms",
+    "runtimeMs": 306,
+    "runtimeBeats": 42.17,
+    "memory": "22.6 MB",
+    "memoryBytes": 22620000,
+    "memoryBeats": 26
+  },
+  "solves": [
+    {
+      "id": 2213172727,
+      "solvedAt": "2026-12-09T13:02:22Z"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 713,
+  "slug": "subarray-product-less-than-k",
+  "title": "Subarray Product Less Than K",
+  "url": "https://leetcode.com/problems/subarray-product-less-than-k/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    },
+    {
+      "name": "Sliding Window",
+      "slug": "sliding-window"
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum"
+    }
+  ],
+  "acceptance": 55,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2215347695,
+    "solvedAt": "2026-12-12T10:32:39Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "863 ms",
+    "runtimeMs": 863,
+    "runtimeBeats": 5.01,
+    "memory": "44.7 MB",
+    "memoryBytes": 44704000,
+    "memoryBeats": 68.45
+  },
+  "solves": [
+    {
+      "id": 2215347695,
+      "solvedAt": "2026-12-12T10:32:39Z"
+    }
+  ]
+}

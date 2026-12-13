@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 50,
+  "slug": "powx-n",
+  "title": "Pow(x, n)",
+  "url": "https://leetcode.com/problems/powx-n/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Recursion",
+      "slug": "recursion"
+    }
+  ],
+  "acceptance": 39,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2095441358,
+    "solvedAt": "2026-08-05T14:32:45Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "8.5 MB",
+    "memoryBytes": 8524000,
+    "memoryBeats": 51.14
+  },
+  "solves": [
+    {
+      "id": 2095441358,
+      "solvedAt": "2026-08-05T14:32:45Z"
+    }
+  ]
+}

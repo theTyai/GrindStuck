@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 2390,
+  "slug": "removing-stars-from-a-string",
+  "title": "Removing Stars From a String",
+  "url": "https://leetcode.com/problems/removing-stars-from-a-string/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Stack",
+      "slug": "stack"
+    },
+    {
+      "name": "Simulation",
+      "slug": "simulation"
+    }
+  ],
+  "acceptance": 80.1,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2186795711,
+    "solvedAt": "2026-11-01T07:09:33Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "20 ms",
+    "runtimeMs": 20,
+    "runtimeBeats": 78.15,
+    "memory": "29.6 MB",
+    "memoryBytes": 29604000,
+    "memoryBeats": 37.4
+  },
+  "solves": [
+    {
+      "id": 2186795711,
+      "solvedAt": "2026-11-01T07:09:32Z"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 559,
+  "slug": "maximum-depth-of-n-ary-tree",
+  "title": "Maximum Depth of N-ary Tree",
+  "url": "https://leetcode.com/problems/maximum-depth-of-n-ary-tree/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Tree",
+      "slug": "tree"
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search"
+    }
+  ],
+  "acceptance": 74,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2076666210,
+    "solvedAt": "2026-07-22T05:47:24Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "6 ms",
+    "runtimeMs": 6,
+    "runtimeBeats": 99.84,
+    "memory": "14.6 MB",
+    "memoryBytes": 14560000,
+    "memoryBeats": 20.8
+  },
+  "solves": [
+    {
+      "id": 2076657272,
+      "solvedAt": "2026-07-22T05:39:53Z"
+    },
+    {
+      "id": 2076666210,
+      "solvedAt": "2026-07-22T05:47:24Z"
+    }
+  ]
+}

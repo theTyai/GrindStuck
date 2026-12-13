@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 509,
+  "slug": "fibonacci-number",
+  "title": "Fibonacci Number",
+  "url": "https://leetcode.com/problems/fibonacci-number/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    },
+    {
+      "name": "Recursion",
+      "slug": "recursion"
+    },
+    {
+      "name": "Memoization",
+      "slug": "memoization"
+    }
+  ],
+  "acceptance": 74.9,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2160279227,
+    "solvedAt": "2026-10-02T15:23:53Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "14 ms",
+    "runtimeMs": 14,
+    "runtimeBeats": 9.18,
+    "memory": "7.7 MB",
+    "memoryBytes": 7688000,
+    "memoryBeats": 69.31
+  },
+  "solves": [
+    {
+      "id": 2160279227,
+      "solvedAt": "2026-10-02T15:23:52Z"
+    }
+  ]
+}

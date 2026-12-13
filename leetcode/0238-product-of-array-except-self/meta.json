@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 238,
+  "slug": "product-of-array-except-self",
+  "title": "Product of Array Except Self",
+  "url": "https://leetcode.com/problems/product-of-array-except-self/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum"
+    }
+  ],
+  "acceptance": 69.5,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2215341900,
+    "solvedAt": "2026-12-12T10:22:05Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "3 ms",
+    "runtimeMs": 3,
+    "runtimeBeats": 32.11,
+    "memory": "40.2 MB",
+    "memoryBytes": 40212000,
+    "memoryBeats": 51.17
+  },
+  "solves": [
+    {
+      "id": 2215341900,
+      "solvedAt": "2026-12-12T10:22:04Z"
+    }
+  ]
+}

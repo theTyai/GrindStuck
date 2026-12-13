@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 1492,
+  "slug": "the-kth-factor-of-n",
+  "title": "The kth Factor of n",
+  "url": "https://leetcode.com/problems/the-kth-factor-of-n/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Number Theory",
+      "slug": "number-theory"
+    },
+    {
+      "name": "Prime Factorization",
+      "slug": "prime-factorization"
+    }
+  ],
+  "acceptance": 71,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2160291206,
+    "solvedAt": "2026-10-02T15:37:35Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "8.3 MB",
+    "memoryBytes": 8316000,
+    "memoryBeats": 13.22
+  },
+  "solves": [
+    {
+      "id": 2160291206,
+      "solvedAt": "2026-10-02T15:37:34Z"
+    }
+  ]
+}

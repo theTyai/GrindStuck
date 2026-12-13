@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "number": 4071,
+  "slug": "minimum-rotations-to-dial-a-number-ii",
+  "title": "Minimum Rotations to Dial a Number II",
+  "url": "https://leetcode.com/problems/minimum-rotations-to-dial-a-number-ii/",
+  "difficulty": "Medium",
+  "topics": [],
+  "acceptance": 53.1,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2161579221,
+    "solvedAt": "2026-10-04T02:36:39Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "11 ms",
+    "runtimeMs": 11,
+    "runtimeBeats": 95.36,
+    "memory": "24.1 MB",
+    "memoryBytes": 24056000,
+    "memoryBeats": 75.5
+  },
+  "solves": [
+    {
+      "id": 2161579221,
+      "solvedAt": "2026-10-04T02:36:38Z"
+    }
+  ]
+}

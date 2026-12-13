@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "number": 912,
+  "slug": "sort-an-array",
+  "title": "Sort an Array",
+  "url": "https://leetcode.com/problems/sort-an-array/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Divide and Conquer",
+      "slug": "divide-and-conquer"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    },
+    {
+      "name": "Heap (Priority Queue)",
+      "slug": "heap-priority-queue"
+    },
+    {
+      "name": "Merge Sort",
+      "slug": "merge-sort"
+    },
+    {
+      "name": "Bucket Sort",
+      "slug": "bucket-sort"
+    },
+    {
+      "name": "Radix Sort",
+      "slug": "radix-sort"
+    },
+    {
+      "name": "Counting Sort",
+      "slug": "counting-sort"
+    }
+  ],
+  "acceptance": 55.4,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2174889256,
+    "solvedAt": "2026-10-17T20:56:59Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "696 ms",
+    "runtimeMs": 696,
+    "runtimeBeats": 37.9,
+    "memory": "295.7 MB",
+    "memoryBytes": 295652000,
+    "memoryBeats": 9.66
+  },
+  "solves": [
+    {
+      "id": 2174889256,
+      "solvedAt": "2026-10-17T20:56:59Z"
+    }
+  ]
+}

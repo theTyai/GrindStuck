@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 2,
+  "slug": "add-two-numbers",
+  "title": "Add Two Numbers",
+  "url": "https://leetcode.com/problems/add-two-numbers/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Linked List",
+      "slug": "linked-list"
+    },
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Recursion",
+      "slug": "recursion"
+    }
+  ],
+  "acceptance": 49.8,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2188124045,
+    "solvedAt": "2026-11-02T22:00:27Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "2 ms",
+    "runtimeMs": 2,
+    "runtimeBeats": 70.95,
+    "memory": "77.1 MB",
+    "memoryBytes": 77144000,
+    "memoryBeats": 24.99
+  },
+  "solves": [
+    {
+      "id": 2003080930,
+      "solvedAt": "2026-05-14T15:21:54Z"
+    },
+    {
+      "id": 2188124045,
+      "solvedAt": "2026-11-02T22:00:27Z"
+    }
+  ]
+}

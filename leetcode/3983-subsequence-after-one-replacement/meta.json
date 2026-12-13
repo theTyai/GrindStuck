@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 3983,
+  "slug": "subsequence-after-one-replacement",
+  "title": "Subsequence After One Replacement",
+  "url": "https://leetcode.com/problems/subsequence-after-one-replacement/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    }
+  ],
+  "acceptance": 35.1,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2214940755,
+    "solvedAt": "2026-12-11T17:57:37Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "35 ms",
+    "runtimeMs": 35,
+    "runtimeBeats": 17.31,
+    "memory": "45.7 MB",
+    "memoryBytes": 45688000,
+    "memoryBeats": 21.54
+  },
+  "solves": [
+    {
+      "id": 2214940755,
+      "solvedAt": "2026-12-11T17:57:37Z"
+    }
+  ]
+}
