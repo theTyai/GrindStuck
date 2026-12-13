@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "number": 4140,
+  "slug": "count-pairs-with-equal-digit-sum-and-index-gap",
+  "title": "Count Pairs With Equal Digit Sum and Index Gap",
+  "url": "https://leetcode.com/problems/count-pairs-with-equal-digit-sum-and-index-gap/",
+  "difficulty": "Medium",
+  "topics": [],
+  "acceptance": 57.5,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2215795835,
+    "solvedAt": "2026-12-13T03:05:16Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "52 ms",
+    "runtimeMs": 52,
+    "runtimeBeats": 32.56,
+    "memory": "170.5 MB",
+    "memoryBytes": 170536000,
+    "memoryBeats": 23.76
+  },
+  "solves": [
+    {
+      "id": 2215762695,
+      "solvedAt": "2026-12-13T02:43:25Z"
+    },
+    {
+      "id": 2215795835,
+      "solvedAt": "2026-12-13T03:05:16Z"
+    }
+  ]
+}
