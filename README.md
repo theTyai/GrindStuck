@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/theTyai/GrindStuck/tree/master/0412-fizz-buzz) |
 | [0649-dota2-senate](https://github.com/theTyai/GrindStuck/tree/master/0649-dota2-senate) |
 | [0726-number-of-atoms](https://github.com/theTyai/GrindStuck/tree/master/0726-number-of-atoms) |
+| [0878-shifting-letters](https://github.com/theTyai/GrindStuck/tree/master/0878-shifting-letters) |
 | [1954-replace-all-digits-with-characters](https://github.com/theTyai/GrindStuck/tree/master/1954-replace-all-digits-with-characters) |
 | [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/theTyai/GrindStuck/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/theTyai/GrindStuck/tree/master/3860-resulting-string-after-adjacent-removals) |
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0495-teemo-attacking](https://github.com/theTyai/GrindStuck/tree/master/0495-teemo-attacking) |
 | [0628-maximum-product-of-three-numbers](https://github.com/theTyai/GrindStuck/tree/master/0628-maximum-product-of-three-numbers) |
 | [0724-find-pivot-index](https://github.com/theTyai/GrindStuck/tree/master/0724-find-pivot-index) |
+| [0878-shifting-letters](https://github.com/theTyai/GrindStuck/tree/master/0878-shifting-letters) |
 | [1036-rotting-oranges](https://github.com/theTyai/GrindStuck/tree/master/1036-rotting-oranges) |
 | [1791-richest-customer-wealth](https://github.com/theTyai/GrindStuck/tree/master/1791-richest-customer-wealth) |
 | [2102-find-the-middle-index-in-array](https://github.com/theTyai/GrindStuck/tree/master/2102-find-the-middle-index-in-array) |
@@ -127,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0724-find-pivot-index](https://github.com/theTyai/GrindStuck/tree/master/0724-find-pivot-index) |
+| [0878-shifting-letters](https://github.com/theTyai/GrindStuck/tree/master/0878-shifting-letters) |
 | [2102-find-the-middle-index-in-array](https://github.com/theTyai/GrindStuck/tree/master/2102-find-the-middle-index-in-array) |
 | [2342-minimum-average-difference](https://github.com/theTyai/GrindStuck/tree/master/2342-minimum-average-difference) |
 | [2358-number-of-ways-to-split-array](https://github.com/theTyai/GrindStuck/tree/master/2358-number-of-ways-to-split-array) |
