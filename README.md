@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/theTyai/GrindStuck/tree/master/0412-fizz-buzz) |
 | [0649-dota2-senate](https://github.com/theTyai/GrindStuck/tree/master/0649-dota2-senate) |
 | [0726-number-of-atoms](https://github.com/theTyai/GrindStuck/tree/master/0726-number-of-atoms) |
+| [1954-replace-all-digits-with-characters](https://github.com/theTyai/GrindStuck/tree/master/1954-replace-all-digits-with-characters) |
 | [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/theTyai/GrindStuck/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/theTyai/GrindStuck/tree/master/3860-resulting-string-after-adjacent-removals) |
 | [4264-first-matching-character-from-both-ends](https://github.com/theTyai/GrindStuck/tree/master/4264-first-matching-character-from-both-ends) |
