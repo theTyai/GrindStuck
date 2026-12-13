@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "number": 4141,
+  "slug": "longest-subsequence-with-prime-differences-ii",
+  "title": "Longest Subsequence With Prime Differences II",
+  "url": "https://leetcode.com/problems/longest-subsequence-with-prime-differences-ii/",
+  "difficulty": "Medium",
+  "topics": [],
+  "acceptance": 33.3,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2215794590,
+    "solvedAt": "2026-12-13T03:04:29Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "483 ms",
+    "runtimeMs": 483,
+    "runtimeBeats": 68.1,
+    "memory": "41.3 MB",
+    "memoryBytes": 41348000,
+    "memoryBeats": 70.48
+  },
+  "solves": [
+    {
+      "id": 2215794590,
+      "solvedAt": "2026-12-13T03:04:28Z"
+    }
+  ]
+}
