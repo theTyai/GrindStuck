@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0495-teemo-attacking](https://github.com/theTyai/GrindStuck/tree/master/0495-teemo-attacking) |
 | [0628-maximum-product-of-three-numbers](https://github.com/theTyai/GrindStuck/tree/master/0628-maximum-product-of-three-numbers) |
 | [0724-find-pivot-index](https://github.com/theTyai/GrindStuck/tree/master/0724-find-pivot-index) |
+| [0747-min-cost-climbing-stairs](https://github.com/theTyai/GrindStuck/tree/master/0747-min-cost-climbing-stairs) |
 | [0878-shifting-letters](https://github.com/theTyai/GrindStuck/tree/master/0878-shifting-letters) |
 | [1036-rotting-oranges](https://github.com/theTyai/GrindStuck/tree/master/1036-rotting-oranges) |
 | [1791-richest-customer-wealth](https://github.com/theTyai/GrindStuck/tree/master/1791-richest-customer-wealth) |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/theTyai/GrindStuck/tree/master/0070-climbing-stairs) |
 | [0152-maximum-product-subarray](https://github.com/theTyai/GrindStuck/tree/master/0152-maximum-product-subarray) |
+| [0747-min-cost-climbing-stairs](https://github.com/theTyai/GrindStuck/tree/master/0747-min-cost-climbing-stairs) |
 | [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/theTyai/GrindStuck/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Greedy
 |  |
