@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/theTyai/GrindStuck/tree/master/0070-climbing-stairs) |
 | [0412-fizz-buzz](https://github.com/theTyai/GrindStuck/tree/master/0412-fizz-buzz) |
 | [0628-maximum-product-of-three-numbers](https://github.com/theTyai/GrindStuck/tree/master/0628-maximum-product-of-three-numbers) |
 | [1444-number-of-steps-to-reduce-a-number-to-zero](https://github.com/theTyai/GrindStuck/tree/master/1444-number-of-steps-to-reduce-a-number-to-zero) |
@@ -111,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/theTyai/GrindStuck/tree/master/0070-climbing-stairs) |
 | [0152-maximum-product-subarray](https://github.com/theTyai/GrindStuck/tree/master/0152-maximum-product-subarray) |
 | [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/theTyai/GrindStuck/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Greedy
@@ -159,4 +161,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0649-dota2-senate](https://github.com/theTyai/GrindStuck/tree/master/0649-dota2-senate) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/theTyai/GrindStuck/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
