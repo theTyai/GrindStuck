@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "number": 175,
+  "slug": "combine-two-tables",
+  "title": "Combine Two Tables",
+  "url": "https://leetcode.com/problems/combine-two-tables/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Database",
+      "slug": "database"
+    }
+  ],
+  "acceptance": 80.2,
+  "file": "solution.sql",
+  "latest": {
+    "id": 2217148187,
+    "solvedAt": "2026-12-14T18:54:35Z",
+    "lang": "mysql",
+    "langName": "MySQL",
+    "runtime": "441 ms",
+    "runtimeMs": 441,
+    "runtimeBeats": 55.56,
+    "memory": "0B",
+    "memoryBytes": 0,
+    "memoryBeats": 100
+  },
+  "solves": [
+    {
+      "id": 2217148187,
+      "solvedAt": "2026-12-14T18:54:34Z"
+    }
+  ]
+}
