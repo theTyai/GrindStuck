@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 213,
+  "slug": "house-robber-ii",
+  "title": "House Robber II",
+  "url": "https://leetcode.com/problems/house-robber-ii/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    }
+  ],
+  "acceptance": 45.9,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2217706957,
+    "solvedAt": "2026-12-15T14:05:23Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "1 ms",
+    "runtimeMs": 1,
+    "runtimeBeats": 19.5,
+    "memory": "10.9 MB",
+    "memoryBytes": 10900000,
+    "memoryBeats": 22.34
+  },
+  "solves": [
+    {
+      "id": 2217706957,
+      "solvedAt": "2026-12-15T14:05:23Z"
+    }
+  ]
+}
