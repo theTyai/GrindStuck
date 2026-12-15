@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/theTyai/GrindStuck/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/theTyai/GrindStuck/tree/master/0070-climbing-stairs) |
 | [0412-fizz-buzz](https://github.com/theTyai/GrindStuck/tree/master/0412-fizz-buzz) |
 | [0628-maximum-product-of-three-numbers](https://github.com/theTyai/GrindStuck/tree/master/0628-maximum-product-of-three-numbers) |
@@ -113,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/theTyai/GrindStuck/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/theTyai/GrindStuck/tree/master/0070-climbing-stairs) |
 | [0152-maximum-product-subarray](https://github.com/theTyai/GrindStuck/tree/master/0152-maximum-product-subarray) |
 | [0747-min-cost-climbing-stairs](https://github.com/theTyai/GrindStuck/tree/master/0747-min-cost-climbing-stairs) |
@@ -172,4 +174,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0181-employees-earning-more-than-their-managers](https://github.com/theTyai/GrindStuck/tree/master/0181-employees-earning-more-than-their-managers) |
 | [0182-duplicate-emails](https://github.com/theTyai/GrindStuck/tree/master/0182-duplicate-emails) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/theTyai/GrindStuck/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
