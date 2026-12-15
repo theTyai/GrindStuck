@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0040-combination-sum-ii](https://github.com/theTyai/GrindStuck/tree/master/0040-combination-sum-ii) |
+| [0063-unique-paths-ii](https://github.com/theTyai/GrindStuck/tree/master/0063-unique-paths-ii) |
 | [0152-maximum-product-subarray](https://github.com/theTyai/GrindStuck/tree/master/0152-maximum-product-subarray) |
 | [0495-teemo-attacking](https://github.com/theTyai/GrindStuck/tree/master/0495-teemo-attacking) |
 | [0628-maximum-product-of-three-numbers](https://github.com/theTyai/GrindStuck/tree/master/0628-maximum-product-of-three-numbers) |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0063-unique-paths-ii](https://github.com/theTyai/GrindStuck/tree/master/0063-unique-paths-ii) |
 | [1036-rotting-oranges](https://github.com/theTyai/GrindStuck/tree/master/1036-rotting-oranges) |
 | [1791-richest-customer-wealth](https://github.com/theTyai/GrindStuck/tree/master/1791-richest-customer-wealth) |
 ## Math
@@ -115,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/theTyai/GrindStuck/tree/master/0062-unique-paths) |
+| [0063-unique-paths-ii](https://github.com/theTyai/GrindStuck/tree/master/0063-unique-paths-ii) |
 | [0070-climbing-stairs](https://github.com/theTyai/GrindStuck/tree/master/0070-climbing-stairs) |
 | [0152-maximum-product-subarray](https://github.com/theTyai/GrindStuck/tree/master/0152-maximum-product-subarray) |
 | [0747-min-cost-climbing-stairs](https://github.com/theTyai/GrindStuck/tree/master/0747-min-cost-climbing-stairs) |
