@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 64,
+  "slug": "minimum-path-sum",
+  "title": "Minimum Path Sum",
+  "url": "https://leetcode.com/problems/minimum-path-sum/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    }
+  ],
+  "acceptance": 69.2,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2217573327,
+    "solvedAt": "2026-12-15T10:13:50Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "15.2 MB",
+    "memoryBytes": 15172000,
+    "memoryBeats": 94.33
+  },
+  "solves": [
+    {
+      "id": 2217573327,
+      "solvedAt": "2026-12-15T10:13:49Z"
+    }
+  ]
+}
