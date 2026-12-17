@@ -6,7 +6,7 @@ const TIP = new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', y
 const TIP_LONG = new Intl.DateTimeFormat('en-US', { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 const at = (date: string) => Date.parse(`${date}T00:00:00Z`);
 const iso = (t: number) => new Date(t).toISOString().slice(0, 10);
-export const shiftDay = (date: string, n: number) => iso(at(date) + n * 86400000);
+const shiftDay = (date: string, n: number) => iso(at(date) + n * 86400000);
 
 /** Shade by problems solved that day, like LeetCode's and GitHub's calendars. */
 const level = (n: number) => (n === 0 ? 0 : n === 1 ? 1 : n <= 3 ? 2 : n <= 6 ? 3 : 4);

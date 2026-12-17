@@ -51,7 +51,7 @@ function Shell() {
   );
 }
 
-export class Catch extends Component<{ children: ReactNode }, { error: Error | null }> {
+class Catch extends Component<{ children: ReactNode }, { error: Error | null }> {
   state = { error: null as Error | null };
   static getDerivedStateFromError(error: Error) {
     return { error };

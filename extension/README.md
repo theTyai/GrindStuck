@@ -1,6 +1,6 @@
 # GrindStuck Sync
 
-A browser extension that keeps your latest accepted LeetCode solution to every problem in a GitHub repo you choose, and shows when one is missing.
+A browser extension that keeps your latest accepted LeetCode solution to every problem in a GitHub repo you choose, and shows when one is missing. Part of [GrindStuck](../README.md).
 
 It doesn't watch the Submit button. It compares your LeetCode history with the repo and pushes the difference. That runs after each submission, every 30 minutes, and when the browser starts, so a missed solve is always picked up later.
 
@@ -17,17 +17,9 @@ Each update is one commit, dated when you solved it. Extra fields you add to `me
 
 Languages map to extensions (`cpp`, `py`, `java`, `sql` for every SQL dialect including PostgreSQL, …). A language it doesn't know is saved as `.txt`.
 
-## Install from source
+## Install and set up
 
-**Chrome, Edge, Brave**
-
-1. `npm install`, then `npm run build`.
-2. Open `chrome://extensions` (or `edge://extensions`) and turn on Developer mode.
-3. Click Load unpacked and choose `build/chrome-mv3`. The setup page opens.
-
-**Firefox**
-
-Open `about:debugging#/runtime/this-firefox`, click Load Temporary Add-on, and choose `build/firefox-mv3/manifest.json`.
+See the [main README](../README.md#2-install-the-extension-and-connect-it) for installing from source, creating the token and the first import.
 
 ## Good to know
 
