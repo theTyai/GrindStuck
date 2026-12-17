@@ -149,11 +149,12 @@ export class GitHub {
   }
 
   /**
-   * One commit per problem, dated when it was solved. The folder keeps only the
-   * latest accepted solution. The branch moves once, at the end, so either the
-   * whole batch arrives or none of it does.
+   * One commit per problem, dated when it was solved, or with `bulk` one commit for
+   * the whole batch, which keeps a first import of hundreds of problems quick and
+   * within GitHub's limits. The folder keeps only the latest accepted solution.
+   * The branch moves once, at the end, so either the whole batch arrives or none of it does.
    */
-  async push(solves: Solve[], timeZone: string): Promise<PushResult> {
+  async push(solves: Solve[], timeZone: string, bulk = false): Promise<PushResult> {
     await this.connect();
     for (let attempt = 0; ; attempt++) {
       const head = await this.head();
@@ -162,6 +163,9 @@ export class GitHub {
       const metas = new Map<string, Partial<ProblemMeta> | null>();
       const result: PushResult = { pushed: [], failed: [], metas: {} };
       let { commit, tree } = head;
+      /** Bulk mode: every change of the batch, by path, and the solves they belong to. */
+      const pending = new Map<string, object>();
+      const inBulk: Solve[] = [];
 
       for (const s of solves) {
         const q = s.question;
@@ -202,23 +206,25 @@ export class GitHub {
           if (inFolder || elsewhere) gone.push(p);
         }
         changes.push(...gone.map(drop));
-        const newTree = await this.call('POST', `/repos/${this.repo}/git/trees`, { base_tree: tree, tree: changes });
-        const who = { ...this.author!, date: isoIn(s.ts, timeZone) };
-        const newCommit = await this.call('POST', `/repos/${this.repo}/git/commits`, {
-          message: commitMessage(s),
-          tree: newTree.sha,
-          parents: [commit],
-          author: who,
-          committer: who,
-        });
         gone.forEach((p) => files.delete(p));
         for (const p of [`${folder}/${name}`, `${folder}/meta.json`, `${folder}/README.md`]) files.set(p, files.get(p) ?? '');
-        tree = newTree.sha;
-        commit = newCommit.sha;
+        if (bulk) {
+          for (const c of changes as { path: string }[]) pending.set(c.path, c);
+          inBulk.push(s);
+        } else {
+          ({ tree, commit } = await this.commit(tree, commit, changes, commitMessage(s), isoIn(s.ts, timeZone)));
+        }
         result.pushed.push(s);
         result.metas[await gitBlobSha(metaText)] = { slug: q.slug, id: s.id, ts: s.ts };
       }
 
+      if (pending.size) {
+        const latest = inBulk.reduce((a, b) => (b.ts > a.ts ? b : a));
+        const n = inBulk.length;
+        const message = `Add ${n} ${n === 1 ? 'problem' : 'problems'} from LeetCode\n\n`
+          + inBulk.map((s) => commitMessage(s).split('\n')[0]).join('\n');
+        ({ tree, commit } = await this.commit(tree, commit, [...pending.values()], message, isoIn(latest.ts, timeZone)));
+      }
       if (commit === head.commit) return result;
       try {
         await this.call('PATCH', `/repos/${this.repo}/git/refs/heads/${this.branch}`, { sha: commit, force: false });
@@ -231,6 +237,15 @@ export class GitHub {
         throw e;
       }
     }
+  }
+
+  private async commit(base: string, parent: string, changes: object[], message: string, date: string) {
+    const newTree = await this.call('POST', `/repos/${this.repo}/git/trees`, { base_tree: base, tree: changes });
+    const who = { ...this.author!, date };
+    const newCommit = await this.call('POST', `/repos/${this.repo}/git/commits`, {
+      message, tree: newTree.sha, parents: [parent], author: who, committer: who,
+    });
+    return { tree: newTree.sha as string, commit: newCommit.sha as string };
   }
 
   /** The first readable meta.json among these folders. Files written earlier in this batch aren't on GitHub yet, so they're skipped. */

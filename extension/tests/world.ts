@@ -29,6 +29,8 @@ export class World {
   commits = new Map<string, any>();
   main = '';
   log: string[] = [];
+  /** How many times a solution's code was read from LeetCode. */
+  leetDetails = 0;
   /** Return a reply to override the normal one. Throw to drop the connection. */
   intercept: (method: string, url: string, body: any) => Reply | void = () => {};
 
@@ -89,6 +91,7 @@ export class World {
       } });
     }
     if (query.includes('submissionDetails')) {
+      this.leetDetails++;
       const s = this.subs.find((x) => x.id === v.id);
       if (!this.user || !s || s.broken) return data({ submissionDetails: null });
       const lang = s.lang ?? 'cpp';

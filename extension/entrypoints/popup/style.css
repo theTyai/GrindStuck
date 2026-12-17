@@ -8,6 +8,7 @@ main { padding: 18px 18px 14px; }
 #bar i { display: block; height: 100%; width: 0; background: var(--easy); transition: width .3s; }
 #status { margin: 0; font-weight: 600; text-wrap: pretty; }
 #status.bad { color: var(--bad); }
+#detail { margin: 4px 0 0; color: var(--soft); font: 400 12px/1.4 var(--mono); overflow-wrap: anywhere; }
 #notes { margin: 6px 0 0; padding: 0; list-style: none; color: var(--soft); }
 #notes:empty { display: none; }
 #buttons { display: flex; gap: 8px; margin: 14px 0 0; }

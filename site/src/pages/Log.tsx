@@ -1,52 +1,57 @@
-import { Fragment, useEffect } from 'react';
-import { Link } from 'react-router';
-import { ago, colorFor, daysBetween, formatDay, solvedDays, useIndex, type Day } from '../data';
+import { useEffect } from 'react';
+import { Navigate, useSearchParams } from 'react-router';
+import { byDate, countMix, solvedDays, streaks, useIndex } from '../data';
+import { DayList } from '../log/DayList';
+import { Heatmap } from '../log/Heatmap';
+import { Solved } from '../log/Solved';
 
-/** Like `git log`: newest first, one block per day with solves. Quiet stretches fold into a single line. */
+const valid = (d: string | null): d is string => !!d && /^\d{4}-\d{2}-\d{2}$/.test(d) && !Number.isNaN(Date.parse(d));
+const SINCE = new Intl.DateTimeFormat('en-US', { month: 'short', year: 'numeric', timeZone: 'UTC' });
+
+/**
+ * The home page, laid out like a LeetCode profile: solved counts and the picked day's
+ * questions on top, in a row of fixed height, and the month-by-month heatmap as the base.
+ * The picked date lives in ?date= and defaults to the latest day with a solve.
+ */
 export function LogPage() {
   const index = useIndex();
-  const days = solvedDays(index);
+  const map = byDate(index);
+  const days = solvedDays(index); // newest first
+  const [params, setParams] = useSearchParams();
+  const latest = days[0]?.date ?? index.today;
+  const first = days.at(-1)?.date ?? index.today;
+  const asked = params.get('date');
+  const date = valid(asked) ? asked : latest;
+  const s = streaks(index);
+
   useEffect(() => {
-    document.title = 'Log · GrindStuck';
+    document.title = 'GrindStuck';
   }, []);
+
+  const pick = (d: string) => setParams({ date: d }, { replace: true, preventScrollReset: true });
+
   return (
-    <article className="page">
-      <h1>Activity log</h1>
-      <p className="lede">{days.length} days with solves. Newest first.</p>
-      <LogList days={days} today={index.today} />
+    <article className="page wide log">
+      <div className="log-top">
+        <section className="panel" aria-label="Problems solved">
+          <Solved mix={countMix(index.problems)} />
+        </section>
+        <DayList index={index} date={date} day={map.get(date)} />
+      </div>
+      <section className="panel log-base" aria-labelledby="base-h">
+        <header>
+          <h2 id="base-h"><b>{index.problems.length}</b> problems since {SINCE.format(new Date(`${first}T00:00:00Z`))}</h2>
+          <p><span>Total active days: <b>{s.active}</b></span><span>Max streak: <b>{s.longest}</b></span><span>Current streak: <b>{s.current}</b></span></p>
+        </header>
+        <Heatmap byDate={map} first={first} today={index.today} selected={date} onPick={pick} />
+      </section>
     </article>
   );
 }
 
-export function LogList({ days, today }: { days: Day[]; today: string }) {
-  return (
-    <ol className="log">
-      {days.map((d, i) => {
-        const gap = i > 0 ? daysBetween(days[i - 1]!.date, d.date) : 0;
-        return (
-          <Fragment key={d.date}>
-            {gap > 1 && <li className="gap" aria-label={`${gap} days between`}>· · · {gap} days later · · ·</li>}
-            <li className="entry">
-              <h2>
-                <Link to={`/day/${d.date}`}>{d.date}</Link>
-                <span>{formatDay(d.date, 'short').split(',')[0]} · {ago(d.date, today)} · {d.problems.length} solved</span>
-              </h2>
-              <ul>
-                {d.problems.map((p) => (
-                  <li key={p.number}>
-                    <Link to={`/problem/${p.number}`}>
-                      <i className="dot" style={{ background: colorFor(p.difficulty) }} />
-                      <span className="num">{p.number}</span>
-                      <span className="ttl">{p.title}</span>
-                      <span className="info">{[p.difficulty, p.langName, p.runtime].filter(Boolean).join(' · ')}</span>
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </li>
-          </Fragment>
-        );
-      })}
-    </ol>
-  );
+/** Old /log links land here, on the same date. */
+export function LogRedirect() {
+  const [params] = useSearchParams();
+  const date = params.get('date');
+  return <Navigate to={date ? `/?date=${date}` : '/'} replace />;
 }

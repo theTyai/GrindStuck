@@ -5,6 +5,9 @@ import type { LeetCode } from './leetcode';
 import { SyncError, type Config, type RepoEntry, type Solve, type State } from './types';
 
 const BATCH = 10;
+/** With this many problems to push, e.g. on the first import, they go up in big batches of one commit each. */
+const BULK_FROM = 20;
+const BULK_BATCH = 50;
 const PAUSE = 1000;
 /** A submission still "judging" after this long is dead, so stop waiting for it. */
 const PENDING_LIMIT = 10 * 60;
@@ -90,6 +93,13 @@ export function sortOut(state: State, config: Pick<Config, 'importSince'>, holds
 
 const backoff = (tries: number) => [60, 300, 1800, 7200][Math.min(tries, 4) - 1]!;
 
+/** Records what the sync is doing, and saves, which also tells the browser the extension is still busy. */
+async function step(d: Deps, what: string) {
+  d.state.step = what;
+  d.state.heartbeat = d.now();
+  await d.save();
+}
+
 /** Reads new history, newest first, until it meets something already read. */
 async function scan(d: Deps): Promise<{ judging: boolean }> {
   const { state } = d;
@@ -107,7 +117,7 @@ async function scan(d: Deps): Promise<{ judging: boolean }> {
       }
     }
     cur.offset += page.items.length;
-    await d.save();
+    await step(d, `Reading your LeetCode history (${cur.offset} submissions so far)`);
     const caughtUp = state.fullScanDone && page.items.some((s) => s.id <= state.scannedTo);
     if (!page.hasNext || !page.items.length || caughtUp) break;
     await d.sleep(PAUSE);
@@ -124,8 +134,8 @@ async function scan(d: Deps): Promise<{ judging: boolean }> {
 export async function runSync(d: Deps): Promise<number> {
   const { state, config } = d;
   state.running = true;
-  await d.save();
   try {
+    await step(d, 'Checking your LeetCode sign-in');
     const user = await d.leet.me();
     if (!user) throw new SyncError('leetcode-signin', 'Sign in to LeetCode in this browser. Nothing is lost: missed solves are picked up after that.');
     if (config.username && config.username !== user) {
@@ -136,23 +146,38 @@ export async function runSync(d: Deps): Promise<number> {
       await d.saveConfig();
     }
 
+    await step(d, `Reading what is already in ${config.repo}`);
     const index = await d.hub.index(state.metaCache);
     state.repo = index.repo;
     state.metaCache = index.cache;
-    await d.save();
+    await step(d, 'Reading your LeetCode history');
     const { judging } = await scan(d);
 
-    for (;;) {
+    for (let done = 0; ; ) {
       const { queue } = sortOut(state, config, d.holds, d.now());
+      // Solutions read before the browser stopped us are reused, unless they are no longer needed.
+      for (const id of Object.keys(state.fetched)) if (!queue.includes(Number(id))) delete state.fetched[id];
       if (!queue.length) break;
+      const bulk = queue.length >= BULK_FROM;
+      const total = done + queue.length;
       const solves: Solve[] = [];
       const bySlug = latestBySlug(state.accepted);
-      for (const id of queue.slice(0, BATCH)) {
+      for (const id of queue.slice(0, bulk ? BULK_BATCH : BATCH)) {
+        const have = state.fetched[id];
+        if (have) {
+          solves.push(have);
+          continue;
+        }
         try {
-          const { slug } = state.accepted[id]!;
+          const { slug, title } = state.accepted[id]!;
+          d.state.step = `Reading solution ${done + solves.length + 1} of ${total} from LeetCode: ${title}`;
           state.questions[slug] ??= await d.leet.question(slug);
           const history = bySlug.get(slug)!.all.sort((a, b) => a.id - b.id);
-          solves.push(await d.leet.solve(id, state.questions[slug]!, history));
+          const solve = await d.leet.solve(id, state.questions[slug]!, history);
+          solves.push(solve);
+          state.fetched[id] = solve;
+          state.heartbeat = d.now();
+          await d.save();
           await d.sleep(PAUSE);
         } catch (e) {
           if (e instanceof SyncError) throw e;
@@ -160,10 +185,14 @@ export async function runSync(d: Deps): Promise<number> {
         }
       }
       if (solves.length) {
-        const { pushed, failed, metas } = await d.hub.push(solves, config.timeZone);
+        await step(d, `Pushing ${solves.length === 1 ? '1 problem' : `${solves.length} problems`} to GitHub (${done + solves.length} of ${total})`);
+        const { pushed, failed, metas } = await d.hub.push(solves, config.timeZone, bulk);
         Object.assign(state.metaCache, metas);
         failed.forEach((f) => fail(d, f.id, f.message));
+        for (const f of failed) delete state.fetched[f.id];
+        done += solves.length;
         for (const s of pushed) {
+          delete state.fetched[s.id];
           state.repo[s.question.slug] = { folder: folderFor(s.question), id: s.id, ts: s.ts };
           delete state.failures[s.id];
           state.recent.unshift({
@@ -184,6 +213,7 @@ export async function runSync(d: Deps): Promise<number> {
       if (!a || !l || l.id !== Number(id) || isCurrent(state.repo[a.slug], l)) delete state.failures[id];
     }
     state.error = null;
+    state.step = '';
     state.lastOk = d.now();
     const { nextWake } = sortOut(state, config, d.holds, d.now());
     const recheck = judging ? d.now() + 30 : 0;
@@ -192,10 +222,11 @@ export async function runSync(d: Deps): Promise<number> {
     const err = e instanceof SyncError ? e : new SyncError('other', (e as Error).message || 'Something went wrong. Will try again.');
     const tries = (state.error?.kind === err.kind ? state.error.tries : 0) + 1;
     const nextAt = Math.max(err.retryAt, d.now() + backoff(tries));
-    state.error = { kind: err.kind, message: err.message, tries, nextAt };
+    state.error = { kind: err.kind, message: err.message, tries, nextAt, step: state.step, at: d.now() };
     return nextAt;
   } finally {
     state.running = false;
+    state.heartbeat = d.now();
     await d.save();
   }
 }

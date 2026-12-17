@@ -101,11 +101,20 @@ export interface State {
   /** Single submissions that failed. They retry on their own and never block the others. */
   failures: Record<string, { tries: number; nextAt: number; message: string }>;
   /** A problem that stops everything, such as a missing sign-in. */
-  error: { kind: ErrorKind; message: string; tries: number; nextAt: number } | null;
+  error: { kind: ErrorKind; message: string; tries: number; nextAt: number; step?: string; at?: number } | null;
   recent: { id: number; number: number; title: string; difficulty: string; folder: string }[];
   running: boolean;
+  /** What the running sync is doing, shown in the popup, and kept with an error. */
+  step: string;
+  /** Last sign of life from a running sync, unix seconds. A running sync that goes quiet has been stopped by the browser. */
+  heartbeat: number;
+  /** Solutions read from LeetCode but not on GitHub yet, by submission id. A sync that was stopped carries on from these. */
+  fetched: Record<string, Solve>;
   lastOk: number;
 }
+
+/** A running sync that has not shown progress for this long was stopped, usually by the browser. */
+export const STALE_AFTER = 120;
 
 export const emptyState = (): State => ({
   accepted: {},
@@ -119,6 +128,9 @@ export const emptyState = (): State => ({
   error: null,
   recent: [],
   running: false,
+  step: '',
+  heartbeat: 0,
+  fetched: {},
   lastOk: 0,
 });
 

@@ -1,11 +1,7 @@
 import { Component, Suspense, useEffect, type ReactNode } from 'react';
-import { HashRouter, NavLink, Route, Routes, useLocation } from 'react-router';
-import { DayPage } from './pages/Day';
-import { ProblemPage } from './pages/Problem';
-import { HomePage } from './pages/Home';
-import { LogPage } from './pages/Log';
-import { StatsPage } from './pages/Stats';
-import { TechniquesPage } from './pages/Techniques';
+import { HashRouter, Navigate, NavLink, Route, Routes, useLocation, useParams } from 'react-router';
+import { LogPage, LogRedirect } from './pages/Log';
+import { TopicsPage } from './pages/Topics';
 
 /** HashRouter, so every page works on GitHub Pages without server rewrites. */
 export function App() {
@@ -16,37 +12,37 @@ export function App() {
   );
 }
 
+/** Old links to a day land on the log with that day picked. */
+function DayRedirect() {
+  const { date = '' } = useParams();
+  return <Navigate to={/^\d{4}-\d{2}-\d{2}$/.test(date) ? `/?date=${date}` : '/'} replace />;
+}
+
 function Shell() {
-  const { pathname, search } = useLocation();
-  const home = pathname === '/' && !search.includes('view=grid');
+  const { pathname } = useLocation();
   useEffect(() => {
-    if (pathname !== '/') window.scrollTo(0, 0);
+    window.scrollTo(0, 0);
   }, [pathname]);
   return (
-    <div className={home ? 'shell full' : 'shell'}>
+    <div className="shell">
       <a className="skip" href="#main">Skip to content</a>
       <header className="top">
-        <NavLink to="/" className="brand" end>
-          <span className="mark" aria-hidden="true"><i /><i /><i /></span>GrindStuck
-        </NavLink>
+        <NavLink to="/" className="brand" end>GrindStuck</NavLink>
         <nav aria-label="Pages">
-          <NavLink to="/" end>Galaxy</NavLink>
-          <NavLink to="/log">Log</NavLink>
-          <NavLink to="/techniques">Constellations</NavLink>
-          <NavLink to="/stats">Stats</NavLink>
+          <NavLink to="/" end>Log</NavLink>
+          <NavLink to="/topics">Topics</NavLink>
         </nav>
       </header>
       <main id="main">
         <Catch>
           <Suspense fallback={<p className="loading">Loading…</p>}>
             <Routes>
-              <Route path="/" element={<HomePage />} />
-              <Route path="/log" element={<LogPage />} />
-              <Route path="/day/:date" element={<DayPage />} />
-              <Route path="/problem/:number" element={<ProblemPage />} />
-              <Route path="/techniques" element={<TechniquesPage />} />
-              <Route path="/stats" element={<StatsPage />} />
-              <Route path="*" element={<p className="page">Nothing here. <NavLink to="/">Back to the galaxy</NavLink></p>} />
+              <Route path="/" element={<LogPage />} />
+              <Route path="/topics" element={<TopicsPage />} />
+              <Route path="/log" element={<LogRedirect />} />
+              <Route path="/day/:date" element={<DayRedirect />} />
+              <Route path="/techniques" element={<Navigate to="/topics" replace />} />
+              <Route path="*" element={<Navigate to="/" replace />} />
             </Routes>
           </Suspense>
         </Catch>
@@ -55,7 +51,7 @@ function Shell() {
   );
 }
 
-export class Catch extends Component<{ children: ReactNode; fallback?: ReactNode }, { error: Error | null }> {
+export class Catch extends Component<{ children: ReactNode }, { error: Error | null }> {
   state = { error: null as Error | null };
   static getDerivedStateFromError(error: Error) {
     return { error };
@@ -65,6 +61,6 @@ export class Catch extends Component<{ children: ReactNode; fallback?: ReactNode
   }
   render() {
     if (!this.state.error) return this.props.children;
-    return this.props.fallback ?? <p className="page error">Couldn't load this page: {this.state.error.message}</p>;
+    return <p className="page error">Couldn't load this page: {this.state.error.message}</p>;
   }
 }

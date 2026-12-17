@@ -1,10 +1,15 @@
 import { browser } from 'wxt/browser';
 import { loadConfig, loadHolds, loadState, type Message } from '../../lib/store';
 import { sortOut } from '../../lib/sync';
+import { STALE_AFTER } from '../../lib/types';
 
 const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
 const send = (m: Message) => void browser.runtime.sendMessage(m).catch(() => {});
 const problems = (n: number) => `${n} ${n === 1 ? 'problem' : 'problems'}`;
+const ago = (ts: number) => {
+  const s = Math.max(0, Math.round(Date.now() / 1000 - ts));
+  return s < 60 ? `${s} s ago` : s < 3600 ? `${Math.round(s / 60)} min ago` : `${Math.round(s / 3600)} h ago`;
+};
 
 async function draw() {
   const [config, state, holds] = await Promise.all([loadConfig(), loadState(), loadHolds()]);
@@ -22,9 +27,14 @@ async function draw() {
   $('bar').firstElementChild!.setAttribute('style', `width:${c.leetcode ? (c.github / c.leetcode) * 100 : 0}%`);
 
   const missing = c.waiting + c.failed;
-  status.className = state.error && !state.running ? 'bad' : '';
-  status.textContent = state.running
-    ? !state.fullScanDone ? 'Reading your LeetCode history…' : missing ? `Pushing ${problems(missing)}…` : 'Checking for new solves…'
+  // The browser can stop the extension in the middle of a sync. It picks up again within a minute.
+  const stalled = state.running && state.heartbeat > 0 && Date.now() / 1000 - state.heartbeat > STALE_AFTER;
+  const running = state.running && !stalled;
+  status.className = (state.error && !running) || stalled ? 'bad' : '';
+  status.textContent = stalled
+    ? `Sync stopped without finishing. Press Sync now to carry on from where it was.`
+    : running
+    ? state.step ? `${state.step}…` : !state.fullScanDone ? 'Reading your LeetCode history…' : missing ? `Pushing ${problems(missing)}…` : 'Checking for new solves…'
     : state.error ? state.error.message
     : !state.lastOk ? 'Starting…'
     : missing ? `${problems(missing)} still to push.`
@@ -36,14 +46,20 @@ async function draw() {
     ...(c.held ? [`${problems(c.held)} held until the contest ends.`] : []),
     ...failures.slice(0, 3).map(([id, f]) => `${state.accepted[id]?.title ?? id}: ${f.message}. Will retry.`),
   ];
+  const detail = $('detail');
+  const where = stalled ? state.step : !running && state.error ? state.error.step : '';
+  detail.hidden = !where;
+  detail.textContent = stalled
+    ? `Last step: ${where} (${ago(state.heartbeat)}).`
+    : state.error ? `Failed while: ${where}${state.error.at ? ` (${ago(state.error.at)})` : ''}. Next try on its own ${state.error.nextAt > Date.now() / 1000 ? `in ${Math.ceil((state.error.nextAt - Date.now() / 1000) / 60)} min` : 'soon'}.` : '';
   $('notes').replaceChildren(...notes.map((t) => Object.assign(document.createElement('li'), { textContent: t })));
 
-  $('import').hidden = !c.older || state.running;
+  $('import').hidden = !c.older || running;
   $('import').textContent = `Import ${c.older} older`;
   const sync = $<HTMLButtonElement>('sync');
   sync.className = '';
-  sync.textContent = state.running ? 'Syncing…' : 'Sync now';
-  sync.disabled = state.running;
+  sync.textContent = running ? 'Syncing…' : 'Sync now';
+  sync.disabled = running;
 
   const url = `https://github.com/${config.repo}`;
   $<HTMLAnchorElement>('repo').href = url;
@@ -69,4 +85,5 @@ $('sync').onclick = async () => {
 };
 $('import').onclick = () => send({ type: 'import' });
 browser.storage.onChanged.addListener(() => void draw());
+setInterval(() => void draw(), 15_000); // so a sync that went quiet shows up as stopped
 void draw();

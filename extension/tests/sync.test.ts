@@ -165,6 +165,60 @@ describe('nothing is missed, nothing is doubled', () => {
     expect(w.history()).toHaveLength(6);
   });
 
+  it('a first import of hundreds of problems goes up in a few big commits', async () => {
+    for (let i = 1; i <= 321; i++) add(i, `problem-${i}`);
+    await run();
+    expect(Object.keys(w.saved())).toHaveLength(321);
+    const commits = w.history().slice(1);
+    expect(commits).toHaveLength(7); // 50 problems a commit
+    expect(commits[0].message).toMatch(/^Add 50 problems from LeetCode\n\n5001\. Problem 1 \[C\+\+\]\n5002\. Problem 2 \[C\+\+\]/);
+    expect(w.log.filter((l) => l.startsWith('PATCH'))).toHaveLength(7);
+    expect(state.fetched).toEqual({});
+    expect(counts()).toMatchObject({ leetcode: 321, github: 321, waiting: 0 });
+    // A new solve after that is its own commit again, dated when it was solved.
+    add(400, 'two-sum'); await run();
+    expect(w.history().at(-1).message).toMatch(/^1\. Two Sum \[C\+\+\]/);
+  });
+
+  it('a big import gets through even when Firefox stops the extension every few seconds', async () => {
+    for (let i = 1; i <= 120; i++) add(i, `problem-${i}`);
+    let disk = JSON.stringify(state);
+    // Firefox stops an idle background page: everything in memory is gone, only what was saved is left.
+    // Each run here is stopped at its 15th save, long before it could read a whole batch of 50.
+    let stops = 0;
+    while (Object.keys(w.saved()).length < 120 && stops < 60) {
+      const s: State = JSON.parse(disk);
+      let saves = 0;
+      let stop!: () => void;
+      const stopped = new Promise<void>((r) => (stop = r));
+      await Promise.race([
+        run({ state: s, save: () => { disk = JSON.stringify(s); if (++saves < 15) return Promise.resolve(); stop(); return new Promise(() => {}); } }),
+        stopped,
+      ]);
+      stops++;
+    }
+    expect(Object.keys(w.saved())).toHaveLength(120);
+    expect(stops).toBeLessThan(25);
+    expect(w.leetDetails).toBeLessThanOrEqual(120 + stops); // at most the one read in flight is lost per stop
+    expect(w.history()).toHaveLength(1 + 3);
+    state = JSON.parse(disk); await run();
+    expect(state.running).toBe(false);
+    expect(state.fetched).toEqual({});
+  });
+
+  it('never writes or deletes anything outside leetcode/', async () => {
+    const paths: string[] = [];
+    w.intercept = (m, url, body) => { if (m === 'POST' && url.endsWith('/git/trees')) paths.push(...body.tree.map((t: any) => t.path)); };
+    w.outsideCommit('leetcode/0747-min-cost-climbing-stairs/meta.json', JSON.stringify({ slug: 'min-cost-climbing-stairs', latest: { id: null, solvedAt: '2020-01-01T00:00:00Z' } }));
+    w.outsideCommit('problems/0746-min-cost-climbing-stairs/solution.cpp', 'old');
+    add(1, 'min-cost-climbing-stairs'); add(2, 'duplicate-emails', 'Accepted', { lang: 'postgresql' });
+    for (let i = 3; i <= 30; i++) add(i, `problem-${i}`);
+    await run();
+    expect(paths.length).toBeGreaterThan(0);
+    expect(paths.filter((p) => !p.startsWith('leetcode/'))).toEqual([]);
+    expect(w.files()['problems/0746-min-cost-climbing-stairs/solution.cpp']).toBe('old');
+  });
+
   it('recovers when GitHub accepted the push but the answer got lost', async () => {
     add(1);
     w.intercept = (m, _u, body) => { if (m === 'PATCH') { w.main = body.sha; throw new Error('connection lost'); } };
@@ -216,6 +270,15 @@ describe('problems are reported and then recovered from', () => {
     expect(state.error?.kind).toBe('network'); expect(next).toBe(clock + 60);
     w.intercept = () => {}; await run();
     expect(w.saved()).toEqual({ 'two-sum': 1 });
+  });
+  it('says which step failed, so a stuck sync never looks silent', async () => {
+    add(1);
+    w.intercept = (_m, url) => { if (url.includes('api.github.com')) throw new TypeError('Failed to fetch'); };
+    await run();
+    expect(state.error).toMatchObject({ kind: 'network', step: 'Reading what is already in theTyai/GrindStuck', at: clock });
+    expect(state.running).toBe(false);
+    w.intercept = () => {}; await run();
+    expect(state.error).toBeNull(); expect(state.step).toBe('');
   });
   it('signed out of LeetCode', async () => {
     add(1); w.user = null; await run();

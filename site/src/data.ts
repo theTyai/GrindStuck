@@ -1,4 +1,4 @@
-import { use, useSyncExternalStore } from 'react';
+import { use } from 'react';
 
 export type Difficulty = 'Easy' | 'Medium' | 'Hard' | string;
 
@@ -9,41 +9,33 @@ export interface Problem {
   url: string;
   difficulty: Difficulty;
   topics: string[];
-  acceptance: number | null;
+  /** leetcode/0001-two-sum */
   folder: string;
+  /** solution.cpp */
   file: string;
   lang: string;
   langName: string;
-  runtime: string | null;
-  runtimeBeats: number | null;
-  memory: string | null;
-  memoryBeats: number | null;
   solvedAt: string | null;
+  /** Every day it was solved on, oldest first, in the site's time zone. */
   days: string[];
-  lines: number;
-  maxDepth: number;
-  depth: number[];
 }
 
 export interface Index {
   timeZone: string;
   today: string;
-  generatedAt: string;
   repo: string | null;
+  /** Branch that solution links point at. */
+  branch?: string;
   problems: Problem[];
-}
-
-export interface Code {
-  number: number;
-  code: string;
-  html: string;
-  depths: number[];
 }
 
 /** A day with at least one solve. Days without solves are never listed. */
 export interface Day {
   date: string;
+  /** Easy first, then Medium, then Hard. */
   problems: Problem[];
+  /** How many of each difficulty. */
+  mix: Record<string, number>;
 }
 
 const base = import.meta.env.BASE_URL;
@@ -59,19 +51,18 @@ function load<T>(path: string): Promise<T> {
 }
 
 export const useIndex = () => use(load<Index>('data/index.json'));
-export const useCode = (n: number) => use(load<Code>(`data/problems/${n}.json`));
 
 export const DIFFICULTIES = ['Easy', 'Medium', 'Hard'] as const;
-/** The only colours on the site. */
-export const DIFFICULTY_COLOR: Record<string, string> = { Easy: '#3fc1b0', Medium: '#f0b34a', Hard: '#f0607e' };
-export const colorFor = (d: Difficulty) => DIFFICULTY_COLOR[d] ?? '#8d99ab';
+/** LeetCode's own difficulty colours. */
+const DIFFICULTY_COLOR: Record<string, string> = { Easy: '#1cbaba', Medium: '#ffb700', Hard: '#f63737' };
+export const colorFor = (d: Difficulty) => DIFFICULTY_COLOR[d] ?? '#8a8a8a';
 const rank = (p: Problem) => ({ Easy: 0, Medium: 1, Hard: 2 })[p.difficulty] ?? 3;
 
 /**
- * Constellations. A problem joins the first family any of its topics belongs to,
+ * Topic groves. A problem joins the first family any of its topics belongs to,
  * so specific techniques win over the catch-all ones (almost everything is an Array).
  */
-export const FAMILIES: { name: string; topics: string[] }[] = [
+const FAMILIES: { name: string; topics: string[] }[] = [
   { name: 'SQL', topics: ['Database', 'Shell', 'Pandas'] },
   { name: 'Dynamic Programming', topics: ['Dynamic Programming', 'Memoization'] },
   { name: 'Graphs', topics: ['Graph Theory', 'Graph', 'Breadth-First Search', 'Depth-First Search', 'Union-Find', 'Topological Sort', 'Shortest Path', 'Eulerian Circuit', 'Minimum Spanning Tree', 'Strongly Connected Component', 'Biconnected Component'] },
@@ -93,8 +84,7 @@ export const FAMILIES: { name: string; topics: string[] }[] = [
   { name: 'Arrays', topics: ['Array'] },
 ];
 const familyByTopic = new Map(FAMILIES.flatMap((f) => f.topics.map((t) => [t, f.name] as const)));
-export const familyOfTopic = (t: string) => familyByTopic.get(t) ?? 'Other';
-export function familyOf(p: Problem): string {
+function familyOf(p: Problem): string {
   let best = 'Other';
   let at = Infinity;
   for (const t of p.topics) {
@@ -105,20 +95,20 @@ export function familyOf(p: Problem): string {
 }
 export const familyId = (name: string) => `c-${name.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`;
 
-export interface Constellation {
+export interface TopicGroup {
   name: string;
   problems: Problem[];
 }
-const constellationCache = new WeakMap<Index, Constellation[]>();
+const groupCache = new WeakMap<Index, TopicGroup[]>();
 /** Families with at least one problem, largest first. */
-export function constellations(index: Index): Constellation[] {
-  const known = constellationCache.get(index);
+export function topicGroups(index: Index): TopicGroup[] {
+  const known = groupCache.get(index);
   if (known) return known;
   const by = new Map<string, Problem[]>();
   for (const p of index.problems) by.set(familyOf(p), [...(by.get(familyOf(p)) ?? []), p]);
   const out = [...by].map(([name, problems]) => ({ name, problems: problems.sort((a, b) => rank(a) - rank(b) || a.number - b.number) }))
     .sort((a, b) => b.problems.length - a.problems.length || a.name.localeCompare(b.name));
-  constellationCache.set(index, out);
+  groupCache.set(index, out);
   return out;
 }
 
@@ -130,32 +120,36 @@ export function solvedDays(index: Index): Day[] {
   const by = new Map<string, Problem[]>();
   for (const p of index.problems) for (const d of p.days) by.set(d, [...(by.get(d) ?? []), p]);
   const out = [...by].sort((a, b) => b[0].localeCompare(a[0]))
-    .map(([date, ps]) => ({ date, problems: ps.sort((a, b) => rank(a) - rank(b) || a.number - b.number) }));
+    .map(([date, ps]) => ({ date, problems: ps.sort((a, b) => rank(a) - rank(b) || a.number - b.number), mix: countMix(ps) }));
   dayCache.set(index, out);
   return out;
 }
 
+export function countMix(ps: Problem[]): Record<string, number> {
+  const m: Record<string, number> = { Easy: 0, Medium: 0, Hard: 0 };
+  for (const p of ps) m[p.difficulty] = (m[p.difficulty] ?? 0) + 1;
+  return m;
+}
+
+const dateCache = new WeakMap<Index, Map<string, Day>>();
+/**
+ * The one record of what was solved when, by "YYYY-MM-DD" in the site's time zone.
+ * The heatmap, the solved counts and the day list all read from this.
+ */
+export function byDate(index: Index): Map<string, Day> {
+  let known = dateCache.get(index);
+  if (!known) dateCache.set(index, (known = new Map(solvedDays(index).map((d) => [d.date, d]))));
+  return known;
+}
+
+export function solutionUrl(index: Index, p: Problem): string | null {
+  return index.repo ? `https://github.com/${index.repo}/blob/${index.branch || 'main'}/${p.folder}/${p.file}` : null;
+}
+
 /** Whole days between two "YYYY-MM-DD" dates. */
-export const daysBetween = (a: string, b: string) => Math.round(Math.abs(Date.parse(a) - Date.parse(b)) / 86400000);
+const daysBetween = (a: string, b: string) => Math.round(Math.abs(Date.parse(a) - Date.parse(b)) / 86400000);
 
-export function formatDay(date: string, style: 'long' | 'short' = 'long'): string {
-  return new Date(`${date}T12:00:00Z`).toLocaleDateString('en-GB', {
-    timeZone: 'UTC',
-    weekday: style === 'long' ? 'long' : 'short',
-    day: 'numeric',
-    month: style === 'long' ? 'long' : 'short',
-    year: 'numeric',
-  });
-}
-
-export function ago(date: string, today: string): string {
-  const n = daysBetween(date, today);
-  return n === 0 ? 'today' : n === 1 ? 'yesterday' : `${n} days ago`;
-}
-
-export const githubFolder = (index: Index, p: Problem) => (index.repo ? `https://github.com/${index.repo}/tree/HEAD/${p.folder}` : null);
-
-/** Counted as numbers only, never drawn as a calendar. */
+/** Active days and streaks, counted in the site's time zone. */
 export function streaks(index: Index): { current: number; longest: number; active: number } {
   const days = solvedDays(index).map((d) => d.date);
   let longest = 0;
@@ -170,31 +164,4 @@ export function streaks(index: Index): { current: number; longest: number; activ
     while (current < days.length && daysBetween(days[current - 1]!, days[current]!) === 1) current++;
   }
   return { current, longest, active: days.length };
-}
-
-function media(query: string) {
-  return useSyncExternalStore(
-    (cb) => {
-      const m = matchMedia(query);
-      m.addEventListener('change', cb);
-      return () => m.removeEventListener('change', cb);
-    },
-    () => matchMedia(query).matches,
-  );
-}
-export const useReducedMotion = () => media('(prefers-reduced-motion: reduce)');
-
-let webgl: boolean | undefined;
-/** Checked once. The test context is released straight away, since browsers allow only a few at a time. */
-export function hasWebGL(): boolean {
-  if (webgl !== undefined) return webgl;
-  try {
-    const c = document.createElement('canvas');
-    const ctx = c.getContext('webgl2') ?? c.getContext('webgl');
-    webgl = Boolean(ctx);
-    ctx?.getExtension('WEBGL_lose_context')?.loseContext();
-  } catch {
-    webgl = false;
-  }
-  return webgl;
 }

@@ -21,13 +21,35 @@ export default defineBackground(() => {
       again = true;
       return current;
     }
+    // Firefox stops an idle background page after about 30 seconds, and waiting on the
+    // network does not count as busy. Any extension call does, so one runs every 20 seconds.
+    const keepAlive = setInterval(() => void browser.runtime.getPlatformInfo(), 20_000);
     current = (async () => {
       do {
         again = false;
-        await once();
+        try {
+          await once();
+        } catch (e) {
+          await report(e);
+        }
       } while (again);
-    })().finally(() => (current = null));
+    })().finally(() => {
+      clearInterval(keepAlive);
+      current = null;
+    });
     return current;
+  }
+
+  /** Something broke outside the sync itself. It goes to the popup, never only to a console nobody reads. */
+  async function report(e: unknown) {
+    console.error('[GrindStuck]', e);
+    const state = await store.loadState();
+    const message = (e as Error)?.message || String(e);
+    state.running = false;
+    state.error = { kind: 'other', message: `Unexpected error: ${message}`, tries: (state.error?.tries ?? 0) + 1, nextAt: now() + 60, step: state.step || 'Starting the sync', at: now() };
+    await store.saveState(state);
+    await badge();
+    await wakeAt(now() + 60);
   }
 
   async function once() {
@@ -41,6 +63,7 @@ export default defineBackground(() => {
     // If the browser puts us to sleep halfway through, this brings us back.
     await browser.alarms.create('resume', { delayInMinutes: 1, periodInMinutes: 1 });
     await allowLeetCodeRequests();
+    let lastStep = '';
     const next = await runSync({
       leet: new LeetCode(web, now),
       hub: new GitHub(web, now, config.repo, config.token),
@@ -48,6 +71,7 @@ export default defineBackground(() => {
       state,
       holds: await store.loadHolds(),
       save: async () => {
+        if (state.step !== lastStep) console.info('[GrindStuck]', (lastStep = state.step));
         await store.saveState(state);
         await badge();
       },
@@ -59,6 +83,7 @@ export default defineBackground(() => {
       now,
       sleep,
     });
+    if (state.error) console.warn('[GrindStuck] stopped while:', state.error.step, '-', state.error.message);
     await browser.alarms.clear('resume');
     if (next) await wakeAt(next);
   }

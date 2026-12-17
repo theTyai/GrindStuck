@@ -1,6 +1,6 @@
 # GrindStuck
 
-My LeetCode solutions, one folder per problem, and a site that maps them as a galaxy of techniques.
+My LeetCode solutions, one folder per problem, and a site that shows them as a day-by-day heatmap.
 
 **Site:** https://thetyai.github.io/GrindStuck/
 
@@ -9,7 +9,7 @@ My LeetCode solutions, one folder per problem, and a site that maps them as a ga
 ```
 leetcode/      every LeetCode problem, one folder each, and nothing else
 extension/     GrindStuck Sync, the browser extension that pushes each accepted solve into leetcode/
-site/          the site (a 3D galaxy of problems grouped by technique, plus an activity log), built from leetcode/ and deployed to GitHub Pages on every push to main
+site/          the site (Log: solved counts, a scrollable month-by-month heatmap and each day's problems; Topics: problems by technique), built from leetcode/ and deployed to GitHub Pages on every push to main
 .github/       the workflow that builds and deploys the site
 ```
 
