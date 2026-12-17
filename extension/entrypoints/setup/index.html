@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Set up GrindStuck Sync</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Connect your repo</h1>
+      <p>After this, your latest accepted solution to every LeetCode problem is kept in the repo, under <code>leetcode/</code>, even if you close the tab right after submitting.</p>
+      <form novalidate>
+        <label for="repo">Repo</label>
+        <p class="hint" id="repo-hint">Owner and name, as in the GitHub address. The repo must have at least one commit, such as a README.</p>
+        <input id="repo" aria-describedby="repo-hint" autocomplete="off" spellcheck="false" placeholder="your-name/leetcode" />
+
+        <label for="token">GitHub token</label>
+        <div class="hint" id="token-hint">
+          <a id="make" target="_blank" rel="noreferrer">Create a token on GitHub</a>, then:
+          <ol>
+            <li>Under Repository access, pick “Only select repositories” and choose this repo.</li>
+            <li>Check that Contents says “Read and write”. It is filled in for you.</li>
+            <li>Generate the token, copy it, and paste it here.</li>
+          </ol>
+          It is stored only in this browser and sent only to GitHub.
+        </div>
+        <input id="token" type="password" aria-describedby="token-hint" autocomplete="off" spellcheck="false" placeholder="github_pat_…" />
+
+        <label for="zone">Time zone</label>
+        <p class="hint" id="zone-hint">Decides which day a late-night solve belongs to.</p>
+        <select id="zone" aria-describedby="zone-hint"></select>
+
+        <p id="problem" role="alert"></p>
+        <button class="main">Connect</button>
+      </form>
+      <section id="done" hidden>
+        <h2>Connected</h2>
+        <p id="found" role="status"></p>
+        <button id="import" class="main" hidden></button>
+        <p>If LeetHub is still installed, turn it off now. Otherwise both will push every solve.</p>
+        <p>From here on, click the GrindStuck Sync icon in the toolbar to see where things stand.</p>
+      </section>
+    </main>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>

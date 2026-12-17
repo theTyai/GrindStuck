@@ -1,0 +1,24 @@
+@import '../../lib/ui.css';
+body { width: 340px; }
+main { padding: 18px 18px 14px; }
+#sides { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+#sides b { display: block; font: 500 34px/1.1 var(--mono); letter-spacing: -.04em; }
+#sides span { color: var(--soft); }
+#bar { height: 8px; margin: 12px 0 14px; background: var(--plate); border: 1px solid var(--line); }
+#bar i { display: block; height: 100%; width: 0; background: var(--easy); transition: width .3s; }
+#status { margin: 0; font-weight: 600; text-wrap: pretty; }
+#status.bad { color: var(--bad); }
+#notes { margin: 6px 0 0; padding: 0; list-style: none; color: var(--soft); }
+#notes:empty { display: none; }
+#buttons { display: flex; gap: 8px; margin: 14px 0 0; }
+#buttons button { flex: 1; }
+h2 { font: 600 14px/1.3 var(--sans); margin: 18px 0 4px; }
+ol { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+li a { display: flex; gap: 9px; align-items: baseline; padding: 6px 0; color: inherit; text-decoration: none; border-bottom: 1px solid var(--line); }
+li a:hover .t { text-decoration: underline; }
+li i { flex: none; width: 9px; height: 9px; background: var(--soft); }
+li i.Easy { background: var(--easy); } li i.Medium { background: var(--medium); } li i.Hard { background: var(--hard); }
+li .n { flex: none; width: 4ch; font: 400 12px var(--mono); color: var(--soft); text-align: right; }
+li .t { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+footer { display: flex; justify-content: space-between; padding: 10px 18px; background: var(--plate); border-top: 1px solid var(--line); }
+@media (prefers-reduced-motion: reduce) { #bar i { transition: none; } }
