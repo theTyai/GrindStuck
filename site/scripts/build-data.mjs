@@ -23,18 +23,23 @@ const dayIn = (iso) => {
 
 function gitDates(folder) {
   try {
-    return execFileSync('git', ['log', '--format=%aI', '--', folder], { cwd: ROOT }).toString().split('\n').filter(Boolean);
+    return execFileSync('git', ['log', '--format=%aI', '--', folder], { cwd: ROOT, stdio: ['ignore', 'pipe', 'ignore'] }).toString().split('\n').filter(Boolean);
   } catch {
     return [];
   }
 }
 
-/** owner/name for links to GitHub. SITE_REPO overrides it; on GitHub Actions it comes from the run; otherwise from the git remote. */
+/**
+ * owner/name for links to GitHub. SITE_REPO overrides it; on GitHub Actions and Vercel it
+ * comes from the build's own variables; otherwise from the git remote.
+ */
 function repoName() {
-  if (process.env.SITE_REPO) return process.env.SITE_REPO;
-  if (process.env.GITHUB_REPOSITORY) return process.env.GITHUB_REPOSITORY;
+  const env = process.env;
+  if (env.SITE_REPO) return env.SITE_REPO;
+  if (env.GITHUB_REPOSITORY) return env.GITHUB_REPOSITORY;
+  if (env.VERCEL_GIT_PROVIDER === 'github' && env.VERCEL_GIT_REPO_OWNER && env.VERCEL_GIT_REPO_SLUG) return `${env.VERCEL_GIT_REPO_OWNER}/${env.VERCEL_GIT_REPO_SLUG}`;
   try {
-    const url = execFileSync('git', ['remote', 'get-url', 'origin'], { cwd: ROOT }).toString().trim();
+    const url = execFileSync('git', ['remote', 'get-url', 'origin'], { cwd: ROOT, stdio: ['ignore', 'pipe', 'ignore'] }).toString().trim();
     return /github\.com[:/]([^/]+\/[^/.]+)/.exec(url)?.[1] ?? null;
   } catch {
     return null;
@@ -45,6 +50,7 @@ function repoName() {
 function branchName() {
   if (process.env.SITE_BRANCH) return process.env.SITE_BRANCH;
   if (process.env.GITHUB_REF_NAME && process.env.GITHUB_REF_TYPE === 'branch') return process.env.GITHUB_REF_NAME;
+  if (process.env.VERCEL_GIT_COMMIT_REF) return process.env.VERCEL_GIT_COMMIT_REF;
   try {
     return execFileSync('git', ['symbolic-ref', '--short', 'refs/remotes/origin/HEAD'], { cwd: ROOT, stdio: ['ignore', 'pipe', 'ignore'] }).toString().trim().replace(/^origin\//, '') || 'main';
   } catch {
@@ -52,6 +58,11 @@ function branchName() {
   }
 }
 
+if (!existsSync(SOURCE)) {
+  // On Vercel this means "Include files outside of the Root Directory in the Build Step" is off.
+  console.error(`site data: ${SOURCE} not found. The site is built from ../leetcode, so the build needs the whole repository.`);
+  process.exit(1);
+}
 const folders = existsSync(SOURCE) ? readdirSync(SOURCE).filter((f) => existsSync(join(SOURCE, f, 'meta.json'))) : [];
 
 rmSync(OUT, { recursive: true, force: true });

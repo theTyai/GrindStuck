@@ -1,11 +1,10 @@
 import react from '@vitejs/plugin-react';
 import { defineConfig } from 'vite';
 
-// GitHub Pages serves the site at /<repo>/. BASE_PATH overrides it (use "/" for a custom domain).
-const repo = process.env.GITHUB_REPOSITORY?.split('/')[1] ?? 'GrindStuck';
-
+// The path the site is served under. "/" for Vercel, a custom domain and local dev;
+// the GitHub Pages workflow sets BASE_PATH=/<repo>/ because Pages serves it there.
 export default defineConfig({
-  base: process.env.BASE_PATH ?? `/${repo}/`,
+  base: process.env.BASE_PATH || '/',
   plugins: [react()],
   build: { chunkSizeWarningLimit: 1200 },
 });
