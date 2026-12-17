@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 3561,
+  "slug": "resulting-string-after-adjacent-removals",
+  "title": "Resulting String After Adjacent Removals",
+  "url": "https://leetcode.com/problems/resulting-string-after-adjacent-removals/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Stack",
+      "slug": "stack"
+    },
+    {
+      "name": "Simulation",
+      "slug": "simulation"
+    }
+  ],
+  "acceptance": 71.4,
+  "file": "solution.cpp",
+  "latest": {
+    "id": null,
+    "solvedAt": "2026-12-05T12:45:05Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "63 ms",
+    "runtimeMs": 63,
+    "runtimeBeats": 67.01,
+    "memory": "55.2 MB",
+    "memoryBytes": 55200000,
+    "memoryBeats": 80.93
+  },
+  "solves": [
+    {
+      "id": null,
+      "solvedAt": "2026-12-05T12:45:05Z"
+    }
+  ]
+}

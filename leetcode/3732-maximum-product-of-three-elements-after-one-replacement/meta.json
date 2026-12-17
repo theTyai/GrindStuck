@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 3732,
+  "slug": "maximum-product-of-three-elements-after-one-replacement",
+  "title": "Maximum Product of Three Elements After One Replacement",
+  "url": "https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ],
+  "acceptance": 65.6,
+  "file": "solution.cpp",
+  "latest": {
+    "id": null,
+    "solvedAt": "2026-12-12T09:51:27Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "49 ms",
+    "runtimeMs": 49,
+    "runtimeBeats": 40,
+    "memory": "124.2 MB",
+    "memoryBytes": 124200000,
+    "memoryBeats": 79.59
+  },
+  "solves": [
+    {
+      "id": null,
+      "solvedAt": "2026-12-12T09:51:27Z"
+    }
+  ]
+}

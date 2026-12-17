@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 2270,
+  "slug": "number-of-ways-to-split-array",
+  "title": "Number of Ways to Split Array",
+  "url": "https://leetcode.com/problems/number-of-ways-to-split-array/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum"
+    }
+  ],
+  "acceptance": 55.7,
+  "file": "solution.cpp",
+  "latest": {
+    "id": null,
+    "solvedAt": "2026-12-08T13:35:27Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "3 ms",
+    "runtimeMs": 3,
+    "runtimeBeats": 47.65,
+    "memory": "89.5 MB",
+    "memoryBytes": 89500000,
+    "memoryBeats": 41.13
+  },
+  "solves": [
+    {
+      "id": null,
+      "solvedAt": "2026-12-08T13:35:27Z"
+    }
+  ]
+}

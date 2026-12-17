@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 746,
+  "slug": "min-cost-climbing-stairs",
+  "title": "Min Cost Climbing Stairs",
+  "url": "https://leetcode.com/problems/min-cost-climbing-stairs/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    }
+  ],
+  "acceptance": 69,
+  "file": "solution.cpp",
+  "latest": {
+    "id": null,
+    "solvedAt": "2026-12-14T20:40:38Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "17.7 MB",
+    "memoryBytes": 17700000,
+    "memoryBeats": 40.33
+  },
+  "solves": [
+    {
+      "id": null,
+      "solvedAt": "2026-12-14T20:40:38Z"
+    }
+  ]
+}

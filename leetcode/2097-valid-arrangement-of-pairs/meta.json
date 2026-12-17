@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "number": 2097,
+  "slug": "valid-arrangement-of-pairs",
+  "title": "Valid Arrangement of Pairs",
+  "url": "https://leetcode.com/problems/valid-arrangement-of-pairs/",
+  "difficulty": "Hard",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Graph Theory",
+      "slug": "graph"
+    },
+    {
+      "name": "Eulerian Circuit",
+      "slug": "eulerian-circuit"
+    },
+    {
+      "name": "Eulerian Path",
+      "slug": "eulerian-path"
+    },
+    {
+      "name": "Semi-Eulerian Graph",
+      "slug": "semi-eulerian-graph"
+    }
+  ],
+  "acceptance": 72.1,
+  "file": "solution.cpp",
+  "latest": {
+    "id": null,
+    "solvedAt": "2026-12-06T19:31:06Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "435 ms",
+    "runtimeMs": 435,
+    "runtimeBeats": 68.32,
+    "memory": "332.5 MB",
+    "memoryBytes": 332500000,
+    "memoryBeats": 53.66
+  },
+  "solves": [
+    {
+      "id": null,
+      "solvedAt": "2026-12-06T19:31:06Z"
+    }
+  ]
+}

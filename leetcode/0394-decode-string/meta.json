@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 394,
+  "slug": "decode-string",
+  "title": "Decode String",
+  "url": "https://leetcode.com/problems/decode-string/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Stack",
+      "slug": "stack"
+    },
+    {
+      "name": "Recursion",
+      "slug": "recursion"
+    }
+  ],
+  "acceptance": 63.6,
+  "file": "solution.cpp",
+  "latest": {
+    "id": null,
+    "solvedAt": "2026-12-12T05:07:28Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "2 ms",
+    "runtimeMs": 2,
+    "runtimeBeats": 28.6,
+    "memory": "10.7 MB",
+    "memoryBytes": 10700000,
+    "memoryBeats": 11.52
+  },
+  "solves": [
+    {
+      "id": null,
+      "solvedAt": "2026-12-12T05:07:28Z"
+    }
+  ]
+}

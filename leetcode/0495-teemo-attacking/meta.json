@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 495,
+  "slug": "teemo-attacking",
+  "title": "Teemo Attacking",
+  "url": "https://leetcode.com/problems/teemo-attacking/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Simulation",
+      "slug": "simulation"
+    }
+  ],
+  "acceptance": 58.6,
+  "file": "solution.cpp",
+  "latest": {
+    "id": null,
+    "solvedAt": "2026-12-12T09:13:52Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "105 ms",
+    "runtimeMs": 105,
+    "runtimeBeats": 3.19,
+    "memory": "142.3 MB",
+    "memoryBytes": 142300000,
+    "memoryBeats": 7.58
+  },
+  "solves": [
+    {
+      "id": null,
+      "solvedAt": "2026-12-12T09:13:52Z"
+    }
+  ]
+}

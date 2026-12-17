@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 217,
+  "slug": "contains-duplicate",
+  "title": "Contains Duplicate",
+  "url": "https://leetcode.com/problems/contains-duplicate/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ],
+  "acceptance": 64.9,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1964991384,
+    "solvedAt": "2026-03-31T15:29:15Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "53 ms",
+    "runtimeMs": 53,
+    "runtimeBeats": 78.38,
+    "memory": "90.9 MB",
+    "memoryBytes": 90856000,
+    "memoryBeats": 78.44
+  },
+  "solves": [
+    {
+      "id": 1964989557,
+      "solvedAt": "2026-03-31T15:27:22Z"
+    },
+    {
+      "id": 1964991384,
+      "solvedAt": "2026-03-31T15:29:15Z"
+    }
+  ]
+}

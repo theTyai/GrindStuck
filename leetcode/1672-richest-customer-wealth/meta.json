@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 1672,
+  "slug": "richest-customer-wealth",
+  "title": "Richest Customer Wealth",
+  "url": "https://leetcode.com/problems/richest-customer-wealth/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    }
+  ],
+  "acceptance": 88.9,
+  "file": "solution.cpp",
+  "latest": {
+    "id": null,
+    "solvedAt": "2026-12-06T16:20:02Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "11.9 MB",
+    "memoryBytes": 11900000,
+    "memoryBeats": 6.48
+  },
+  "solves": [
+    {
+      "id": null,
+      "solvedAt": "2026-12-06T16:20:02Z"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 649,
+  "slug": "dota2-senate",
+  "title": "Dota2 Senate",
+  "url": "https://leetcode.com/problems/dota2-senate/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "Queue",
+      "slug": "queue"
+    }
+  ],
+  "acceptance": 50.9,
+  "file": "solution.cpp",
+  "latest": {
+    "id": null,
+    "solvedAt": "2026-12-12T07:46:46Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "2 ms",
+    "runtimeMs": 2,
+    "runtimeBeats": 93.21,
+    "memory": "11.5 MB",
+    "memoryBytes": 11500000,
+    "memoryBeats": 49.92
+  },
+  "solves": [
+    {
+      "id": null,
+      "solvedAt": "2026-12-12T07:46:46Z"
+    }
+  ]
+}

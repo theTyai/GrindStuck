@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 2295,
+  "slug": "replace-elements-in-an-array",
+  "title": "Replace Elements in an Array",
+  "url": "https://leetcode.com/problems/replace-elements-in-an-array/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Simulation",
+      "slug": "simulation"
+    }
+  ],
+  "acceptance": 71.7,
+  "file": "solution.cpp",
+  "latest": {
+    "id": null,
+    "solvedAt": "2026-12-10T05:22:33Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "152 ms",
+    "runtimeMs": 152,
+    "runtimeBeats": 25.32,
+    "memory": "134.3 MB",
+    "memoryBytes": 134300000,
+    "memoryBeats": 32.69
+  },
+  "solves": [
+    {
+      "id": null,
+      "solvedAt": "2026-12-10T05:22:33Z"
+    }
+  ]
+}

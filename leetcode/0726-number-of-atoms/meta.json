@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 726,
+  "slug": "number-of-atoms",
+  "title": "Number of Atoms",
+  "url": "https://leetcode.com/problems/number-of-atoms/",
+  "difficulty": "Hard",
+  "topics": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Stack",
+      "slug": "stack"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ],
+  "acceptance": 65.3,
+  "file": "solution.cpp",
+  "latest": {
+    "id": null,
+    "solvedAt": "2026-12-12T08:23:12Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "2 ms",
+    "runtimeMs": 2,
+    "runtimeBeats": 67.94,
+    "memory": "10.6 MB",
+    "memoryBytes": 10600000,
+    "memoryBeats": 15.92
+  },
+  "solves": [
+    {
+      "id": null,
+      "solvedAt": "2026-12-12T08:23:12Z"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 136,
+  "slug": "single-number",
+  "title": "Single Number",
+  "url": "https://leetcode.com/problems/single-number/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Bit Manipulation",
+      "slug": "bit-manipulation"
+    }
+  ],
+  "acceptance": 78.6,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1967223056,
+    "solvedAt": "2026-04-02T22:04:21Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "20.6 MB",
+    "memoryBytes": 20560000,
+    "memoryBeats": 68.51
+  },
+  "solves": [
+    {
+      "id": 1967222516,
+      "solvedAt": "2026-04-02T22:02:38Z"
+    },
+    {
+      "id": 1967222704,
+      "solvedAt": "2026-04-02T22:03:12Z"
+    },
+    {
+      "id": 1967223056,
+      "solvedAt": "2026-04-02T22:04:21Z"
+    }
+  ]
+}

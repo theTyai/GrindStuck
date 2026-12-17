@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 70,
+  "slug": "climbing-stairs",
+  "title": "Climbing Stairs",
+  "url": "https://leetcode.com/problems/climbing-stairs/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    },
+    {
+      "name": "Memoization",
+      "slug": "memoization"
+    }
+  ],
+  "acceptance": 54.5,
+  "file": "solution.cpp",
+  "latest": {
+    "id": null,
+    "solvedAt": "2026-12-14T20:24:15Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "1 ms",
+    "runtimeMs": 1,
+    "runtimeBeats": 20.37,
+    "memory": "8.7 MB",
+    "memoryBytes": 8700000,
+    "memoryBeats": 13.69
+  },
+  "solves": [
+    {
+      "id": null,
+      "solvedAt": "2026-12-14T20:24:15Z"
+    }
+  ]
+}

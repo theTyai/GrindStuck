@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "number": 2554,
+  "slug": "maximum-number-of-integers-to-choose-from-a-range-i",
+  "title": "Maximum Number of Integers to Choose From a Range I",
+  "url": "https://leetcode.com/problems/maximum-number-of-integers-to-choose-from-a-range-i/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ],
+  "acceptance": 68.1,
+  "file": "solution.cpp",
+  "latest": {
+    "id": null,
+    "solvedAt": "2026-12-10T15:39:48Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "2704 ms",
+    "runtimeMs": 2704,
+    "runtimeBeats": 5.26,
+    "memory": "117.5 MB",
+    "memoryBytes": 117500000,
+    "memoryBeats": 95.26
+  },
+  "solves": [
+    {
+      "id": null,
+      "solvedAt": "2026-12-10T15:39:48Z"
+    }
+  ]
+}

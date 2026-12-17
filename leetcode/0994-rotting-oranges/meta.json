@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 994,
+  "slug": "rotting-oranges",
+  "title": "Rotting Oranges",
+  "url": "https://leetcode.com/problems/rotting-oranges/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    }
+  ],
+  "acceptance": 59.8,
+  "file": "solution.cpp",
+  "latest": {
+    "id": null,
+    "solvedAt": "2026-12-12T05:23:53Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "17 MB",
+    "memoryBytes": 17000000,
+    "memoryBeats": 36.38
+  },
+  "solves": [
+    {
+      "id": null,
+      "solvedAt": "2026-12-12T05:23:53Z"
+    }
+  ]
+}

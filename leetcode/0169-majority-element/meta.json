@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "number": 169,
+  "slug": "majority-element",
+  "title": "Majority Element",
+  "url": "https://leetcode.com/problems/majority-element/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Divide and Conquer",
+      "slug": "divide-and-conquer"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    },
+    {
+      "name": "Counting",
+      "slug": "counting"
+    },
+    {
+      "name": "Boyer–Moore Majority Vote Algorithm",
+      "slug": "boyer-moore-majority-vote-algorithm"
+    }
+  ],
+  "acceptance": 66.6,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1968272038,
+    "solvedAt": "2026-04-04T05:18:12Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "28.1 MB",
+    "memoryBytes": 28080000,
+    "memoryBeats": 99.99
+  },
+  "solves": [
+    {
+      "id": 1968269759,
+      "solvedAt": "2026-04-04T05:14:58Z"
+    },
+    {
+      "id": 1968272038,
+      "solvedAt": "2026-04-04T05:18:12Z"
+    }
+  ]
+}

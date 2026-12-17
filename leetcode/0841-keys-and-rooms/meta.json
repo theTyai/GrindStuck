@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 841,
+  "slug": "keys-and-rooms",
+  "title": "Keys and Rooms",
+  "url": "https://leetcode.com/problems/keys-and-rooms/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search"
+    },
+    {
+      "name": "Graph Theory",
+      "slug": "graph"
+    }
+  ],
+  "acceptance": 76.5,
+  "file": "solution.cpp",
+  "latest": {
+    "id": null,
+    "solvedAt": "2026-12-07T10:20:09Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "2 ms",
+    "runtimeMs": 2,
+    "runtimeBeats": 13.74,
+    "memory": "14.8 MB",
+    "memoryBytes": 14800000,
+    "memoryBeats": 14.98
+  },
+  "solves": [
+    {
+      "id": null,
+      "solvedAt": "2026-12-07T10:20:09Z"
+    }
+  ]
+}

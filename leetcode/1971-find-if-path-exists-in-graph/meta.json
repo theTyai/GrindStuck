@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 1971,
+  "slug": "find-if-path-exists-in-graph",
+  "title": "Find if Path Exists in Graph",
+  "url": "https://leetcode.com/problems/find-if-path-exists-in-graph/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search"
+    },
+    {
+      "name": "Union-Find",
+      "slug": "union-find"
+    },
+    {
+      "name": "Graph Theory",
+      "slug": "graph"
+    }
+  ],
+  "acceptance": 56.2,
+  "file": "solution.cpp",
+  "latest": {
+    "id": null,
+    "solvedAt": "2026-12-06T20:04:39Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "862 ms",
+    "runtimeMs": 862,
+    "runtimeBeats": 5.01,
+    "memory": "385.6 MB",
+    "memoryBytes": 385600000,
+    "memoryBeats": 5.08
+  },
+  "solves": [
+    {
+      "id": null,
+      "solvedAt": "2026-12-06T20:04:39Z"
+    }
+  ]
+}

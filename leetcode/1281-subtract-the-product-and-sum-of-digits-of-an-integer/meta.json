@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "number": 1281,
+  "slug": "subtract-the-product-and-sum-of-digits-of-an-integer",
+  "title": "Subtract the Product and Sum of Digits of an Integer",
+  "url": "https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Math",
+      "slug": "math"
+    }
+  ],
+  "acceptance": 86.6,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1964856781,
+    "solvedAt": "2026-03-31T13:04:56Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "7.8 MB",
+    "memoryBytes": 7848000,
+    "memoryBeats": 42.74
+  },
+  "solves": [
+    {
+      "id": 1964856781,
+      "solvedAt": "2026-03-31T13:04:56Z"
+    }
+  ]
+}

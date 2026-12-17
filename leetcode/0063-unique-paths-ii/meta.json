@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 63,
+  "slug": "unique-paths-ii",
+  "title": "Unique Paths II",
+  "url": "https://leetcode.com/problems/unique-paths-ii/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    }
+  ],
+  "acceptance": 45.4,
+  "file": "solution.cpp",
+  "latest": {
+    "id": null,
+    "solvedAt": "2026-12-15T09:20:12Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "11.9 MB",
+    "memoryBytes": 11900000,
+    "memoryBeats": 46.12
+  },
+  "solves": [
+    {
+      "id": null,
+      "solvedAt": "2026-12-15T09:20:12Z"
+    }
+  ]
+}

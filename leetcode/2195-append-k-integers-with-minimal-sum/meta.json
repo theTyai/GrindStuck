@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 2195,
+  "slug": "append-k-integers-with-minimal-sum",
+  "title": "Append K Integers With Minimal Sum",
+  "url": "https://leetcode.com/problems/append-k-integers-with-minimal-sum/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ],
+  "acceptance": 27.5,
+  "file": "solution.cpp",
+  "latest": {
+    "id": null,
+    "solvedAt": "2026-12-10T15:46:37Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "17 ms",
+    "runtimeMs": 17,
+    "runtimeBeats": 97.99,
+    "memory": "70.1 MB",
+    "memoryBytes": 70100000,
+    "memoryBeats": 23.62
+  },
+  "solves": [
+    {
+      "id": null,
+      "solvedAt": "2026-12-10T15:46:37Z"
+    }
+  ]
+}

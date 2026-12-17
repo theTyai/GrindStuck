@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "number": 75,
+  "slug": "sort-colors",
+  "title": "Sort Colors",
+  "url": "https://leetcode.com/problems/sort-colors/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    },
+    {
+      "name": "Quicksort",
+      "slug": "quicksort"
+    },
+    {
+      "name": "Bubble Sort",
+      "slug": "bubble-sort"
+    }
+  ],
+  "acceptance": 70.4,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1968231558,
+    "solvedAt": "2026-04-04T04:13:02Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "11.5 MB",
+    "memoryBytes": 11500000,
+    "memoryBeats": 93.73
+  },
+  "solves": [
+    {
+      "id": 1968227576,
+      "solvedAt": "2026-04-04T04:05:12Z"
+    },
+    {
+      "id": 1968231558,
+      "solvedAt": "2026-04-04T04:13:02Z"
+    }
+  ]
+}

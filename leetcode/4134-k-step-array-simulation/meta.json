@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "number": 4134,
+  "slug": "k-step-array-simulation",
+  "title": "K-Step Array Simulation",
+  "url": "https://leetcode.com/problems/k-step-array-simulation/",
+  "difficulty": "Easy",
+  "topics": [],
+  "acceptance": 62.4,
+  "file": "solution.cpp",
+  "latest": {
+    "id": null,
+    "solvedAt": "2026-12-06T13:54:21Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "10 ms",
+    "runtimeMs": 10,
+    "runtimeBeats": 80.65,
+    "memory": "33.6 MB",
+    "memoryBytes": 33600000,
+    "memoryBeats": 81.16
+  },
+  "solves": [
+    {
+      "id": null,
+      "solvedAt": "2026-12-06T13:54:21Z"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 848,
+  "slug": "shifting-letters",
+  "title": "Shifting Letters",
+  "url": "https://leetcode.com/problems/shifting-letters/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum"
+    }
+  ],
+  "acceptance": 46.8,
+  "file": "solution.cpp",
+  "latest": {
+    "id": null,
+    "solvedAt": "2026-12-13T03:02:38Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "4 ms",
+    "runtimeMs": 4,
+    "runtimeBeats": 68.91,
+    "memory": "71.4 MB",
+    "memoryBytes": 71400000,
+    "memoryBeats": 94.99
+  },
+  "solves": [
+    {
+      "id": null,
+      "solvedAt": "2026-12-13T03:02:38Z"
+    }
+  ]
+}

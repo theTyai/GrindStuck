@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 3866,
+  "slug": "first-unique-even-element",
+  "title": "First Unique Even Element",
+  "url": "https://leetcode.com/problems/first-unique-even-element/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Counting",
+      "slug": "counting"
+    }
+  ],
+  "acceptance": 65.8,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1964984703,
+    "solvedAt": "2026-03-31T15:22:17Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "27.3 MB",
+    "memoryBytes": 27300000,
+    "memoryBeats": 99.31
+  },
+  "solves": [
+    {
+      "id": 1964984703,
+      "solvedAt": "2026-03-31T15:22:17Z"
+    }
+  ]
+}

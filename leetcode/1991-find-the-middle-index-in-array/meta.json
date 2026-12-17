@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 1991,
+  "slug": "find-the-middle-index-in-array",
+  "title": "Find the Middle Index in Array",
+  "url": "https://leetcode.com/problems/find-the-middle-index-in-array/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum"
+    }
+  ],
+  "acceptance": 71,
+  "file": "solution.cpp",
+  "latest": {
+    "id": null,
+    "solvedAt": "2026-12-08T14:50:47Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "15.9 MB",
+    "memoryBytes": 15900000,
+    "memoryBeats": 65.99
+  },
+  "solves": [
+    {
+      "id": null,
+      "solvedAt": "2026-12-08T14:50:47Z"
+    }
+  ]
+}
