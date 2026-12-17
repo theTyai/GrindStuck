@@ -165,3 +165,45 @@ export function streaks(index: Index): { current: number; longest: number; activ
   }
   return { current, longest, active: days.length };
 }
+
+/** LeetCode topic tags by how many problems carry them, most first. */
+export function topicCounts(index: Index): { topic: string; count: number; mix: Record<string, number> }[] {
+  const by = new Map<string, Problem[]>();
+  for (const p of index.problems) for (const t of p.topics) by.set(t, [...(by.get(t) ?? []), p]);
+  return [...by].map(([topic, ps]) => ({ topic, count: ps.length, mix: countMix(ps) }))
+    .sort((a, b) => b.count - a.count || a.topic.localeCompare(b.topic));
+}
+
+export interface MonthTotal {
+  /** "YYYY-MM" */
+  month: string;
+  total: number;
+  mix: Record<string, number>;
+  active: number;
+}
+/** Every month from the first solve to today, oldest first, counted the same way as the heatmap. */
+export function monthTotals(index: Index): MonthTotal[] {
+  const days = solvedDays(index);
+  const first = days.at(-1)?.date.slice(0, 7) ?? index.today.slice(0, 7);
+  const out: MonthTotal[] = [];
+  for (let m = first; m <= index.today.slice(0, 7); ) {
+    out.push({ month: m, total: 0, mix: { Easy: 0, Medium: 0, Hard: 0 }, active: 0 });
+    const y = +m.slice(0, 4), mo = +m.slice(5, 7);
+    m = mo === 12 ? `${y + 1}-01` : `${y}-${String(mo + 1).padStart(2, '0')}`;
+  }
+  const at = new Map(out.map((o) => [o.month, o]));
+  for (const d of days) {
+    const o = at.get(d.date.slice(0, 7));
+    if (!o) continue;
+    o.active++;
+    for (const p of d.problems) {
+      o.total++;
+      o.mix[p.difficulty] = (o.mix[p.difficulty] ?? 0) + 1;
+    }
+  }
+  return out;
+}
+
+export const MONTH_LONG = new Intl.DateTimeFormat('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' });
+export const MONTH_SHORT = new Intl.DateTimeFormat('en-US', { month: 'short', timeZone: 'UTC' });
+export const monthDate = (m: string) => new Date(`${m}-01T00:00:00Z`);

@@ -1,17 +1,20 @@
 import { useEffect } from 'react';
 import { Navigate, useSearchParams } from 'react-router';
-import { byDate, countMix, solvedDays, streaks, useIndex } from '../data';
+import { byDate, countMix, solvedDays, useIndex } from '../data';
 import { DayList } from '../log/DayList';
 import { Heatmap } from '../log/Heatmap';
+import { Learning } from '../log/Learning';
+import { Milestones } from '../log/Milestones';
 import { Solved } from '../log/Solved';
+import { Trends } from '../log/Trends';
 
 const valid = (d: string | null): d is string => !!d && /^\d{4}-\d{2}-\d{2}$/.test(d) && !Number.isNaN(Date.parse(d));
 const SINCE = new Intl.DateTimeFormat('en-US', { month: 'short', year: 'numeric', timeZone: 'UTC' });
 
 /**
- * The home page, laid out like a LeetCode profile: solved counts and the picked day's
- * questions on top, in a row of fixed height, and the month-by-month heatmap as the base.
- * The picked date lives in ?date= and defaults to the latest day with a solve.
+ * The home page: milestones, then the solved counts beside the picked day's questions,
+ * the month-by-month heatmap, and what the problems say about topics and difficulty over time.
+ * Everything comes from the same index; the picked date lives in ?date=.
  */
 export function LogPage() {
   const index = useIndex();
@@ -22,7 +25,6 @@ export function LogPage() {
   const first = days.at(-1)?.date ?? index.today;
   const asked = params.get('date');
   const date = valid(asked) ? asked : latest;
-  const s = streaks(index);
 
   useEffect(() => {
     document.title = 'GrindStuck';
@@ -32,19 +34,24 @@ export function LogPage() {
 
   return (
     <article className="page wide log">
+      <Milestones index={index} />
       <div className="log-top">
-        <section className="panel" aria-label="Problems solved">
+        <section className="panel solved-panel" aria-label="Problems solved">
           <Solved mix={countMix(index.problems)} />
         </section>
         <DayList index={index} date={date} day={map.get(date)} />
       </div>
       <section className="panel log-base" aria-labelledby="base-h">
-        <header>
-          <h2 id="base-h"><b>{index.problems.length}</b> problems since {SINCE.format(new Date(`${first}T00:00:00Z`))}</h2>
-          <p><span>Total active days: <b>{s.active}</b></span><span>Max streak: <b>{s.longest}</b></span><span>Current streak: <b>{s.current}</b></span></p>
+        <header className="sec-head">
+          <h2 id="base-h">Activity</h2>
+          <p><b>{index.problems.length}</b> problems on <b>{days.length}</b> days since {SINCE.format(new Date(`${first}T00:00:00Z`))}</p>
         </header>
         <Heatmap byDate={map} first={first} today={index.today} selected={date} onPick={pick} />
       </section>
+      <div className="log-insights">
+        <Learning index={index} />
+        <Trends index={index} />
+      </div>
     </article>
   );
 }

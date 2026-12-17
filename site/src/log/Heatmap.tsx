@@ -1,8 +1,9 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
-import type { Day } from '../data';
+import { DIFFICULTIES, colorFor, type Day } from '../data';
 
 const MONTH = new Intl.DateTimeFormat('en-US', { month: 'short', timeZone: 'UTC' });
 const TIP = new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+const TIP_LONG = new Intl.DateTimeFormat('en-US', { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 const at = (date: string) => Date.parse(`${date}T00:00:00Z`);
 const iso = (t: number) => new Date(t).toISOString().slice(0, 10);
 export const shiftDay = (date: string, n: number) => iso(at(date) + n * 86400000);
@@ -49,14 +50,30 @@ export function Heatmap({ byDate, first, today, selected, onPick }: {
   const scroller = useRef<HTMLDivElement>(null);
   const drag = useRef<{ x: number; left: number; moved: boolean } | null>(null);
   const keyed = useRef(false);
-  const [tip, setTip] = useState<{ text: string; x: number; y: number } | null>(null);
+  const [tip, setTip] = useState<{ date: string; x: number; y: number } | null>(null);
   const months = blocks(first.slice(0, 7), today.slice(0, 7));
+  const columns = months.reduce((n, b) => n + b.weeks.length, 0);
+  const [cell, setCell] = useState(14);
+
+  // Cells grow with the width so the months fill the panel; below 12px the row scrolls instead.
+  useLayoutEffect(() => {
+    const el = scroller.current;
+    if (!el) return;
+    const fit = () => {
+      const room = el.clientWidth - months.length * 14 - 8; // month gaps and year rule
+      setCell(Math.max(12, Math.min(24, Math.floor(room / columns) - 4)));
+    };
+    fit();
+    const ro = new ResizeObserver(fit);
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, [columns, months.length]);
 
   // Start at the newest end, like LeetCode.
   useLayoutEffect(() => {
     const el = scroller.current;
     if (el) el.scrollLeft = el.scrollWidth;
-  }, [months.length]);
+  }, [months.length, cell]);
 
   // Keep the picked day in view, and keyboard focus on it when the keys moved it.
   useEffect(() => {
@@ -83,16 +100,18 @@ export function Heatmap({ byDate, first, today, selected, onPick }: {
   };
 
   const show = (date: string, el: Element) => {
-    const n = byDate.get(date)?.problems.length ?? 0;
     const r = el.getBoundingClientRect();
-    setTip({ text: `${n ? `${n} ${n === 1 ? 'problem' : 'problems'}` : 'No problems'} on ${TIP.format(new Date(at(date)))}`, x: r.left + r.width / 2, y: r.top });
+    setTip({ date, x: r.left + r.width / 2, y: r.top });
   };
+  const tipDay = tip && byDate.get(tip.date);
+  const tipN = tipDay?.problems.length ?? 0;
 
   return (
     <div className="heat">
       <div
         ref={scroller}
         className="heat-scroll"
+        style={{ '--cell': `${cell}px` } as React.CSSProperties}
         role="grid"
         aria-label="Problems solved per day. Arrow keys move between days."
         onKeyDown={onKey}
@@ -156,7 +175,17 @@ export function Heatmap({ byDate, first, today, selected, onPick }: {
         {[0, 1, 2, 3, 4].map((l) => <i key={l} className={`heat-cell h${l}`} />)}
         <span>More</span>
       </p>
-      {tip && <div className="tip heat-tip" role="tooltip" style={{ left: tip.x, top: tip.y }}><b>{tip.text}</b></div>}
+      {tip && (
+        <div className="tip heat-tip" role="tooltip" style={{ left: tip.x, top: tip.y }}>
+          <span className="tip-date">{TIP_LONG.format(new Date(at(tip.date)))}</span>
+          <b>{tipN ? `${tipN} ${tipN === 1 ? 'problem' : 'problems'} solved` : 'No problems solved'}</b>
+          {tipDay && (
+            <span className="tip-mix">
+              {DIFFICULTIES.map((d) => <span key={d} style={{ color: colorFor(d) }}>{d} {tipDay.mix[d] ?? 0}</span>)}
+            </span>
+          )}
+        </div>
+      )}
     </div>
   );
 }
