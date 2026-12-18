@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 958,
+  "slug": "check-completeness-of-a-binary-tree",
+  "title": "Check Completeness of a Binary Tree",
+  "url": "https://leetcode.com/problems/check-completeness-of-a-binary-tree/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Tree",
+      "slug": "tree"
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search"
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree"
+    }
+  ],
+  "acceptance": 59.7,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2220083725,
+    "solvedAt": "2026-12-18T20:39:34Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "13.8 MB",
+    "memoryBytes": 13824000,
+    "memoryBeats": 22.44
+  },
+  "solves": [
+    {
+      "id": 2220083725,
+      "solvedAt": "2026-12-18T20:39:34Z"
+    }
+  ]
+}
