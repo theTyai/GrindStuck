@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 3417,
+  "slug": "zigzag-grid-traversal-with-skip",
+  "title": "Zigzag Grid Traversal With Skip",
+  "url": "https://leetcode.com/problems/zigzag-grid-traversal-with-skip/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    },
+    {
+      "name": "Simulation",
+      "slug": "simulation"
+    }
+  ],
+  "acceptance": 65.3,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2220076504,
+    "solvedAt": "2026-12-18T20:11:40Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "4 ms",
+    "runtimeMs": 4,
+    "runtimeBeats": 6.2,
+    "memory": "31.9 MB",
+    "memoryBytes": 31868000,
+    "memoryBeats": 43.39
+  },
+  "solves": [
+    {
+      "id": 2220076504,
+      "solvedAt": "2026-12-18T20:11:39Z"
+    }
+  ]
+}
