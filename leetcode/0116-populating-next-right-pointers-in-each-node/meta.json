@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "number": 116,
+  "slug": "populating-next-right-pointers-in-each-node",
+  "title": "Populating Next Right Pointers in Each Node",
+  "url": "https://leetcode.com/problems/populating-next-right-pointers-in-each-node/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Linked List",
+      "slug": "linked-list"
+    },
+    {
+      "name": "Tree",
+      "slug": "tree"
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search"
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree"
+    }
+  ],
+  "acceptance": 68.1,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2220006051,
+    "solvedAt": "2026-12-18T17:39:04Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "15 ms",
+    "runtimeMs": 15,
+    "runtimeBeats": 60.69,
+    "memory": "19.1 MB",
+    "memoryBytes": 19088000,
+    "memoryBeats": 61.91
+  },
+  "solves": [
+    {
+      "id": 2220006051,
+      "solvedAt": "2026-12-18T17:39:03Z"
+    }
+  ]
+}
