@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 107,
+  "slug": "binary-tree-level-order-traversal-ii",
+  "title": "Binary Tree Level Order Traversal II",
+  "url": "https://leetcode.com/problems/binary-tree-level-order-traversal-ii/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Tree",
+      "slug": "tree"
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search"
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree"
+    }
+  ],
+  "acceptance": 69.5,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2219814091,
+    "solvedAt": "2026-12-18T12:19:56Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "16.1 MB",
+    "memoryBytes": 16076000,
+    "memoryBeats": 12.21
+  },
+  "solves": [
+    {
+      "id": 2219814091,
+      "solvedAt": "2026-12-18T12:19:56Z"
+    }
+  ]
+}
