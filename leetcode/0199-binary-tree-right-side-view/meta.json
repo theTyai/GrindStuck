@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 199,
+  "slug": "binary-tree-right-side-view",
+  "title": "Binary Tree Right Side View",
+  "url": "https://leetcode.com/problems/binary-tree-right-side-view/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Tree",
+      "slug": "tree"
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search"
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree"
+    }
+  ],
+  "acceptance": 71.7,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2219842029,
+    "solvedAt": "2026-12-18T13:18:16Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "2 ms",
+    "runtimeMs": 2,
+    "runtimeBeats": 6.49,
+    "memory": "15 MB",
+    "memoryBytes": 14972000,
+    "memoryBeats": 50.14
+  },
+  "solves": [
+    {
+      "id": 2219842029,
+      "solvedAt": "2026-12-18T13:18:16Z"
+    }
+  ]
+}
