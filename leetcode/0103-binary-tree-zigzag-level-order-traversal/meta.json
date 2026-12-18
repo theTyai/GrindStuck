@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 103,
+  "slug": "binary-tree-zigzag-level-order-traversal",
+  "title": "Binary Tree Zigzag Level Order Traversal",
+  "url": "https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Tree",
+      "slug": "tree"
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search"
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree"
+    }
+  ],
+  "acceptance": 64.9,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2219851660,
+    "solvedAt": "2026-12-18T13:34:54Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "15.1 MB",
+    "memoryBytes": 15140000,
+    "memoryBeats": 32.49
+  },
+  "solves": [
+    {
+      "id": 2219851660,
+      "solvedAt": "2026-12-18T13:34:54Z"
+    }
+  ]
+}
