@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "number": 1961,
+  "slug": "check-if-string-is-a-prefix-of-array",
+  "title": "Check If String Is a Prefix of Array",
+  "url": "https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    }
+  ],
+  "acceptance": 55.6,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2220220047,
+    "solvedAt": "2026-12-19T05:23:54Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "16.8 MB",
+    "memoryBytes": 16760000,
+    "memoryBeats": 58.71
+  },
+  "solves": [
+    {
+      "id": 2220220047,
+      "solvedAt": "2026-12-19T05:23:53Z"
+    }
+  ]
+}
