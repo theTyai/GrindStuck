@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 1721,
+  "slug": "swapping-nodes-in-a-linked-list",
+  "title": "Swapping Nodes in a Linked List",
+  "url": "https://leetcode.com/problems/swapping-nodes-in-a-linked-list/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Linked List",
+      "slug": "linked-list"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    }
+  ],
+  "acceptance": 70,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2220372209,
+    "solvedAt": "2026-12-19T09:33:41Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "4 ms",
+    "runtimeMs": 4,
+    "runtimeBeats": 26.06,
+    "memory": "185.1 MB",
+    "memoryBytes": 185092000,
+    "memoryBeats": 63.49
+  },
+  "solves": [
+    {
+      "id": 2220372209,
+      "solvedAt": "2026-12-19T09:33:41Z"
+    }
+  ]
+}
