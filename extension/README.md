@@ -17,9 +17,17 @@ Each update is one commit, dated when you solved it. Extra fields you add to `me
 
 Languages map to extensions (`cpp`, `py`, `java`, `sql` for every SQL dialect including PostgreSQL, …). A language it doesn't know is saved as `.txt`.
 
-## Install and set up
+## Build from source
 
-See the [main README](../README.md#2-install-the-extension-and-connect-it) for installing from source, creating the token and the first import.
+Needs Node.js 20 or newer and npm.
+
+```
+npm ci
+npm run build:firefox   # writes build/firefox-mv3 (the same files as the Firefox package)
+npm run build:chrome    # writes build/chrome-mv3
+```
+
+Setting up the token and the first import are covered in the [main README](../README.md#2-install-the-extension-and-connect-it).
 
 ## Good to know
 

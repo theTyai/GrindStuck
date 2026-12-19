@@ -1,4 +1,5 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
+import { LEETCODE_ZONE, resetTime } from '../day.js';
 import { DIFFICULTIES, colorFor, type Day } from '../data';
 
 const MONTH = new Intl.DateTimeFormat('en-US', { month: 'short', timeZone: 'UTC' });
@@ -40,10 +41,11 @@ function blocks(first: string, last: string): Block[] {
  * The base of the page: one block of week columns per month, from the first month with a
  * solve to this month, scrolled to the newest end. Drag, swipe, scroll or use the arrow keys.
  */
-export function Heatmap({ byDate, first, today, selected, onPick }: {
+export function Heatmap({ byDate, first, today, timeZone, selected, onPick }: {
   byDate: Map<string, Day>;
   first: string;
   today: string;
+  timeZone: string;
   selected: string;
   onPick: (date: string) => void;
 }) {
@@ -170,11 +172,14 @@ export function Heatmap({ byDate, first, today, selected, onPick }: {
           );
         })}
       </div>
-      <p className="heat-legend" aria-hidden="true">
-        <span>Less</span>
-        {[0, 1, 2, 3, 4].map((l) => <i key={l} className={`heat-cell h${l}`} />)}
-        <span>More</span>
-      </p>
+      <div className="heat-foot">
+        <p>{timeZone === LEETCODE_ZONE ? `LeetCode day, resets at ${resetTime()} your time` : `Days counted in ${timeZone.replaceAll('_', ' ')} time`}</p>
+        <p className="heat-legend" aria-hidden="true">
+          <span>Less</span>
+          {[0, 1, 2, 3, 4].map((l) => <i key={l} className={`heat-cell h${l}`} />)}
+          <span>More</span>
+        </p>
+      </div>
       {tip && (
         <div className="tip heat-tip" role="tooltip" style={{ left: tip.x, top: tip.y }}>
           <span className="tip-date">{TIP_LONG.format(new Date(at(tip.date)))}</span>

@@ -126,7 +126,9 @@ button.heat-cell:hover { outline-color: var(--soft); }
 .heat-cell.future { opacity: .35; cursor: default; }
 button.heat-cell.sel { outline: 2px solid var(--ink); outline-offset: 1px; }
 .heat-label { color: var(--dim); font-size: 12.5px; }
-.heat-legend { display: flex; align-items: center; justify-content: flex-end; gap: 4px; margin: 10px 0 0; color: var(--dim); font-size: 12px; }
+.heat-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 20px; margin-top: 10px; color: var(--dim); font-size: 12px; }
+.heat-foot p { margin: 0; }
+.heat-legend { display: flex; align-items: center; gap: 4px; margin-left: auto; }
 .heat-legend span { margin: 0 4px; }
 .heat-legend i { --cell: 12px; }
 

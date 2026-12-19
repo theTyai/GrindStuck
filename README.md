@@ -69,7 +69,7 @@ npm run build
 
 - the repo as `owner/name`;
 - the token;
-- your time zone (it decides which day a solve counts for).
+- your time zone (used for the dates on the commits; the site counts LeetCode days, see below).
 
 **Stay signed in to leetcode.com** in the same browser. The extension reads your submissions from there.
 
@@ -130,11 +130,13 @@ npm ci
 npm run dev
 ```
 
+**Which day a solve counts for.** The site uses LeetCode's day, which starts at 00:00 UTC (5:30 AM in India, 5:45 AM in Nepal). A solve at 3 AM in India counts for the day before, as it does on LeetCode. Set `SITE_TIME_ZONE` (for example `Asia/Kolkata`) to switch at midnight in your own zone instead.
+
 **Build settings.** All of them are optional environment variables:
 
 | Variable | Default | What it does |
 |---|---|---|
-| `SITE_TIME_ZONE` | `Asia/Kolkata` | Time zone used to decide which day a solve counts for |
+| `SITE_TIME_ZONE` | `UTC` (the LeetCode day) | Time zone used to decide which day a solve counts for |
 | `SITE_REPO` | from Vercel, GitHub Actions or the git remote | `owner/name` the Solution links point at |
 | `SITE_BRANCH` | the deployed branch, else `main` | Branch the Solution links point at |
 | `BASE_PATH` | `/` | Path the site is served under; `/<repo>/` on GitHub Pages |
@@ -167,6 +169,7 @@ Topics may also be plain strings (`"topics": ["Array"]`). If a folder has no sol
 | `extension/` | `npm test` | Tests the sync engine against a simulated LeetCode and GitHub |
 | `extension/` | `npm run check` | Type check |
 | `extension/` | `npm run zip:all` | Store packages in `extension/build/` (Chrome/Edge, Firefox, and a sources zip) |
+| `site/` | `npm test` | Tests which day a solve counts for |
 | `site/` | `npm run build` | Reads `../leetcode`, type checks, builds `site/dist` |
 
 To publish the extension to a store, use [extension/STORE_LISTING.md](extension/STORE_LISTING.md) for the listing text and [extension/PRIVACY.md](extension/PRIVACY.md) for the privacy policy. More on how the extension works: [extension/README.md](extension/README.md).
@@ -183,7 +186,7 @@ To publish the extension to a store, use [extension/STORE_LISTING.md](extension/
   - Make sure you're signed in to leetcode.com in that browser.
   - Open the popup to see the last error and the step it failed at.
 - **Firefox sync stops partway:** Firefox pauses idle extensions. The sync keeps itself awake and resumes where it stopped, so open the popup or wait for the next run. Problems already fetched aren't fetched again.
-- **Wrong day on the heatmap:** set the time zone on the setup page and `SITE_TIME_ZONE` to the same zone.
+- **Wrong day on the heatmap:** days start at 00:00 UTC, like on LeetCode, so a solve in the early morning in Asia shows on the day before. Check that `SITE_TIME_ZONE` isn't set, or set it to your own zone if you prefer local days.
 
 ## License
 

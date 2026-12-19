@@ -1,4 +1,5 @@
 import { use } from 'react';
+import { dayIn } from './day.js';
 
 export type Difficulty = 'Easy' | 'Medium' | 'Hard' | string;
 
@@ -50,7 +51,9 @@ function load<T>(path: string): Promise<T> {
   return cache.get(path) as Promise<T>;
 }
 
-export const useIndex = () => use(load<Index>('data/index.json'));
+let index: Promise<Index> | undefined;
+/** The site's data, with today taken from the clock so streaks and the heatmap don't wait for a rebuild. */
+export const useIndex = () => use((index ??= load<Index>('data/index.json').then((i) => ({ ...i, today: dayIn(new Date(), i.timeZone) }))));
 
 export const DIFFICULTIES = ['Easy', 'Medium', 'Hard'] as const;
 /** LeetCode's own difficulty colours. */

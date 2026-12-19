@@ -46,7 +46,7 @@ export function LogPage() {
           <h2 id="base-h">Activity</h2>
           <p><b>{index.problems.length}</b> problems on <b>{days.length}</b> days since {SINCE.format(new Date(`${first}T00:00:00Z`))}</p>
         </header>
-        <Heatmap byDate={map} first={first} today={index.today} selected={date} onPick={pick} />
+        <Heatmap byDate={map} first={first} today={index.today} timeZone={index.timeZone} selected={date} onPick={pick} />
       </section>
       <div className="log-insights">
         <Learning index={index} />

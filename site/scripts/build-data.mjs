@@ -1,25 +1,20 @@
 /**
  * Reads ../leetcode/<number>-<slug>/meta.json and writes the site's data to
  * public/data/index.json: every problem with the days it was solved on.
- * Solve days are counted in SITE_TIME_ZONE (default Asia/Kolkata).
+ * Solve days are LeetCode days, which start at 00:00 UTC. SITE_TIME_ZONE picks another zone.
  * If a meta.json has no solve times, the folder's git commit dates are used.
  */
 import { execFileSync } from 'node:child_process';
 import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { LEETCODE_ZONE, dayIn } from '../src/day.js';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(here, '../..');
 const SOURCE = join(ROOT, 'leetcode');
 const OUT = resolve(here, '../public/data');
-const TIME_ZONE = process.env.SITE_TIME_ZONE || 'Asia/Kolkata';
-
-const dayIn = (iso) => {
-  const p = Object.fromEntries(new Intl.DateTimeFormat('en-US', { timeZone: TIME_ZONE, year: 'numeric', month: '2-digit', day: '2-digit' })
-    .formatToParts(new Date(iso)).map((x) => [x.type, x.value]));
-  return `${p.year}-${p.month}-${p.day}`;
-};
+const TIME_ZONE = process.env.SITE_TIME_ZONE || LEETCODE_ZONE;
 
 function gitDates(folder) {
   try {
@@ -104,13 +99,13 @@ for (const folder of folders.sort()) {
     lang: ext,
     langName: latest.langName ?? ext,
     solvedAt: times.at(-1) ?? null,
-    days: [...new Set(times.map(dayIn))],
+    days: [...new Set(times.map((t) => dayIn(t, TIME_ZONE)))],
   });
 }
 
 const index = {
   timeZone: TIME_ZONE,
-  today: dayIn(new Date().toISOString()),
+  today: dayIn(new Date(), TIME_ZONE),
   repo: repoName(),
   branch: branchName(),
   problems: problems.sort((a, b) => (b.solvedAt ?? '').localeCompare(a.solvedAt ?? '') || a.number - b.number),
