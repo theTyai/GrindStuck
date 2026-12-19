@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "number": 2074,
+  "slug": "reverse-nodes-in-even-length-groups",
+  "title": "Reverse Nodes in Even Length Groups",
+  "url": "https://leetcode.com/problems/reverse-nodes-in-even-length-groups/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Linked List",
+      "slug": "linked-list"
+    }
+  ],
+  "acceptance": 65.7,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2220406809,
+    "solvedAt": "2026-12-19T10:38:27Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "35 ms",
+    "runtimeMs": 35,
+    "runtimeBeats": 26.67,
+    "memory": "366.2 MB",
+    "memoryBytes": 366196000,
+    "memoryBeats": 5.16
+  },
+  "solves": [
+    {
+      "id": 2220406809,
+      "solvedAt": "2026-12-19T10:38:27Z"
+    }
+  ]
+}
