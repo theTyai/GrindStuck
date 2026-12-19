@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 2255,
+  "slug": "count-prefixes-of-a-given-string",
+  "title": "Count Prefixes of a Given String",
+  "url": "https://leetcode.com/problems/count-prefixes-of-a-given-string/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    }
+  ],
+  "acceptance": 74.5,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2220227736,
+    "solvedAt": "2026-12-19T05:36:12Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "1 ms",
+    "runtimeMs": 1,
+    "runtimeBeats": 30.69,
+    "memory": "15.5 MB",
+    "memoryBytes": 15540000,
+    "memoryBeats": 69.31
+  },
+  "solves": [
+    {
+      "id": 2220227736,
+      "solvedAt": "2026-12-19T05:36:12Z"
+    }
+  ]
+}
