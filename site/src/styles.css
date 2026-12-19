@@ -61,7 +61,7 @@ h1, h2 { margin: 0; font-weight: 650; letter-spacing: -0.01em; }
 
 /* Solved counts beside the picked day. */
 .log-top { display: grid; grid-template-columns: minmax(300px, 0.9fr) minmax(0, 2.1fr); gap: inherit; align-items: stretch; }
-.solved-panel { display: grid; min-height: 300px; }
+.solved-panel { display: grid; }
 .solved { display: flex; align-items: center; justify-content: center; gap: clamp(24px, 2.6vw, 44px); padding: 24px; }
 .solved-ring { position: relative; width: clamp(150px, 12vw, 200px); flex: none; }
 .solved-ring svg { display: block; width: 100%; }
@@ -77,14 +77,30 @@ h1, h2 { margin: 0; font-weight: 650; letter-spacing: -0.01em; }
 .solved-split span { font-size: 13px; font-weight: 600; }
 .solved-split b { font-size: 17px; font-variant-numeric: tabular-nums; }
 
-.daylist { display: flex; flex-direction: column; max-height: 560px; overflow: hidden; }
-.daylist > header { padding: 20px 22px 16px; border-bottom: 1px solid var(--line); }
+/* Always three rows tall, whatever the day holds, so the row and the heatmap below stay put. */
+.daylist { --row: 72px; display: flex; flex-direction: column; overflow: hidden; }
+.daylist > header { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 10px 20px; padding: 18px 22px 14px; border-bottom: 1px solid var(--line); }
 .daylist h2 { font-size: clamp(19px, 1.5vw, 24px); }
 .day-sum { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin: 6px 0 0; color: var(--soft); font-size: 14px; }
 .day-sum > b { color: var(--ink); font-size: 16px; margin-right: -4px; }
 .pill { font-size: 12px; font-weight: 600; padding: 1px 8px; border-radius: 999px; background: var(--raise); }
-.daylist .rows { overflow-y: auto; padding: 8px 10px 10px; overscroll-behavior: contain; }
-.empty { margin: auto; color: var(--dim); font-size: 15px; padding: 40px 20px; text-align: center; }
+.slider { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; scrollbar-width: none; }
+.slider::-webkit-scrollbar { display: none; }
+.slider:focus-visible { outline-offset: -3px; border-radius: 14px; }
+.daylist .rows { flex: 0 0 100%; min-width: 0; scroll-snap-align: start; scroll-snap-stop: always; display: grid; grid-template-rows: repeat(3, var(--row)); padding: 8px 10px; }
+.daylist .prow + .prow { margin-top: 0; }
+.daylist .tags { flex-wrap: nowrap; overflow: hidden; }
+.daylist .tags span { flex: none; }
+.empty { display: grid; place-items: center; height: calc(3 * var(--row) + 16px); margin: 0; color: var(--dim); font-size: 15px; text-align: center; }
+.pager { display: flex; align-items: center; gap: 8px; }
+.pager-dots { display: flex; gap: 5px; margin-right: 4px; }
+.pager-dots i { width: 6px; height: 6px; border-radius: 50%; background: var(--line-2); transition: background .15s; }
+.pager-dots i.on { background: var(--ink); }
+.pager-n { color: var(--soft); font-size: 13px; font-variant-numeric: tabular-nums; margin-right: 4px; }
+.pager button { display: grid; place-items: center; width: 32px; height: 32px; padding: 0; color: var(--ink); background: #151515; border: 1px solid var(--line-2); border-radius: 8px; cursor: pointer; transition: background .15s, border-color .15s; }
+.pager button:hover:not(:disabled) { background: #1f1f1f; border-color: #3a3a3a; }
+.pager button:disabled { opacity: .35; cursor: default; }
+.pager svg { width: 14px; height: 14px; }
 
 .rows { list-style: none; margin: 0; padding: 0; }
 .prow { display: grid; grid-template-columns: minmax(0, 1fr) 52px auto; align-items: center; gap: 16px; padding: 10px 12px; border-radius: 10px; border: 1px solid transparent; transition: background .15s, border-color .15s; }
@@ -196,11 +212,12 @@ button.heat-cell.sel { outline: 2px solid var(--ink); outline-offset: 1px; }
 }
 @media (max-width: 860px) {
   .log-top { grid-template-columns: 1fr; }
-  .solved-panel { min-height: 0; }
-  .daylist { max-height: 480px; }
-  .daylist .empty { margin: 0 auto; padding: 28px 20px; }
 }
 @media (max-width: 560px) {
+  .daylist { --row: 108px; }
+  .pager { width: 100%; }
+  .pager-n { margin-left: auto; }
+  .pager button { width: 40px; height: 40px; }
   .milestones { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .ms:nth-child(n) { border-left: 1px solid var(--line); padding-left: 14px; border-top: 1px solid var(--line); }
   .ms:nth-child(odd) { border-left: 0; padding-left: 4px; }
