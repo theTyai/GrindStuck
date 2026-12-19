@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 2181,
+  "slug": "merge-nodes-in-between-zeros",
+  "title": "Merge Nodes in Between Zeros",
+  "url": "https://leetcode.com/problems/merge-nodes-in-between-zeros/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Linked List",
+      "slug": "linked-list"
+    },
+    {
+      "name": "Simulation",
+      "slug": "simulation"
+    }
+  ],
+  "acceptance": 89.7,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2220503103,
+    "solvedAt": "2026-12-19T13:54:06Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "3 ms",
+    "runtimeMs": 3,
+    "runtimeBeats": 93.33,
+    "memory": "263.3 MB",
+    "memoryBytes": 263260000,
+    "memoryBeats": 94.77
+  },
+  "solves": [
+    {
+      "id": 2220503103,
+      "solvedAt": "2026-12-19T13:54:06Z"
+    }
+  ]
+}
