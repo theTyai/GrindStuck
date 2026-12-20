@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "number": 1343,
+  "slug": "number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold",
+  "title": "Number of Sub-arrays of Size K and Average Greater than or Equal to Threshold",
+  "url": "https://leetcode.com/problems/number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Sliding Window",
+      "slug": "sliding-window"
+    }
+  ],
+  "acceptance": 75,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2221253353,
+    "solvedAt": "2026-12-20T14:41:55Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "1 ms",
+    "runtimeMs": 1,
+    "runtimeBeats": 57.46,
+    "memory": "59.2 MB",
+    "memoryBytes": 59176000,
+    "memoryBeats": 50.4
+  },
+  "solves": [
+    {
+      "id": 2221253353,
+      "solvedAt": "2026-12-20T14:41:54Z"
+    }
+  ]
+}
