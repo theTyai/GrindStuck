@@ -1,11 +1,11 @@
 import { useState } from 'react';
 import { DIFFICULTIES, colorFor } from '../data';
 
-const SHORT: Record<string, string> = { Easy: 'Easy', Medium: 'Med.', Hard: 'Hard' };
+const SHORT = { Easy: 'Easy', Medium: 'Med.', Hard: 'Hard' };
 
 /** LeetCode's solved card: a ring split by difficulty, the total inside, the three counts beside it. */
-export function Solved({ mix }: { mix: Record<string, number> }) {
-  const [hover, setHover] = useState<string | null>(null);
+export function Solved({ mix }) {
+  const [hover, setHover] = useState(null);
   const total = DIFFICULTIES.reduce((n, d) => n + (mix[d] ?? 0), 0);
   const r = 58;
   const sweep = 0.75; // three quarters of a circle, open at the bottom

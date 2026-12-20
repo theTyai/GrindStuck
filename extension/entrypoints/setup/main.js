@@ -1,25 +1,25 @@
 import { browser } from 'wxt/browser';
 import { GitHub } from '../../lib/github';
-import { loadConfig, loadHolds, loadState, saveConfig, type Message } from '../../lib/store';
+import { loadConfig, loadHolds, loadState, saveConfig } from '../../lib/store';
 import { sortOut } from '../../lib/sync';
 
-const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
-const send = (m: Message) => void browser.runtime.sendMessage(m).catch(() => {});
+const $ = (id) => document.getElementById(id);
+const send = (m) => void browser.runtime.sendMessage(m).catch(() => {});
 const now = () => Math.floor(Date.now() / 1000);
 
 const make = new URL('https://github.com/settings/personal-access-tokens/new');
 make.search = new URLSearchParams({
   name: 'GrindStuck Sync', description: 'Pushes my LeetCode solutions', contents: 'write', expires_in: '365',
 }).toString();
-$<HTMLAnchorElement>('make').href = make.href;
+$('make').href = make.href;
 
 const here = Intl.DateTimeFormat().resolvedOptions().timeZone;
 const zones = [...new Set([here, ...Intl.supportedValuesOf('timeZone')])].sort();
 $('zone').append(...zones.map((z) => new Option(z.replaceAll('_', ' '), z, z === here, z === here)));
 
-const form = document.querySelector('form')!;
-const button = form.querySelector('button')!;
-const fields = { repo: $<HTMLInputElement>('repo'), token: $<HTMLInputElement>('token'), zone: $<HTMLSelectElement>('zone') };
+const form = document.querySelector('form');
+const button = form.querySelector('button');
+const fields = { repo: $('repo'), token: $('token'), zone: $('zone') };
 
 const saved = await loadConfig();
 if (saved) {
@@ -63,13 +63,13 @@ form.onsubmit = async (event) => {
     send({ type: 'configured' });
     $('done').scrollIntoView({ behavior: 'smooth' });
   } catch (e) {
-    stop((e as Error).message);
+    stop(e.message);
   } finally {
     button.disabled = false;
     button.textContent = label;
   }
 
-  function stop(message: string, field?: HTMLElement) {
+  function stop(message, field) {
     problem.textContent = message;
     field?.focus();
   }

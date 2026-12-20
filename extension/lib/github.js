@@ -1,34 +1,28 @@
 import { buildMeta, commitMessage, entryFromMeta, folderFor, gitBlobSha, isoIn, metaFolder, readme, solutionName } from './format';
-import { SyncError, type ProblemMeta, type RepoEntry, type Solve, type State } from './types';
+import { SyncError } from './state';
 
 const API = 'https://api.github.com';
 
 class HttpError extends Error {
-  constructor(public status: number, message: string) {
+  constructor(status, message) {
     super(message);
+    this.status = status;
   }
 }
 
-export interface PushResult {
-  pushed: Solve[];
-  failed: { id: number; message: string }[];
-  /** The meta.json files written, by blob sha, ready for the next index() to reuse. */
-  metas: State['metaCache'];
-}
-
 export class GitHub {
-  private branch = '';
-  private author: { name: string; email: string } | null = null;
+  branch = '';
+  author = null;
 
-  constructor(
-    private fetcher: typeof fetch,
-    private now: () => number,
-    private repo: string,
-    private token: string,
-  ) {}
+  constructor(fetcher, now, repo, token) {
+    this.fetcher = fetcher;
+    this.now = now;
+    this.repo = repo;
+    this.token = token;
+  }
 
-  private async call(method: string, path: string, body?: unknown): Promise<any> {
-    let res: Response;
+  async call(method, path, body) {
+    let res;
     try {
       res = await this.fetcher(API + path, {
         method,
@@ -46,7 +40,7 @@ export class GitHub {
     }
     if (res.ok) return res.json();
 
-    const message: string = (await res.json().catch(() => null))?.message ?? '';
+    const message = (await res.json().catch(() => null))?.message ?? '';
     if (res.status === 401) {
       throw new SyncError('github-auth', 'GitHub no longer accepts the token. It may have expired. Add a new one in settings.');
     }
@@ -63,9 +57,9 @@ export class GitHub {
   }
 
   /** Confirms the repo exists and the token can push to it. */
-  async connect(): Promise<void> {
+  async connect() {
     if (this.branch) return;
-    let repo: any;
+    let repo;
     try {
       repo = await this.call('GET', `/repos/${this.repo}`);
     } catch (e) {
@@ -84,7 +78,7 @@ export class GitHub {
   }
 
   /** Proves the token can write. Stores one loose blob that no branch points at, so nothing shows up in the repo. */
-  async checkWrite(): Promise<void> {
+  async checkWrite() {
     await this.connect();
     await this.head();
     try {
@@ -97,7 +91,7 @@ export class GitHub {
     }
   }
 
-  private async head(): Promise<{ commit: string; tree: string }> {
+  async head() {
     try {
       const ref = await this.call('GET', `/repos/${this.repo}/git/ref/heads/${this.branch}`);
       const commit = await this.call('GET', `/repos/${this.repo}/git/commits/${ref.object.sha}`);
@@ -110,13 +104,13 @@ export class GitHub {
     }
   }
 
-  private async tree(sha: string): Promise<{ path: string; sha: string }[]> {
+  async tree(sha) {
     const listing = await this.call('GET', `/repos/${this.repo}/git/trees/${sha}?recursive=1`);
     if (listing.truncated) throw new SyncError('other', `${this.repo} has too many files for GitHub to list.`);
-    return listing.tree.filter((f: any) => f.type === 'blob').map((f: any) => ({ path: f.path, sha: f.sha }));
+    return listing.tree.filter((f) => f.type === 'blob').map((f) => ({ path: f.path, sha: f.sha }));
   }
 
-  private async blob(sha: string): Promise<string> {
+  async blob(sha) {
     const b = await this.call('GET', `/repos/${this.repo}/git/blobs/${sha}`);
     const bytes = Uint8Array.from(atob(String(b.content).replace(/\s/g, '')), (c) => c.charCodeAt(0));
     return new TextDecoder().decode(bytes);
@@ -126,11 +120,11 @@ export class GitHub {
    * What the repo holds, by problem slug. The repo itself is the record, so it can't drift.
    * Only meta.json files that changed since last time are downloaded.
    */
-  async index(cache: State['metaCache']): Promise<{ repo: Record<string, RepoEntry>; cache: State['metaCache'] }> {
+  async index(cache) {
     await this.connect();
     const { tree } = await this.head();
-    const repo: Record<string, RepoEntry> = {};
-    const next: State['metaCache'] = {};
+    const repo = {};
+    const next = {};
     for (const f of await this.tree(tree)) {
       const folder = metaFolder(f.path);
       if (!folder) continue;
@@ -154,18 +148,18 @@ export class GitHub {
    * within GitHub's limits. The folder keeps only the latest accepted solution.
    * The branch moves once, at the end, so either the whole batch arrives or none of it does.
    */
-  async push(solves: Solve[], timeZone: string, bulk = false): Promise<PushResult> {
+  async push(solves, timeZone, bulk = false) {
     await this.connect();
     for (let attempt = 0; ; attempt++) {
       const head = await this.head();
       // path -> blob sha, kept up to date as the batch builds on itself
       const files = new Map((await this.tree(head.tree)).map((f) => [f.path, f.sha]));
-      const metas = new Map<string, Partial<ProblemMeta> | null>();
-      const result: PushResult = { pushed: [], failed: [], metas: {} };
+      const metas = new Map();
+      const result = { pushed: [], failed: [], metas: {} };
       let { commit, tree } = head;
       /** Bulk mode: every change of the batch, by path, and the solves they belong to. */
-      const pending = new Map<string, object>();
-      const inBulk: Solve[] = [];
+      const pending = new Map();
+      const inBulk = [];
 
       for (const s of solves) {
         const q = s.question;
@@ -174,13 +168,13 @@ export class GitHub {
         const others = [...new Set([...files.keys()]
           .map((p) => /^(leetcode\/\d+-([^/]+))\//.exec(p))
           .filter((m) => m && m[2] === q.slug && m[1] !== folder)
-          .map((m) => m![1]!))];
-        let old: Partial<ProblemMeta> | null;
+          .map((m) => m[1]))];
+        let old;
         try {
-          old = metas.has(folder) ? metas.get(folder)! : await this.readMeta([folder, ...others], files);
+          old = metas.has(folder) ? metas.get(folder) : await this.readMeta([folder, ...others], files);
         } catch (e) {
           if (e instanceof SyncError) throw e;
-          result.failed.push({ id: s.id, message: (e as Error).message });
+          result.failed.push({ id: s.id, message: e.message });
           continue;
         }
         // An older submission never replaces a newer one that is already there.
@@ -191,15 +185,15 @@ export class GitHub {
         const meta = buildMeta(old, s);
         metas.set(folder, meta);
         const name = solutionName(s.lang);
-        const put = (path: string, content: string) => ({ path, mode: '100644', type: 'blob', content });
-        const drop = (path: string) => ({ path, mode: '100644', type: 'blob', sha: null });
+        const put = (path, content) => ({ path, mode: '100644', type: 'blob', content });
+        const drop = (path) => ({ path, mode: '100644', type: 'blob', sha: null });
         const metaText = JSON.stringify(meta, null, 2) + '\n';
-        const changes: object[] = [
+        const changes = [
           put(`${folder}/${name}`, s.code.endsWith('\n') ? s.code : s.code + '\n'),
           put(`${folder}/meta.json`, metaText),
         ];
         if (!files.has(`${folder}/README.md`)) changes.push(put(`${folder}/README.md`, readme(q)));
-        const gone: string[] = [];
+        const gone = [];
         for (const p of files.keys()) {
           const inFolder = p.startsWith(`${folder}/`) && /^solution\.[^/]+$/.test(p.slice(folder.length + 1)) && p !== `${folder}/${name}`;
           const elsewhere = others.some((o) => p.startsWith(`${o}/`));
@@ -209,7 +203,7 @@ export class GitHub {
         gone.forEach((p) => files.delete(p));
         for (const p of [`${folder}/${name}`, `${folder}/meta.json`, `${folder}/README.md`]) files.set(p, files.get(p) ?? '');
         if (bulk) {
-          for (const c of changes as { path: string }[]) pending.set(c.path, c);
+          for (const c of changes) pending.set(c.path, c);
           inBulk.push(s);
         } else {
           ({ tree, commit } = await this.commit(tree, commit, changes, commitMessage(s), isoIn(s.ts, timeZone)));
@@ -239,17 +233,17 @@ export class GitHub {
     }
   }
 
-  private async commit(base: string, parent: string, changes: object[], message: string, date: string) {
+  async commit(base, parent, changes, message, date) {
     const newTree = await this.call('POST', `/repos/${this.repo}/git/trees`, { base_tree: base, tree: changes });
-    const who = { ...this.author!, date };
+    const who = { ...this.author, date };
     const newCommit = await this.call('POST', `/repos/${this.repo}/git/commits`, {
       message, tree: newTree.sha, parents: [parent], author: who, committer: who,
     });
-    return { tree: newTree.sha as string, commit: newCommit.sha as string };
+    return { tree: newTree.sha, commit: newCommit.sha };
   }
 
   /** The first readable meta.json among these folders. Files written earlier in this batch aren't on GitHub yet, so they're skipped. */
-  private async readMeta(folders: string[], files: Map<string, string>): Promise<Partial<ProblemMeta> | null> {
+  async readMeta(folders, files) {
     for (const folder of folders) {
       const sha = files.get(`${folder}/meta.json`);
       if (!sha) continue;

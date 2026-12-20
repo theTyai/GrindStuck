@@ -36,7 +36,7 @@ Setting up the token and the first import are covered in the [main README](../RE
 - **Contests:** solves made during LeetCode's weekly and biweekly slots, or sent from a contest page, wait until the contest is over.
 - **Token:** stored only in this browser and sent only to GitHub. It needs `Contents: Read and write` on the one repo.
 - **LeetHub folders:** folders whose `meta.json` has `"id": null` (imported from LeetHub) count as up to date until you solve the problem again.
-- **If LeetCode changes its site:** every LeetCode call is in `lib/leetcode.ts`.
+- **If LeetCode changes its site:** every LeetCode call is in `lib/leetcode.js`.
 
 ## Develop
 
@@ -47,7 +47,6 @@ Setting up the token and the first import are covered in the [main README](../RE
 | `npm run zip:all` | Store packages in `build/`: Chrome/Edge zip, Firefox zip, and the sources zip AMO asks for |
 | `npm test` | Tests the sync engine against a simulated LeetCode and GitHub |
 | `npm run test:browser` | Tests the built extension in Chrome (set `CHROME` to its path) |
-| `npm run check` | Type check |
 
 ## Publishing
 

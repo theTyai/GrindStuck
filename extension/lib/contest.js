@@ -13,7 +13,7 @@ const SLOTS = [
 export const CONTEST_PAGE_HOLD = 120 * MIN;
 
 /** When this solve may be pushed, in unix seconds. A time in the past means now. */
-export function releaseTime(ts: number, slug: string, holds: Record<string, number>): number {
+export function releaseTime(ts, slug, holds) {
   const held = holds[slug] ?? 0;
   // Only solves made since the contest page was used. Older ones of the same problem are no secret.
   let until = ts >= held - CONTEST_PAGE_HOLD - GRACE ? held : 0;
@@ -28,6 +28,6 @@ export function releaseTime(ts: number, slug: string, holds: Record<string, numb
   return until;
 }
 
-export function contestSlugFromUrl(url: string): string | null {
+export function contestSlugFromUrl(url) {
   return /\/contest\/.*\/problems\/([^/]+)\/submit/.exec(url)?.[1] ?? null;
 }

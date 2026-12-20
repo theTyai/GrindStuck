@@ -1,6 +1,4 @@
-import type { ProblemMeta, Question, Solve } from './types';
-
-const EXTENSIONS: Record<string, string> = {
+const EXTENSIONS = {
   c: 'c', cpp: 'cpp', csharp: 'cs', java: 'java', kotlin: 'kt', scala: 'scala', swift: 'swift',
   python: 'py', python3: 'py', pythondata: 'py', javascript: 'js', typescript: 'ts', react: 'jsx', vanillajs: 'js',
   php: 'php', golang: 'go', ruby: 'rb', rust: 'rs', racket: 'rkt', erlang: 'erl', elixir: 'ex', dart: 'dart',
@@ -8,7 +6,7 @@ const EXTENSIONS: Record<string, string> = {
 };
 
 /** Unknown languages still get saved. They only lose syntax highlighting. */
-export const extensionFor = (lang: string) => EXTENSIONS[lang.toLowerCase()] ?? 'txt';
+export const extensionFor = (lang) => EXTENSIONS[lang.toLowerCase()] ?? 'txt';
 
 export const ROOT = 'leetcode';
 
@@ -16,7 +14,7 @@ export const ROOT = 'leetcode';
 export const LEETHUB_SLACK = 10 * 60;
 
 /** The id git gives a file with this content, so a file we just wrote needn't be downloaded to be recognised. */
-export async function gitBlobSha(content: string): Promise<string> {
+export async function gitBlobSha(content) {
   const body = new TextEncoder().encode(content);
   const head = new TextEncoder().encode(`blob ${body.length}\0`);
   const all = new Uint8Array(head.length + body.length);
@@ -26,28 +24,28 @@ export async function gitBlobSha(content: string): Promise<string> {
   return [...hash].map((b) => b.toString(16).padStart(2, '0')).join('');
 }
 
-export const folderFor = (q: { id: number; slug: string }) => `${ROOT}/${String(q.id).padStart(4, '0')}-${q.slug}`;
+export const folderFor = (q) => `${ROOT}/${String(q.id).padStart(4, '0')}-${q.slug}`;
 
-export const solutionName = (lang: string) => `solution.${extensionFor(lang)}`;
+export const solutionName = (lang) => `solution.${extensionFor(lang)}`;
 
 /** "leetcode/0746-min-cost-climbing-stairs/meta.json" -> the folder, or null for any other file. */
-export function metaFolder(path: string): string | null {
+export function metaFolder(path) {
   const m = /^(leetcode\/\d+-[^/]+)\/meta\.json$/.exec(path);
-  return m ? m[1]! : null;
+  return m ? m[1] : null;
 }
 
 /** "2026-12-15T02:10:38+05:45", so GitHub files the commit under the right local day. */
-export function isoIn(ts: number, timeZone: string): string {
+export function isoIn(ts, timeZone) {
   const p = parts(ts, timeZone);
-  const local = Date.UTC(+p.year!, +p.month! - 1, +p.day!, +p.hour!, +p.minute!, +p.second!) / 1000;
+  const local = Date.UTC(+p.year, +p.month - 1, +p.day, +p.hour, +p.minute, +p.second) / 1000;
   const offset = Math.round((local - ts) / 60);
   const abs = Math.abs(offset);
-  const two = (n: number) => String(n).padStart(2, '0');
+  const two = (n) => String(n).padStart(2, '0');
   const zone = `${offset < 0 ? '-' : '+'}${two(Math.floor(abs / 60))}:${two(abs % 60)}`;
   return `${p.year}-${p.month}-${p.day}T${p.hour}:${p.minute}:${p.second}${zone}`;
 }
 
-function parts(ts: number, timeZone: string): Record<string, string> {
+function parts(ts, timeZone) {
   const f = new Intl.DateTimeFormat('en-US', {
     timeZone, hourCycle: 'h23', year: 'numeric', month: '2-digit', day: '2-digit',
     hour: '2-digit', minute: '2-digit', second: '2-digit',
@@ -55,11 +53,11 @@ function parts(ts: number, timeZone: string): Record<string, string> {
   return Object.fromEntries(f.formatToParts(ts * 1000).map((p) => [p.type, p.value]));
 }
 
-const iso = (ts: number) => new Date(ts * 1000).toISOString().replace('.000Z', 'Z');
+const iso = (ts) => new Date(ts * 1000).toISOString().replace('.000Z', 'Z');
 
-const beats = (n: number | null) => (n === null ? '' : ` (beats ${Math.round(n * 100) / 100}%)`);
+const beats = (n) => (n === null ? '' : ` (beats ${Math.round(n * 100) / 100}%)`);
 
-export function commitMessage(s: Solve): string {
+export function commitMessage(s) {
   const stats = [
     s.runtime && `Time ${s.runtime}${beats(s.runtimeBeats)}`,
     s.memory && `Memory ${s.memory}${beats(s.memoryBeats)}`,
@@ -67,13 +65,13 @@ export function commitMessage(s: Solve): string {
   return `${s.question.id}. ${s.question.title} [${s.langName}]${stats.length ? `\n\n${stats.join(', ')}` : ''}`;
 }
 
-const round = (n: number | null) => (n === null ? null : Math.round(n * 100) / 100);
+const round = (n) => (n === null ? null : Math.round(n * 100) / 100);
 
 /** The new meta.json for a problem whose latest accepted solve is `s`. */
-export function buildMeta(old: Partial<ProblemMeta> | null, s: Solve): ProblemMeta {
+export function buildMeta(old, s) {
   const q = s.question;
   // Solves already listed (including LeetHub ones without an id) plus every one we know of.
-  const byKey = new Map<string, { id: number | null; solvedAt: string }>();
+  const byKey = new Map();
   for (const x of old?.solves ?? []) {
     // A LeetHub entry has no id. It is the same solve as one we know that was judged just before it was committed.
     const at = Date.parse(x.solvedAt) / 1000;
@@ -111,13 +109,13 @@ export function buildMeta(old: Partial<ProblemMeta> | null, s: Solve): ProblemMe
 }
 
 /** A short README with the link. The problem statement belongs to LeetCode, so it isn't copied. */
-export function readme(q: Question): string {
+export function readme(q) {
   const topics = q.topics.map((t) => t.name).join(', ');
   return `# ${q.id}. ${q.title}\n\n${q.difficulty}${topics ? ` · ${topics}` : ''}\n\n[Open on LeetCode](https://leetcode.com/problems/${q.slug}/)\n`;
 }
 
 /** Reads what sync needs back out of a meta.json. */
-export function entryFromMeta(text: string): { slug: string; id: number | null; ts: number } | null {
+export function entryFromMeta(text) {
   try {
     const m = JSON.parse(text);
     const at = Date.parse(m?.latest?.solvedAt);

@@ -1,4 +1,4 @@
-import { Component, Suspense, useEffect, type ReactNode } from 'react';
+import { Component, Suspense, useEffect } from 'react';
 import { HashRouter, Navigate, NavLink, Route, Routes, useLocation, useParams } from 'react-router';
 import { LogPage, LogRedirect } from './pages/Log';
 import { TopicsPage } from './pages/Topics';
@@ -51,12 +51,12 @@ function Shell() {
   );
 }
 
-class Catch extends Component<{ children: ReactNode }, { error: Error | null }> {
-  state = { error: null as Error | null };
-  static getDerivedStateFromError(error: Error) {
+class Catch extends Component {
+  state = { error: null };
+  static getDerivedStateFromError(error) {
     return { error };
   }
-  componentDidCatch(error: Error) {
+  componentDidCatch(error) {
     console.error('GrindStuck: showing the fallback because', error);
   }
   render() {

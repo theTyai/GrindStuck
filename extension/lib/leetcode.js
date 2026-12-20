@@ -2,7 +2,7 @@
  * Every call to LeetCode lives in this file. The endpoint is the one their own
  * site uses. It is not a public API, so if LeetCode changes it, fix it here.
  */
-import { SyncError, type Question, type Solve } from './types';
+import { SyncError } from './state';
 
 const URL_GRAPHQL = 'https://leetcode.com/graphql/';
 
@@ -23,20 +23,14 @@ const Q_DETAILS = `query ($id: Int!) {
   }
 }`;
 
-export interface HistoryItem {
-  id: number;
-  ts: number;
-  slug: string;
-  title: string;
-  accepted: boolean;
-  pending: boolean;
-}
-
 export class LeetCode {
-  constructor(private fetcher: typeof fetch, private now: () => number) {}
+  constructor(fetcher, now) {
+    this.fetcher = fetcher;
+    this.now = now;
+  }
 
-  private async query(query: string, variables: Record<string, unknown> = {}): Promise<any> {
-    let res: Response;
+  async query(query, variables = {}) {
+    let res;
     try {
       res = await this.fetcher(URL_GRAPHQL, {
         method: 'POST',
@@ -61,19 +55,19 @@ export class LeetCode {
   }
 
   /** Signed-in username, or null. */
-  async me(): Promise<string | null> {
+  async me() {
     const { userStatus } = await this.query(Q_ME);
     return userStatus?.isSignedIn ? userStatus.username : null;
   }
 
-  async history(offset: number, limit = 20): Promise<{ items: HistoryItem[]; hasNext: boolean }> {
+  async history(offset, limit = 20) {
     const { submissionList } = await this.query(Q_HISTORY, { offset, limit });
     if (!Array.isArray(submissionList?.submissions)) {
       throw new SyncError('other', "LeetCode didn't return your submission history. Will try again.");
     }
     return {
       hasNext: Boolean(submissionList.hasNext),
-      items: submissionList.submissions.map((s: any) => ({
+      items: submissionList.submissions.map((s) => ({
         id: Number(s.id),
         ts: Number(s.timestamp),
         slug: s.titleSlug,
@@ -85,7 +79,7 @@ export class LeetCode {
     };
   }
 
-  async question(slug: string): Promise<Question> {
+  async question(slug) {
     const { question: q } = await this.query(Q_QUESTION, { slug });
     if (!q) throw new Error(`LeetCode has no details for "${slug}"`);
     return {
@@ -98,10 +92,10 @@ export class LeetCode {
     };
   }
 
-  async solve(id: number, question: Question, history: Solve['history'] = []): Promise<Solve> {
+  async solve(id, question, history = []) {
     const { submissionDetails: d } = await this.query(Q_DETAILS, { id });
     if (!d || typeof d.code !== 'string') throw new Error("LeetCode didn't return the code");
-    const num = (x: unknown) => (typeof x === 'number' ? x : null);
+    const num = (x) => (typeof x === 'number' ? x : null);
     return {
       id,
       ts: Number(d.timestamp),

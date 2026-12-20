@@ -1,28 +1,28 @@
 import { useRef, useState } from 'react';
-import { DIFFICULTIES, colorFor, type Day, type Index, type Problem } from '../data';
+import { DIFFICULTIES, colorFor } from '../data';
 import { ProblemRow } from './ProblemRow';
 
 const LONG = new Intl.DateTimeFormat('en-US', { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 const PER_PAGE = 3;
 
 /** The picked day's questions, three at a time, so the panel keeps its height however busy the day was. */
-export function DayList({ index, date, day }: { index: Index; date: string; day: Day | undefined }) {
+export function DayList({ index, date, day }) {
   // Keyed by date, so another day starts on its first page.
   return <DayPages key={date} index={index} date={date} day={day} />;
 }
 
-function DayPages({ index, date, day }: { index: Index; date: string; day: Day | undefined }) {
-  const slider = useRef<HTMLDivElement>(null);
+function DayPages({ index, date, day }) {
+  const slider = useRef(null);
   const [page, setPage] = useState(0);
   const problems = day?.problems ?? [];
   const n = problems.length;
-  const pages: Problem[][] = [];
+  const pages = [];
   for (let i = 0; i < n; i += PER_PAGE) pages.push(problems.slice(i, i + PER_PAGE));
   const many = pages.length > 1;
   const from = page * PER_PAGE + 1;
   const to = Math.min(n, from + PER_PAGE - 1);
 
-  const go = (to: number) => {
+  const go = (to) => {
     const el = slider.current;
     if (!el || to < 0 || to >= pages.length) return;
     const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -76,6 +76,6 @@ function DayPages({ index, date, day }: { index: Index; date: string; day: Day |
   );
 }
 
-const Chevron = ({ d }: { d: string }) => (
+const Chevron = ({ d }) => (
   <svg viewBox="0 0 16 16" aria-hidden="true"><path d={d} fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" /></svg>
 );

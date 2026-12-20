@@ -1,15 +1,15 @@
 import { useState } from 'react';
-import { DIFFICULTIES, colorFor, topicCounts, type Index } from '../data';
+import { DIFFICULTIES, colorFor, topicCounts } from '../data';
 
 const SHOWN = 12;
 
 /** "What You're Learning": LeetCode topic tags by how many solved problems carry them. */
-export function Learning({ index }: { index: Index }) {
+export function Learning({ index }) {
   const [all, setAll] = useState(false);
   const topics = topicCounts(index);
   if (!topics.length) return null;
-  const max = topics[0]!.count;
-  const least = topics.at(-1)!.count;
+  const max = topics[0].count;
+  const least = topics.at(-1).count;
   const list = all ? topics : topics.slice(0, SHOWN);
   const weakest = topics.filter((t) => t.count === least);
   return (
@@ -19,7 +19,7 @@ export function Learning({ index }: { index: Index }) {
         <p>{topics.length} topics across {index.problems.length} problems</p>
       </header>
       <p className="learn-ends">
-        <span><i className="dot strong" />Strongest: <b>{topics[0]!.topic}</b> · {max}</span>
+        <span><i className="dot strong" />Strongest: <b>{topics[0].topic}</b> · {max}</span>
         <span>
           <i className="dot weak" />Least practised: <b>{weakest.slice(0, 3).map((t) => t.topic).join(', ')}{weakest.length > 3 ? ` +${weakest.length - 3} more` : ''}</b> · {least}
         </span>

@@ -1,12 +1,12 @@
-import { MONTH_LONG, monthDate, monthTotals, streaks, type Index } from '../data';
+import { MONTH_LONG, monthDate, monthTotals, streaks } from '../data';
 
 /** The headline numbers, as a quiet row of figures. */
-export function Milestones({ index }: { index: Index }) {
+export function Milestones({ index }) {
   const s = streaks(index);
   const months = monthTotals(index);
-  const best = months.reduce((a, b) => (b.total > a.total ? b : a), months[0]!);
+  const best = months.reduce((a, b) => (b.total > a.total ? b : a), months[0]);
   const hard = index.problems.filter((p) => p.difficulty === 'Hard').length;
-  const items: [string, string, string?][] = [
+  const items = [
     ['Problems solved', String(index.problems.length)],
     ['Longest streak', `${s.longest}`, s.longest === 1 ? 'day' : 'days'],
     ['Current streak', `${s.current}`, s.current === 1 ? 'day' : 'days'],

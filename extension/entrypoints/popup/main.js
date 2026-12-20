@@ -1,12 +1,12 @@
 import { browser } from 'wxt/browser';
-import { loadConfig, loadHolds, loadState, type Message } from '../../lib/store';
+import { loadConfig, loadHolds, loadState } from '../../lib/store';
 import { sortOut } from '../../lib/sync';
-import { STALE_AFTER } from '../../lib/types';
+import { STALE_AFTER } from '../../lib/state';
 
-const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
-const send = (m: Message) => void browser.runtime.sendMessage(m).catch(() => {});
-const problems = (n: number) => `${n} ${n === 1 ? 'problem' : 'problems'}`;
-const ago = (ts: number) => {
+const $ = (id) => document.getElementById(id);
+const send = (m) => void browser.runtime.sendMessage(m).catch(() => {});
+const problems = (n) => `${n} ${n === 1 ? 'problem' : 'problems'}`;
+const ago = (ts) => {
   const s = Math.max(0, Math.round(Date.now() / 1000 - ts));
   return s < 60 ? `${s} s ago` : s < 3600 ? `${Math.round(s / 60)} min ago` : `${Math.round(s / 3600)} h ago`;
 };
@@ -24,7 +24,7 @@ async function draw() {
   const known = state.fullScanDone || c.leetcode > 0;
   $('lc').textContent = known ? String(c.leetcode) : '–';
   $('gh').textContent = known ? String(c.github) : '–';
-  $('bar').firstElementChild!.setAttribute('style', `width:${c.leetcode ? (c.github / c.leetcode) * 100 : 0}%`);
+  $('bar').firstElementChild.setAttribute('style', `width:${c.leetcode ? (c.github / c.leetcode) * 100 : 0}%`);
 
   const missing = c.waiting + c.failed;
   // The browser can stop the extension in the middle of a sync. It picks up again within a minute.
@@ -56,16 +56,16 @@ async function draw() {
 
   $('import').hidden = !c.older || running;
   $('import').textContent = `Import ${c.older} older`;
-  const sync = $<HTMLButtonElement>('sync');
+  const sync = $('sync');
   sync.className = '';
   sync.textContent = running ? 'Syncing…' : 'Sync now';
   sync.disabled = running;
 
   const url = `https://github.com/${config.repo}`;
-  $<HTMLAnchorElement>('repo').href = url;
+  $('repo').href = url;
   $('repo').hidden = false;
   $('recent').hidden = !state.recent.length;
-  $('recent').querySelector('ol')!.replaceChildren(...state.recent.map((r) => {
+  $('recent').querySelector('ol').replaceChildren(...state.recent.map((r) => {
     const a = Object.assign(document.createElement('a'), { href: `${url}/tree/HEAD/${r.folder}`, target: '_blank' });
     const mark = document.createElement('i');
     mark.className = r.difficulty;

@@ -5,7 +5,7 @@ import { mkdtempSync, readFileSync } from 'node:fs';
 import { createServer } from 'node:https';
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
-import { chromium, type Page } from 'playwright-core';
+import { chromium } from 'playwright-core';
 import { World } from './world';
 
 const dir = mkdtempSync(join(tmpdir(), 'grindstuck-'));
@@ -17,7 +17,7 @@ w.requireLeetCodeOrigin = true;
 const now = () => Math.floor(Date.now() / 1000);
 let nextId = 1000;
 let offline = false;
-const judging = new Map<number, number>();
+const judging = new Map();
 const PAGE = `<!doctype html><title>LeetCode stand-in</title><script>
 async function submit(slug, base = '/problems/') {
   const r = await fetch(base + slug + '/submit/', { method: 'POST' }); const { submission_id } = await r.json();
@@ -25,30 +25,30 @@ async function submit(slug, base = '/problems/') {
 }</script>`;
 
 const server = createServer({ key: readFileSync(join(dir, 'key')), cert: readFileSync(join(dir, 'crt')) }, (req, res) => {
-  const chunks: Buffer[] = [];
+  const chunks = [];
   req.on('data', (c) => chunks.push(c)).on('end', () => {
-    const url = `https://${req.headers.host!.replace(/:\d+$/, '')}${req.url}`;
+    const url = `https://${req.headers.host.replace(/:\d+$/, '')}${req.url}`;
     const cors = { 'access-control-allow-origin': '*', 'access-control-allow-headers': '*', 'access-control-allow-methods': '*' };
-    const json = (body: unknown, status = 200, headers = {}) => { res.writeHead(status, { 'content-type': 'application/json', ...cors, ...headers }); res.end(JSON.stringify(body)); };
+    const json = (body, status = 200, headers = {}) => { res.writeHead(status, { 'content-type': 'application/json', ...cors, ...headers }); res.end(JSON.stringify(body)); };
     if (req.method === 'OPTIONS') return json({});
-    let m: RegExpExecArray | null;
+    let m;
     if ((m = /\/problems\/([^/]+)\/submit\/$/.exec(url))) {
       const id = nextId++;
-      w.subs.push({ id, ts: now(), slug: m[1]!, status: 'Pending', pending: true });
+      w.subs.push({ id, ts: now(), slug: m[1], status: 'Pending', pending: true });
       judging.set(id, Date.now() + 1200);
-      setTimeout(() => Object.assign(w.subs.find((s) => s.id === id)!, { status: 'Accepted', pending: false }), 1200);
+      setTimeout(() => Object.assign(w.subs.find((s) => s.id === id), { status: 'Accepted', pending: false }), 1200);
       return json({ submission_id: id });
     }
-    if ((m = /\/submissions\/detail\/(\d+)\/check\/$/.exec(url))) return json({ state: Date.now() > judging.get(Number(m[1]))! ? 'SUCCESS' : 'PENDING' });
+    if ((m = /\/submissions\/detail\/(\d+)\/check\/$/.exec(url))) return json({ state: Date.now() > judging.get(Number(m[1])) ? 'SUCCESS' : 'PENDING' });
     if (offline) return void req.socket.destroy();
     if (url.startsWith('https://leetcode.com/') && req.method === 'GET') { res.writeHead(200, { 'content-type': 'text/html' }); return void res.end(PAGE); }
     const body = chunks.length ? JSON.parse(Buffer.concat(chunks).toString()) : undefined;
-    const r = w.handle(req.method!, url, req.headers as Record<string, string>, body);
+    const r = w.handle(req.method, url, req.headers, body);
     json(r.body, r.status, r.headers);
   });
 });
-await new Promise<void>((r) => server.listen(0, '127.0.0.1', r));
-const port = (server.address() as { port: number }).port;
+await new Promise((r) => server.listen(0, '127.0.0.1', r));
+const port = server.address().port;
 
 const extension = resolve('build/chrome-mv3');
 const ctx = await chromium.launchPersistentContext(join(dir, 'profile'), {
@@ -60,7 +60,7 @@ const ctx = await chromium.launchPersistentContext(join(dir, 'profile'), {
     `--host-resolver-rules=MAP leetcode.com:443 127.0.0.1:${port}, MAP api.github.com:443 127.0.0.1:${port}`],
 });
 
-async function until(what: string, ok: () => boolean | Promise<boolean>, seconds = 20) {
+async function until(what, ok, seconds = 20) {
   const end = Date.now() + seconds * 1000;
   while (!(await ok())) {
     if (Date.now() > end) throw new Error(`Timed out: ${what}`);
@@ -68,15 +68,15 @@ async function until(what: string, ok: () => boolean | Promise<boolean>, seconds
   }
   console.log(`ok  ${what}`);
 }
-const arrived = (id: number) => () => Object.values(w.saved()).includes(id);
+const arrived = (id) => () => Object.values(w.saved()).includes(id);
 const savedCount = () => Object.keys(w.saved()).length;
-const shot = async (p: Page, name: string, fullPage = true) => { if (shots) await p.screenshot({ path: join(shots, `${name}.png`), fullPage }); };
+const shot = async (p, name, fullPage = true) => { if (shots) await p.screenshot({ path: join(shots, `${name}.png`), fullPage }); };
 
 try {
   const worker = ctx.serviceWorkers()[0] ?? (await ctx.waitForEvent('serviceworker'));
   const base = worker.url().replace(/\/[^/]+$/, '');
   await until('setup page opens by itself after install', () => ctx.pages().some((p) => p.url().endsWith('/setup.html')));
-  const setup = ctx.pages().find((p) => p.url().endsWith('/setup.html'))!;
+  const setup = ctx.pages().find((p) => p.url().endsWith('/setup.html'));
 
   // Older history: 17 problems, most solved more than once. Only the latest of each is kept.
   for (let i = 1; i <= 40; i++) w.subs.push({ id: i, ts: now() - 86400 * (42 - i), slug: `problem-${(i % 17) + 1}`, status: i % 5 ? 'Accepted' : 'Wrong Answer', lang: i % 4 === 3 ? 'postgresql' : 'cpp' });
@@ -146,7 +146,7 @@ try {
   console.log('All browser checks passed.');
 } catch (e) {
   const p = ctx.pages().find((x) => x.url().endsWith('/popup.html'));
-  console.log('state when it failed:', await p?.evaluate(async () => { const c = (globalThis as any).chrome; const { state } = await c.storage.local.get('state'); return JSON.stringify({ ...state, accepted: Object.keys(state.accepted).length, questions: 0, alarms: await c.alarms.getAll(), now: Date.now() }); }).catch(String), savedCount(), w.log.slice(-6));
+  console.log('state when it failed:', await p?.evaluate(async () => { const c = globalThis.chrome; const { state } = await c.storage.local.get('state'); return JSON.stringify({ ...state, accepted: Object.keys(state.accepted).length, questions: 0, alarms: await c.alarms.getAll(), now: Date.now() }); }).catch(String), savedCount(), w.log.slice(-6));
   throw e;
 } finally {
   await ctx.close();

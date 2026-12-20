@@ -167,10 +167,9 @@ Topics may also be plain strings (`"topics": ["Array"]`). If a folder has no sol
 |---|---|---|
 | `extension/` | `npm run dev` / `npm run dev:firefox` | Opens a browser with the extension and live reload |
 | `extension/` | `npm test` | Tests the sync engine against a simulated LeetCode and GitHub |
-| `extension/` | `npm run check` | Type check |
 | `extension/` | `npm run zip:all` | Store packages in `extension/build/` (Chrome/Edge, Firefox, and a sources zip) |
 | `site/` | `npm test` | Tests which day a solve counts for |
-| `site/` | `npm run build` | Reads `../leetcode`, type checks, builds `site/dist` |
+| `site/` | `npm run build` | Reads `../leetcode`, builds `site/dist` |
 
 To publish the extension to a store, use [extension/STORE_LISTING.md](extension/STORE_LISTING.md) for the listing text and [extension/PRIVACY.md](extension/PRIVACY.md) for the privacy policy. More on how the extension works: [extension/README.md](extension/README.md).
 

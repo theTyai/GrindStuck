@@ -1,14 +1,14 @@
 import { useState } from 'react';
-import { DIFFICULTIES, MONTH_LONG, MONTH_SHORT, colorFor, monthDate, monthTotals, type Index } from '../data';
+import { DIFFICULTIES, MONTH_LONG, MONTH_SHORT, colorFor, monthDate, monthTotals } from '../data';
 
 const MONTHS = 12;
 
 /** Easy, Medium and Hard solved per month, stacked, for the last 12 months. */
-export function Trends({ index }: { index: Index }) {
+export function Trends({ index }) {
   const months = monthTotals(index).slice(-MONTHS);
-  const [hover, setHover] = useState<number | null>(null);
+  const [hover, setHover] = useState(null);
   const max = Math.max(1, ...months.map((m) => m.total));
-  const shown = hover === null ? null : months[hover]!;
+  const shown = hover === null ? null : months[hover];
   return (
     <section className="panel trends" aria-labelledby="trend-h">
       <header className="sec-head">

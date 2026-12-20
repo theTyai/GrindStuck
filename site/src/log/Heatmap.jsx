@@ -1,30 +1,24 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { LEETCODE_ZONE, resetTime } from '../day.js';
-import { DIFFICULTIES, colorFor, type Day } from '../data';
+import { DIFFICULTIES, colorFor } from '../data';
 
 const MONTH = new Intl.DateTimeFormat('en-US', { month: 'short', timeZone: 'UTC' });
 const TIP = new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 const TIP_LONG = new Intl.DateTimeFormat('en-US', { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
-const at = (date: string) => Date.parse(`${date}T00:00:00Z`);
-const iso = (t: number) => new Date(t).toISOString().slice(0, 10);
-const shiftDay = (date: string, n: number) => iso(at(date) + n * 86400000);
+const at = (date) => Date.parse(`${date}T00:00:00Z`);
+const iso = (t) => new Date(t).toISOString().slice(0, 10);
+const shiftDay = (date, n) => iso(at(date) + n * 86400000);
 
 /** Shade by problems solved that day, like LeetCode's and GitHub's calendars. */
-const level = (n: number) => (n === 0 ? 0 : n === 1 ? 1 : n <= 3 ? 2 : n <= 6 ? 3 : 4);
+const level = (n) => (n === 0 ? 0 : n === 1 ? 1 : n <= 3 ? 2 : n <= 6 ? 3 : 4);
 
-interface Block {
-  month: string;
-  /** Week columns; each holds 7 rows, Sunday first, null outside the month. */
-  weeks: (string | null)[][];
-}
-
-function blocks(first: string, last: string): Block[] {
-  const out: Block[] = [];
+function blocks(first, last) {
+  const out = [];
   for (let m = first; m <= last; ) {
     const start = at(`${m}-01`);
     const lead = new Date(start).getUTCDay();
     const len = new Date(Date.UTC(+m.slice(0, 4), +m.slice(5, 7), 0)).getUTCDate();
-    const weeks: (string | null)[][] = [];
+    const weeks = [];
     for (let i = 0; i < lead + len; i++) {
       const w = Math.floor(i / 7);
       (weeks[w] ??= Array(7).fill(null))[i % 7] = i < lead ? null : iso(start + (i - lead) * 86400000);
@@ -41,18 +35,11 @@ function blocks(first: string, last: string): Block[] {
  * The base of the page: one block of week columns per month, from the first month with a
  * solve to this month, scrolled to the newest end. Drag, swipe, scroll or use the arrow keys.
  */
-export function Heatmap({ byDate, first, today, timeZone, selected, onPick }: {
-  byDate: Map<string, Day>;
-  first: string;
-  today: string;
-  timeZone: string;
-  selected: string;
-  onPick: (date: string) => void;
-}) {
-  const scroller = useRef<HTMLDivElement>(null);
-  const drag = useRef<{ x: number; left: number; moved: boolean } | null>(null);
+export function Heatmap({ byDate, first, today, timeZone, selected, onPick }) {
+  const scroller = useRef(null);
+  const drag = useRef(null);
   const keyed = useRef(false);
-  const [tip, setTip] = useState<{ date: string; x: number; y: number } | null>(null);
+  const [tip, setTip] = useState(null);
   const months = blocks(first.slice(0, 7), today.slice(0, 7));
   const columns = months.reduce((n, b) => n + b.weeks.length, 0);
   const [cell, setCell] = useState(14);
@@ -79,19 +66,19 @@ export function Heatmap({ byDate, first, today, timeZone, selected, onPick }: {
 
   // Keep the picked day in view, and keyboard focus on it when the keys moved it.
   useEffect(() => {
-    const cell = scroller.current?.querySelector<HTMLButtonElement>(`[data-date="${selected}"]`);
+    const cell = scroller.current?.querySelector(`[data-date="${selected}"]`);
     if (!cell) return;
     if (keyed.current) {
       keyed.current = false;
       cell.focus({ preventScroll: true });
     }
-    const el = scroller.current!;
+    const el = scroller.current;
     const box = cell.getBoundingClientRect();
     const view = el.getBoundingClientRect();
     if (box.left < view.left + 8 || box.right > view.right - 8) el.scrollLeft += box.left - view.left - view.width / 2;
   }, [selected]);
 
-  const onKey = (e: React.KeyboardEvent) => {
+  const onKey = (e) => {
     const step = { ArrowUp: -1, ArrowDown: 1, ArrowLeft: -7, ArrowRight: 7 }[e.key];
     if (!step) return;
     e.preventDefault();
@@ -101,7 +88,7 @@ export function Heatmap({ byDate, first, today, timeZone, selected, onPick }: {
     onPick(next);
   };
 
-  const show = (date: string, el: Element) => {
+  const show = (date, el) => {
     const r = el.getBoundingClientRect();
     setTip({ date, x: r.left + r.width / 2, y: r.top });
   };
@@ -113,28 +100,28 @@ export function Heatmap({ byDate, first, today, timeZone, selected, onPick }: {
       <div
         ref={scroller}
         className="heat-scroll"
-        style={{ '--cell': `${cell}px` } as React.CSSProperties}
+        style={{ '--cell': `${cell}px` }}
         role="grid"
         aria-label="Problems solved per day. Arrow keys move between days."
         onKeyDown={onKey}
         onScroll={() => setTip(null)}
         onPointerDown={(e) => {
           if (e.pointerType !== 'mouse' || e.button !== 0) return;
-          drag.current = { x: e.clientX, left: scroller.current!.scrollLeft, moved: false };
+          drag.current = { x: e.clientX, left: scroller.current.scrollLeft, moved: false };
         }}
         onPointerMove={(e) => {
           const d = drag.current;
           if (!d) return;
           const dx = e.clientX - d.x;
           if (Math.abs(dx) > 4) d.moved = true;
-          if (d.moved) scroller.current!.scrollLeft = d.left - dx;
+          if (d.moved) scroller.current.scrollLeft = d.left - dx;
         }}
         onPointerUp={() => setTimeout(() => (drag.current = null))}
         onPointerLeave={() => (drag.current = null)}
       >
         {months.map((b, i) => {
           const year = b.month.slice(0, 4);
-          const newYear = i === 0 || months[i - 1]!.month.slice(0, 4) !== year;
+          const newYear = i === 0 || months[i - 1].month.slice(0, 4) !== year;
           return (
             <div key={b.month} className={newYear && i > 0 ? 'heat-month new-year' : 'heat-month'} role="rowgroup">
               <span className="heat-year" aria-hidden="true">{newYear ? year : ''}</span>

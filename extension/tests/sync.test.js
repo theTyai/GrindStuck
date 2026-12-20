@@ -3,11 +3,11 @@ import { releaseTime } from '../lib/contest';
 import { GitHub } from '../lib/github';
 import { LeetCode } from '../lib/leetcode';
 import { runSync, sortOut } from '../lib/sync';
-import { emptyState, type Config, type State } from '../lib/types';
+import { emptyState } from '../lib/state';
 import { World } from './world';
 
 const T0 = Date.UTC(2026, 11, 14, 20, 40) / 1000; // Monday, 15 Dec 02:25 in Kathmandu
-let w: World, state: State, config: Config, clock: number, holds: Record<string, number>;
+let w, state, config, clock, holds;
 
 beforeEach(() => {
   w = new World();
@@ -17,7 +17,7 @@ beforeEach(() => {
   holds = {};
 });
 
-const run = (opts: { state?: State; config?: Config; save?: () => Promise<void> } = {}) => {
+const run = (opts = {}) => {
   const now = () => clock;
   const s = opts.state ?? state;
   const c = opts.config ?? config;
@@ -26,7 +26,7 @@ const run = (opts: { state?: State; config?: Config; save?: () => Promise<void> 
     save: opts.save ?? (async () => void JSON.stringify(s)), saveConfig: async () => {}, now, sleep: async () => {},
   });
 };
-const add = (id: number, slug = 'two-sum', status = 'Accepted', extra = {}) => w.subs.push({ id, ts: T0 + id, slug, status, ...extra });
+const add = (id, slug = 'two-sum', status = 'Accepted', extra = {}) => w.subs.push({ id, ts: T0 + id, slug, status, ...extra });
 const counts = () => sortOut(state, config, holds, clock).counts;
 
 describe('what ends up in the repo', () => {
@@ -42,7 +42,7 @@ describe('what ends up in the repo', () => {
     ]);
     expect(files['leetcode/0746-min-cost-climbing-stairs/solution.cpp']).toContain('// solution 1');
     expect(files['leetcode/0746-min-cost-climbing-stairs/README.md']).toContain('https://leetcode.com/problems/min-cost-climbing-stairs/');
-    expect(JSON.parse(files['leetcode/0746-min-cost-climbing-stairs/meta.json']!)).toMatchObject({
+    expect(JSON.parse(files['leetcode/0746-min-cost-climbing-stairs/meta.json'])).toMatchObject({
       number: 746, difficulty: 'Easy', acceptance: 69, file: 'solution.cpp',
       latest: { id: 1, solvedAt: '2026-12-14T20:40:01Z', runtimeMs: 3, runtimeBeats: 71.23, memoryBeats: 40.33 },
       solves: [{ id: 1 }],
@@ -60,7 +60,7 @@ describe('what ends up in the repo', () => {
     expect(Object.keys(files).filter((p) => p.startsWith('leetcode/')).sort()).toEqual([
       'leetcode/0001-two-sum/README.md', 'leetcode/0001-two-sum/meta.json', 'leetcode/0001-two-sum/solution.py',
     ]);
-    expect(JSON.parse(files['leetcode/0001-two-sum/meta.json']!).solves.map((s: any) => s.id)).toEqual([1, 3, 4]);
+    expect(JSON.parse(files['leetcode/0001-two-sum/meta.json']).solves.map((s) => s.id)).toEqual([1, 3, 4]);
     expect(w.history()).toHaveLength(2);
   });
 
@@ -70,7 +70,7 @@ describe('what ends up in the repo', () => {
     const files = w.files();
     expect(files['leetcode/0001-two-sum/solution.cpp']).toBeUndefined();
     expect(files['leetcode/0001-two-sum/solution.py']).toBe('print(2)\n');
-    expect(JSON.parse(files['leetcode/0001-two-sum/meta.json']!)).toMatchObject({ file: 'solution.py', latest: { id: 2, lang: 'python3' }, solves: [{ id: 1 }, { id: 2 }] });
+    expect(JSON.parse(files['leetcode/0001-two-sum/meta.json'])).toMatchObject({ file: 'solution.py', latest: { id: 2, lang: 'python3' }, solves: [{ id: 1 }, { id: 2 }] });
     expect(w.history()).toHaveLength(3);
   });
 
@@ -84,10 +84,10 @@ describe('what ends up in the repo', () => {
   it('keeps extra fields added to meta.json by hand, including non-English text', async () => {
     add(1); await run();
     const path = 'leetcode/0001-two-sum/meta.json';
-    const edited = { ...JSON.parse(w.files()[path]!), note: 'याद राख्नु' };
+    const edited = { ...JSON.parse(w.files()[path]), note: 'याद राख्नु' };
     w.outsideCommit(path, JSON.stringify(edited));
     add(2); await run();
-    expect(JSON.parse(w.files()[path]!)).toMatchObject({ note: 'याद राख्नु', latest: { id: 2 }, solves: [{ id: 1 }, { id: 2 }] });
+    expect(JSON.parse(w.files()[path])).toMatchObject({ note: 'याद राख्नु', latest: { id: 2 }, solves: [{ id: 1 }, { id: 2 }] });
   });
 
   it('accepts a LeetHub-era folder without submission ids, until the problem is solved again', async () => {
@@ -100,9 +100,9 @@ describe('what ends up in the repo', () => {
     expect(counts()).toMatchObject({ leetcode: 1, github: 1 });
     clock += 86400; w.subs.push({ id: 11, ts: clock - 60, slug: 'house-robber', status: 'Accepted' });
     await run();
-    const meta = JSON.parse(w.files()['leetcode/0198-house-robber/meta.json']!);
+    const meta = JSON.parse(w.files()['leetcode/0198-house-robber/meta.json']);
     expect(meta.latest.id).toBe(11);
-    expect(meta.solves.map((s: any) => s.id)).toEqual([10, 11]);
+    expect(meta.solves.map((s) => s.id)).toEqual([10, 11]);
   });
 
   it('moves a problem saved under the wrong number', async () => {
@@ -112,7 +112,7 @@ describe('what ends up in the repo', () => {
     await run();
     const paths = Object.keys(w.files()).filter((p) => p.startsWith('leetcode/'));
     expect(paths.sort()).toEqual(['leetcode/0746-min-cost-climbing-stairs/README.md', 'leetcode/0746-min-cost-climbing-stairs/meta.json', 'leetcode/0746-min-cost-climbing-stairs/solution.cpp']);
-    expect(JSON.parse(w.files()['leetcode/0746-min-cost-climbing-stairs/meta.json']!).note).toBe('kept');
+    expect(JSON.parse(w.files()['leetcode/0746-min-cost-climbing-stairs/meta.json']).note).toBe('kept');
   });
 });
 
@@ -143,7 +143,7 @@ describe('nothing is missed, nothing is doubled', () => {
     const next = await run();
     expect(next).toBe(clock + 30);
     expect(w.saved()).toEqual({ 'two-sum': 6 });
-    Object.assign(w.subs.find((s) => s.id === 5)!, { status: 'Accepted', pending: false });
+    Object.assign(w.subs.find((s) => s.id === 5), { status: 'Accepted', pending: false });
     await run();
     expect(w.saved()).toEqual({ 'two-sum': 6, 'house-robber': 5 });
   });
@@ -153,7 +153,7 @@ describe('nothing is missed, nothing is doubled', () => {
     for (let i = 1; i <= 45; i++) add(i, slugs[i % 5]);
     let disk = JSON.stringify(state);
     for (let stopAt = 1; stopAt <= 12; stopAt++) {
-      const s: State = JSON.parse(disk);
+      const s = JSON.parse(disk);
       let saves = 0;
       await Promise.race([
         run({ state: s, save: () => { disk = JSON.stringify(s); return ++saves >= stopAt ? new Promise(() => {}) : Promise.resolve(); } }),
@@ -187,10 +187,10 @@ describe('nothing is missed, nothing is doubled', () => {
     // Each run here is stopped at its 15th save, long before it could read a whole batch of 50.
     let stops = 0;
     while (Object.keys(w.saved()).length < 120 && stops < 60) {
-      const s: State = JSON.parse(disk);
+      const s = JSON.parse(disk);
       let saves = 0;
-      let stop!: () => void;
-      const stopped = new Promise<void>((r) => (stop = r));
+      let stop;
+      const stopped = new Promise((r) => (stop = r));
       await Promise.race([
         run({ state: s, save: () => { disk = JSON.stringify(s); if (++saves < 15) return Promise.resolve(); stop(); return new Promise(() => {}); } }),
         stopped,
@@ -207,8 +207,8 @@ describe('nothing is missed, nothing is doubled', () => {
   });
 
   it('never writes or deletes anything outside leetcode/', async () => {
-    const paths: string[] = [];
-    w.intercept = (m, url, body) => { if (m === 'POST' && url.endsWith('/git/trees')) paths.push(...body.tree.map((t: any) => t.path)); };
+    const paths = [];
+    w.intercept = (m, url, body) => { if (m === 'POST' && url.endsWith('/git/trees')) paths.push(...body.tree.map((t) => t.path)); };
     w.outsideCommit('leetcode/0747-min-cost-climbing-stairs/meta.json', JSON.stringify({ slug: 'min-cost-climbing-stairs', latest: { id: null, solvedAt: '2020-01-01T00:00:00Z' } }));
     w.outsideCommit('problems/0746-min-cost-climbing-stairs/solution.cpp', 'old');
     add(1, 'min-cost-climbing-stairs'); add(2, 'duplicate-emails', 'Accepted', { lang: 'postgresql' });
@@ -256,7 +256,7 @@ describe('nothing is missed, nothing is doubled', () => {
     const next = await run();
     expect(w.saved()).toEqual({ 'house-robber': 2 });
     expect(counts()).toMatchObject({ failed: 1 });
-    w.subs[0]!.broken = false; clock = next; await run();
+    w.subs[0].broken = false; clock = next; await run();
     expect(w.saved()).toEqual({ 'two-sum': 1, 'house-robber': 2 });
     expect(state.failures).toEqual({});
   });

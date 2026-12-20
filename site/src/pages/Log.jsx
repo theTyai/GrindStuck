@@ -8,7 +8,7 @@ import { Milestones } from '../log/Milestones';
 import { Solved } from '../log/Solved';
 import { Trends } from '../log/Trends';
 
-const valid = (d: string | null): d is string => !!d && /^\d{4}-\d{2}-\d{2}$/.test(d) && !Number.isNaN(Date.parse(d));
+const valid = (d) => !!d && /^\d{4}-\d{2}-\d{2}$/.test(d) && !Number.isNaN(Date.parse(d));
 const SINCE = new Intl.DateTimeFormat('en-US', { month: 'short', year: 'numeric', timeZone: 'UTC' });
 
 /**
@@ -30,7 +30,7 @@ export function LogPage() {
     document.title = 'GrindStuck';
   }, []);
 
-  const pick = (d: string) => setParams({ date: d }, { replace: true, preventScrollReset: true });
+  const pick = (d) => setParams({ date: d }, { replace: true, preventScrollReset: true });
 
   return (
     <article className="page wide log">

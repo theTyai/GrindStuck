@@ -1,5 +1,4 @@
-import type { CSSProperties } from 'react';
-import { colorFor, solutionUrl, type Index, type Problem } from '../data';
+import { colorFor, solutionUrl } from '../data';
 
 const TAGS = 3;
 
@@ -11,7 +10,7 @@ const CodeIcon = () => (
 );
 
 /** One problem: number, title, difficulty, its topic tags, and buttons to LeetCode and the solution on GitHub. */
-export function ProblemRow({ index, p }: { index: Index; p: Problem }) {
+export function ProblemRow({ index, p }) {
   const gh = solutionUrl(index, p);
   const more = p.topics.length - TAGS;
   return (
@@ -27,7 +26,7 @@ export function ProblemRow({ index, p }: { index: Index; p: Problem }) {
           </p>
         )}
       </div>
-      <span className="badge" style={{ '--c': colorFor(p.difficulty) } as CSSProperties}>{p.difficulty === 'Medium' ? 'Med.' : p.difficulty}</span>
+      <span className="badge" style={{ '--c': colorFor(p.difficulty) }}>{p.difficulty === 'Medium' ? 'Med.' : p.difficulty}</span>
       <span className="prow-links">
         <a className="btn" href={p.url} target="_blank" rel="noreferrer" aria-label={`${p.title} on LeetCode`}><Out />LeetCode</a>
         {gh && <a className="btn gh" href={gh} target="_blank" rel="noreferrer" aria-label={`Solution to ${p.title} on GitHub`}><CodeIcon />{p.langName || 'Code'}</a>}

@@ -4,19 +4,19 @@ import { GitHub } from '../lib/github';
 import { LeetCode } from '../lib/leetcode';
 import * as store from '../lib/store';
 import { runSync, sortOut } from '../lib/sync';
-import { emptyState } from '../lib/types';
+import { emptyState } from '../lib/state';
 
 const now = () => Math.floor(Date.now() / 1000);
-const sleep = (ms: number) => new Promise<void>((r) => setTimeout(r, ms));
-const web: typeof fetch = (...args) => fetch(...args);
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const web = (...args) => fetch(...args);
 
 export default defineBackground(() => {
-  let current: Promise<void> | null = null;
+  let current = null;
   let again = false;
-  let hint: ReturnType<typeof setTimeout> | undefined;
+  let hint;
 
   /** Only one sync runs at a time. A request that arrives during one triggers another right after it. */
-  function sync(): Promise<void> {
+  function sync() {
     if (current) {
       again = true;
       return current;
@@ -41,10 +41,10 @@ export default defineBackground(() => {
   }
 
   /** Something broke outside the sync itself. It goes to the popup, never only to a console nobody reads. */
-  async function report(e: unknown) {
+  async function report(e) {
     console.error('[GrindStuck]', e);
     const state = await store.loadState();
-    const message = (e as Error)?.message || String(e);
+    const message = e?.message || String(e);
     state.running = false;
     state.error = { kind: 'other', message: `Unexpected error: ${message}`, tries: (state.error?.tries ?? 0) + 1, nextAt: now() + 60, step: state.step || 'Starting the sync', at: now() };
     await store.saveState(state);
@@ -88,7 +88,7 @@ export default defineBackground(() => {
     if (next) await wakeAt(next);
   }
 
-  const wakeAt = (ts: number) => browser.alarms.create('wake', { when: Math.max(ts, now() + 5) * 1000 });
+  const wakeAt = (ts) => browser.alarms.create('wake', { when: Math.max(ts, now() + 5) * 1000 });
 
   async function badge() {
     const [config, state, holds] = await Promise.all([store.loadConfig(), store.loadState(), store.loadHolds()]);
@@ -106,7 +106,7 @@ export default defineBackground(() => {
   /** LeetCode only answers requests that come from its own site, so ours are labelled that way. */
   async function allowLeetCodeRequests() {
     const self = new URL(browser.runtime.getURL('/popup.html')).hostname;
-    const set = (header: string, value: string) => ({ header, operation: 'set' as const, value });
+    const set = (header, value) => ({ header, operation: 'set', value });
     await browser.declarativeNetRequest.updateSessionRules({
       removeRuleIds: [1],
       addRules: [{
@@ -156,7 +156,7 @@ export default defineBackground(() => {
   });
 
   // 4. The buttons.
-  browser.runtime.onMessage.addListener((message: store.Message) => {
+  browser.runtime.onMessage.addListener((message) => {
     void (async () => {
       if (message.type === 'import') {
         const config = await store.loadConfig();
