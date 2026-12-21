@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 100,
+  "slug": "same-tree",
+  "title": "Same Tree",
+  "url": "https://leetcode.com/problems/same-tree/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Tree",
+      "slug": "tree"
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search"
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree"
+    }
+  ],
+  "acceptance": 68.4,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2222020723,
+    "solvedAt": "2026-12-21T16:53:20Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "12.8 MB",
+    "memoryBytes": 12768000,
+    "memoryBeats": 70.42
+  },
+  "solves": [
+    {
+      "id": 2222020723,
+      "solvedAt": "2026-12-21T16:53:20Z"
+    }
+  ]
+}
