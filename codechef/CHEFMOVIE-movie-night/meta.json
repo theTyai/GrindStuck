@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "CHEFMOVIE",
+  "contest": "DSAMONDAY008",
+  "slug": "movie-night",
+  "title": "Movie Night",
+  "url": "https://www.codechef.com/problems/CHEFMOVIE",
+  "rating": null,
+  "topics": [],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1293105045,
+    "solvedAt": "2026-06-22T13:39:41Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.8M",
+    "memoryBytes": 3984589
+  },
+  "solves": [
+    {
+      "id": 1293105045,
+      "solvedAt": "2026-06-22T13:39:00Z"
+    }
+  ]
+}

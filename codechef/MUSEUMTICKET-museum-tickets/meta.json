@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "MUSEUMTICKET",
+  "contest": "START268C",
+  "slug": "museum-tickets",
+  "title": "Museum Tickets",
+  "url": "https://www.codechef.com/problems/MUSEUMTICKET",
+  "rating": 704,
+  "topics": [
+    {
+      "name": "cakewalk",
+      "slug": "cakewalk"
+    },
+    {
+      "name": "start268",
+      "slug": "start268"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1407313041,
+    "solvedAt": "2026-12-09T14:39:18Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.8M",
+    "memoryBytes": 3984589
+  },
+  "solves": [
+    {
+      "id": 1407313041,
+      "solvedAt": "2026-12-09T14:39:00Z"
+    }
+  ]
+}

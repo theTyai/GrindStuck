@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "HP18",
+  "contest": "PRACTICE",
+  "slug": "lucky-number-game",
+  "title": "Lucky Number Game",
+  "url": "https://www.codechef.com/problems/HP18",
+  "rating": 1500,
+  "topics": [
+    {
+      "name": "Basic Math",
+      "slug": "basic-math"
+    },
+    {
+      "name": "Mathematics",
+      "slug": "mathematics"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1284863473,
+    "solvedAt": "2026-06-02T17:58:16Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.07 s",
+    "runtimeMs": 70,
+    "memory": "3.6M",
+    "memoryBytes": 3774874
+  },
+  "solves": [
+    {
+      "id": 1284863473,
+      "solvedAt": "2026-06-02T17:58:00Z"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "SUMREDUCTION",
+  "contest": "START241C",
+  "slug": "sum-reduction",
+  "title": "Sum Reduction",
+  "url": "https://www.codechef.com/problems/SUMREDUCTION",
+  "rating": 1027,
+  "topics": [
+    {
+      "name": "start241",
+      "slug": "start241"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1285361172,
+    "solvedAt": "2026-06-03T14:40:56Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.6M",
+    "memoryBytes": 3774874
+  },
+  "solves": [
+    {
+      "id": 1285361172,
+      "solvedAt": "2026-06-03T14:40:00Z"
+    }
+  ]
+}

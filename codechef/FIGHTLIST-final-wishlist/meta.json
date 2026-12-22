@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "FIGHTLIST",
+  "contest": "START269B",
+  "slug": "final-wishlist",
+  "title": "Final Wishlist",
+  "url": "https://www.codechef.com/problems/FIGHTLIST",
+  "rating": 1796,
+  "topics": [
+    {
+      "name": "simple",
+      "slug": "simple"
+    },
+    {
+      "name": "start269",
+      "slug": "start269"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1410122295,
+    "solvedAt": "2026-12-16T15:25:55Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.03 s",
+    "runtimeMs": 30,
+    "memory": "4.7M",
+    "memoryBytes": 4928307
+  },
+  "solves": [
+    {
+      "id": 1410121619,
+      "solvedAt": "2026-12-16T15:25:00Z"
+    },
+    {
+      "id": 1410122295,
+      "solvedAt": "2026-12-16T15:25:00Z"
+    }
+  ]
+}

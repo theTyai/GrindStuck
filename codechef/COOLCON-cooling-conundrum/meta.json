@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "COOLCON",
+  "contest": "START245C",
+  "slug": "cooling-conundrum",
+  "title": "Cooling Conundrum",
+  "url": "https://www.codechef.com/problems/COOLCON",
+  "rating": 608,
+  "topics": [
+    {
+      "name": "cakewalk",
+      "slug": "cakewalk"
+    },
+    {
+      "name": "start245",
+      "slug": "start245"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1298182287,
+    "solvedAt": "2026-07-01T14:36:05Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.6M",
+    "memoryBytes": 3774874
+  },
+  "solves": [
+    {
+      "id": 1298182287,
+      "solvedAt": "2026-07-01T14:36:00Z"
+    }
+  ]
+}

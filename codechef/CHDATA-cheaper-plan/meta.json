@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "CHDATA",
+  "contest": "DSAMONDAY032",
+  "slug": "cheaper-plan",
+  "title": "Cheaper Plan",
+  "url": "https://www.codechef.com/problems/CHDATA",
+  "rating": 432,
+  "topics": [],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1406458052,
+    "solvedAt": "2026-12-07T13:52:47Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.7M",
+    "memoryBytes": 3879731
+  },
+  "solves": [
+    {
+      "id": 1406458052,
+      "solvedAt": "2026-12-07T13:52:00Z"
+    }
+  ]
+}

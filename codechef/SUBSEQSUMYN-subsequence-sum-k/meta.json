@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "SUBSEQSUMYN",
+  "contest": "DSAMONDAY008",
+  "slug": "subsequence-sum-k",
+  "title": "Subsequence Sum K",
+  "url": "https://www.codechef.com/problems/SUBSEQSUMYN",
+  "rating": 1150,
+  "topics": [],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1293125342,
+    "solvedAt": "2026-06-22T14:15:56Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.7M",
+    "memoryBytes": 3879731
+  },
+  "solves": [
+    {
+      "id": 1293125342,
+      "solvedAt": "2026-06-22T14:15:00Z"
+    }
+  ]
+}

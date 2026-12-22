@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "MARBLECOLL",
+  "contest": "START268C",
+  "slug": "marble-collection",
+  "title": "Marble Collection",
+  "url": "https://www.codechef.com/problems/MARBLECOLL",
+  "rating": 1058,
+  "topics": [
+    {
+      "name": "cakewalk",
+      "slug": "cakewalk"
+    },
+    {
+      "name": "start268",
+      "slug": "start268"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1407330590,
+    "solvedAt": "2026-12-09T14:50:13Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.8M",
+    "memoryBytes": 3984589
+  },
+  "solves": [
+    {
+      "id": 1407330590,
+      "solvedAt": "2026-12-09T14:50:00Z"
+    }
+  ]
+}

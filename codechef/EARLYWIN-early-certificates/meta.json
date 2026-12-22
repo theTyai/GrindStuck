@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "EARLYWIN",
+  "contest": "START242C",
+  "slug": "early-certificates",
+  "title": "Early Certificates",
+  "url": "https://www.codechef.com/problems/EARLYWIN",
+  "rating": 595,
+  "topics": [
+    {
+      "name": "cakewalk",
+      "slug": "cakewalk"
+    },
+    {
+      "name": "start242",
+      "slug": "start242"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1287939572,
+    "solvedAt": "2026-06-10T14:34:30Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.4M",
+    "memoryBytes": 3565158
+  },
+  "solves": [
+    {
+      "id": 1287939572,
+      "solvedAt": "2026-06-10T14:34:00Z"
+    }
+  ]
+}

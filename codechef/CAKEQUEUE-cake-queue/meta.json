@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "CAKEQUEUE",
+  "contest": "START268C",
+  "slug": "cake-queue",
+  "title": "Cake Queue",
+  "url": "https://www.codechef.com/problems/CAKEQUEUE",
+  "rating": 1194,
+  "topics": [
+    {
+      "name": "simple",
+      "slug": "simple"
+    },
+    {
+      "name": "sorting",
+      "slug": "sorting"
+    },
+    {
+      "name": "start268",
+      "slug": "start268"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1407386254,
+    "solvedAt": "2026-12-09T15:32:33Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.16 s",
+    "runtimeMs": 160,
+    "memory": "4.8M",
+    "memoryBytes": 5033165
+  },
+  "solves": [
+    {
+      "id": 1407386254,
+      "solvedAt": "2026-12-09T15:32:00Z"
+    }
+  ]
+}

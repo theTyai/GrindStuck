@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "CITYORDER",
+  "contest": "START269B",
+  "slug": "circular-commute",
+  "title": "Circular Commute",
+  "url": "https://www.codechef.com/problems/CITYORDER",
+  "rating": 1630,
+  "topics": [
+    {
+      "name": "easy",
+      "slug": "easy"
+    },
+    {
+      "name": "start269",
+      "slug": "start269"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1410169192,
+    "solvedAt": "2026-12-16T16:04:54Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.04 s",
+    "runtimeMs": 40,
+    "memory": "6.3M",
+    "memoryBytes": 6606029
+  },
+  "solves": [
+    {
+      "id": 1410169192,
+      "solvedAt": "2026-12-16T16:04:00Z"
+    }
+  ]
+}

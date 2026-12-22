@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "BADGEMAX",
+  "contest": "START269B",
+  "slug": "anonymous-badges",
+  "title": "Anonymous Badges",
+  "url": "https://www.codechef.com/problems/BADGEMAX",
+  "rating": 1121,
+  "topics": [
+    {
+      "name": "cakewalk",
+      "slug": "cakewalk"
+    },
+    {
+      "name": "start269",
+      "slug": "start269"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1410052399,
+    "solvedAt": "2026-12-16T14:38:18Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.8M",
+    "memoryBytes": 3984589
+  },
+  "solves": [
+    {
+      "id": 1410052399,
+      "solvedAt": "2026-12-16T14:38:00Z"
+    }
+  ]
+}

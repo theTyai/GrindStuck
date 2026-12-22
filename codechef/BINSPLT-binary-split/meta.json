@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "BINSPLT",
+  "contest": "START251C",
+  "slug": "binary-split",
+  "title": "Binary Split",
+  "url": "https://www.codechef.com/problems/BINSPLT",
+  "rating": 1630,
+  "topics": [
+    {
+      "name": "simple",
+      "slug": "simple"
+    },
+    {
+      "name": "start251",
+      "slug": "start251"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1341069901,
+    "solvedAt": "2026-08-12T16:26:25Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.03 s",
+    "runtimeMs": 30,
+    "memory": "3.9M",
+    "memoryBytes": 4089446
+  },
+  "solves": [
+    {
+      "id": 1341069901,
+      "solvedAt": "2026-08-12T16:26:00Z"
+    }
+  ]
+}

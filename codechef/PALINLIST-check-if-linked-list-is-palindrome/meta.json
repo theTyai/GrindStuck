@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "PALINLIST",
+  "contest": "DSAMONDAY008",
+  "slug": "check-if-linked-list-is-palindrome",
+  "title": "Check if Linked List is Palindrome",
+  "url": "https://www.codechef.com/problems/PALINLIST",
+  "rating": 1250,
+  "topics": [],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1293112372,
+    "solvedAt": "2026-06-22T13:54:37Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.01 s",
+    "runtimeMs": 10,
+    "memory": "6.8M",
+    "memoryBytes": 7130317
+  },
+  "solves": [
+    {
+      "id": 1293112372,
+      "solvedAt": "2026-06-22T13:54:00Z"
+    }
+  ]
+}

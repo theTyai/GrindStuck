@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "EXPLOSIVES",
+  "contest": "START268C",
+  "slug": "explosives",
+  "title": "Explosives",
+  "url": "https://www.codechef.com/problems/EXPLOSIVES",
+  "rating": 1594,
+  "topics": [
+    {
+      "name": "dynamic-programming",
+      "slug": "dynamic-programming"
+    },
+    {
+      "name": "easy",
+      "slug": "easy"
+    },
+    {
+      "name": "start268",
+      "slug": "start268"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1407381098,
+    "solvedAt": "2026-12-09T15:28:09Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.12 s",
+    "runtimeMs": 120,
+    "memory": "5.6M",
+    "memoryBytes": 5872026
+  },
+  "solves": [
+    {
+      "id": 1407381098,
+      "solvedAt": "2026-12-09T15:28:00Z"
+    }
+  ]
+}

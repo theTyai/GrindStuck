@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "EQMNG",
+  "contest": "START242C",
+  "slug": "eventually-equal",
+  "title": "Eventually Equal",
+  "url": "https://www.codechef.com/problems/EQMNG",
+  "rating": 1287,
+  "topics": [
+    {
+      "name": "simple",
+      "slug": "simple"
+    },
+    {
+      "name": "start242",
+      "slug": "start242"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1287979205,
+    "solvedAt": "2026-06-10T14:57:45Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.25 s",
+    "runtimeMs": 250,
+    "memory": "3.5M",
+    "memoryBytes": 3670016
+  },
+  "solves": [
+    {
+      "id": 1287979205,
+      "solvedAt": "2026-06-10T14:57:00Z"
+    }
+  ]
+}

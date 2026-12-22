@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "WHIPLASH",
+  "contest": "START269B",
+  "slug": "faster",
+  "title": "Faster!",
+  "url": "https://www.codechef.com/problems/WHIPLASH",
+  "rating": 1354,
+  "topics": [
+    {
+      "name": "simple",
+      "slug": "simple"
+    },
+    {
+      "name": "start269",
+      "slug": "start269"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1410083120,
+    "solvedAt": "2026-12-16T14:58:23Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.05 s",
+    "runtimeMs": 50,
+    "memory": "6.2M",
+    "memoryBytes": 6501171
+  },
+  "solves": [
+    {
+      "id": 1410083120,
+      "solvedAt": "2026-12-16T14:58:00Z"
+    }
+  ]
+}

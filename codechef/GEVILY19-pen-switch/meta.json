@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "GEVILY19",
+  "contest": "DSAMONDAY032",
+  "slug": "pen-switch",
+  "title": "Pen Switch",
+  "url": "https://www.codechef.com/problems/GEVILY19",
+  "rating": null,
+  "topics": [],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1406461034,
+    "solvedAt": "2026-12-07T13:57:58Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.04 s",
+    "runtimeMs": 40,
+    "memory": "3.8M",
+    "memoryBytes": 3984589
+  },
+  "solves": [
+    {
+      "id": 1406461034,
+      "solvedAt": "2026-12-07T13:57:00Z"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "WALK",
+  "contest": "PRACTICE",
+  "slug": "walk",
+  "title": "Walk",
+  "url": "https://www.codechef.com/problems/WALK",
+  "rating": 1247,
+  "topics": [
+    {
+      "name": "ad-hoc",
+      "slug": "ad-hoc"
+    },
+    {
+      "name": "Algorithms",
+      "slug": "algorithms"
+    },
+    {
+      "name": "Constructive",
+      "slug": "constructive"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1283879133,
+    "solvedAt": "2026-05-31T18:47:54Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.06 s",
+    "runtimeMs": 60,
+    "memory": "3.9M",
+    "memoryBytes": 4089446
+  },
+  "solves": [
+    {
+      "id": 1283879133,
+      "solvedAt": "2026-05-31T18:47:00Z"
+    }
+  ]
+}

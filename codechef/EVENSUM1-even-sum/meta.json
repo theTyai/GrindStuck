@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "EVENSUM1",
+  "contest": "START241C",
+  "slug": "even-sum",
+  "title": "Even Sum",
+  "url": "https://www.codechef.com/problems/EVENSUM1",
+  "rating": 607,
+  "topics": [
+    {
+      "name": "start241",
+      "slug": "start241"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1285350784,
+    "solvedAt": "2026-06-03T14:35:46Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.5M",
+    "memoryBytes": 3670016
+  },
+  "solves": [
+    {
+      "id": 1285350784,
+      "solvedAt": "2026-06-03T14:35:00Z"
+    }
+  ]
+}

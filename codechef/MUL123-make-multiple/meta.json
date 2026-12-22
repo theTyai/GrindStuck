@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "MUL123",
+  "contest": "START251C",
+  "slug": "make-multiple",
+  "title": "Make Multiple",
+  "url": "https://www.codechef.com/problems/MUL123",
+  "rating": 959,
+  "topics": [
+    {
+      "name": "cakewalk",
+      "slug": "cakewalk"
+    },
+    {
+      "name": "start251",
+      "slug": "start251"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1340774640,
+    "solvedAt": "2026-08-12T14:42:11Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.5M",
+    "memoryBytes": 3670016
+  },
+  "solves": [
+    {
+      "id": 1340774640,
+      "solvedAt": "2026-08-12T14:42:00Z"
+    }
+  ]
+}

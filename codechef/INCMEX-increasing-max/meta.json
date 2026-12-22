@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "INCMEX",
+  "contest": "START268C",
+  "slug": "increasing-max",
+  "title": "Increasing Max",
+  "url": "https://www.codechef.com/problems/INCMEX",
+  "rating": 1504,
+  "topics": [
+    {
+      "name": "easy",
+      "slug": "easy"
+    },
+    {
+      "name": "stack",
+      "slug": "stack"
+    },
+    {
+      "name": "start268",
+      "slug": "start268"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1407402747,
+    "solvedAt": "2026-12-09T15:46:58Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.06 s",
+    "runtimeMs": 60,
+    "memory": "4.8M",
+    "memoryBytes": 5033165
+  },
+  "solves": [
+    {
+      "id": 1407402747,
+      "solvedAt": "2026-12-09T15:46:00Z"
+    }
+  ]
+}

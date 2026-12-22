@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "DSACPR66",
+  "contest": "DSAMONDAY008",
+  "slug": "find-smallest-and-largest-numbers",
+  "title": "Find smallest and largest numbers",
+  "url": "https://www.codechef.com/problems/DSACPR66",
+  "rating": 650,
+  "topics": [],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1293125965,
+    "solvedAt": "2026-06-22T14:17:01Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.01 s",
+    "runtimeMs": 10,
+    "memory": "3.8M",
+    "memoryBytes": 3984589
+  },
+  "solves": [
+    {
+      "id": 1293125965,
+      "solvedAt": "2026-06-22T14:17:00Z"
+    }
+  ]
+}

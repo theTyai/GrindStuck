@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "STSUM",
+  "contest": "DSAMONDAY032",
+  "slug": "subtree-sum",
+  "title": "Subtree Sum",
+  "url": "https://www.codechef.com/problems/STSUM",
+  "rating": 1450,
+  "topics": [],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1406471269,
+    "solvedAt": "2026-12-07T14:17:34Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.06 s",
+    "runtimeMs": 60,
+    "memory": "10.1M",
+    "memoryBytes": 10590618
+  },
+  "solves": [
+    {
+      "id": 1406471269,
+      "solvedAt": "2026-12-07T14:17:00Z"
+    }
+  ]
+}

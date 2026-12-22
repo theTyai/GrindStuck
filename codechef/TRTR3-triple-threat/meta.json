@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "TRTR3",
+  "contest": "START245C",
+  "slug": "triple-threat",
+  "title": "Triple Threat",
+  "url": "https://www.codechef.com/problems/TRTR3",
+  "rating": 1479,
+  "topics": [
+    {
+      "name": "simple",
+      "slug": "simple"
+    },
+    {
+      "name": "start245",
+      "slug": "start245"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1298243666,
+    "solvedAt": "2026-07-01T15:12:55Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.12 s",
+    "runtimeMs": 120,
+    "memory": "3.7M",
+    "memoryBytes": 3879731
+  },
+  "solves": [
+    {
+      "id": 1298243666,
+      "solvedAt": "2026-07-01T15:12:00Z"
+    }
+  ]
+}

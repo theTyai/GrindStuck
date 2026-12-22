@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "EQEXCH",
+  "contest": "START245C",
+  "slug": "equivalent-exchange",
+  "title": "Equivalent Exchange",
+  "url": "https://www.codechef.com/problems/EQEXCH",
+  "rating": 1019,
+  "topics": [
+    {
+      "name": "cakewalk",
+      "slug": "cakewalk"
+    },
+    {
+      "name": "start245",
+      "slug": "start245"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1298192620,
+    "solvedAt": "2026-07-01T14:41:09Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.8M",
+    "memoryBytes": 3984589
+  },
+  "solves": [
+    {
+      "id": 1298192620,
+      "solvedAt": "2026-07-01T14:41:00Z"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "CHOCGM",
+  "contest": "START251C",
+  "slug": "chocolate-game",
+  "title": "Chocolate Game",
+  "url": "https://www.codechef.com/problems/CHOCGM",
+  "rating": 1320,
+  "topics": [
+    {
+      "name": "simple",
+      "slug": "simple"
+    },
+    {
+      "name": "start251",
+      "slug": "start251"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1340845085,
+    "solvedAt": "2026-08-12T15:03:14Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.6M",
+    "memoryBytes": 3774874
+  },
+  "solves": [
+    {
+      "id": 1340841480,
+      "solvedAt": "2026-08-12T15:02:00Z"
+    },
+    {
+      "id": 1340845085,
+      "solvedAt": "2026-08-12T15:03:00Z"
+    }
+  ]
+}
