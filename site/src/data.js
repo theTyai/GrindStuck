@@ -1,4 +1,5 @@
 import { use } from 'react';
+import { useSearchParams } from 'react-router';
 import { dayIn } from './day.js';
 
 const base = import.meta.env.BASE_URL;
@@ -20,11 +21,68 @@ let index;
  */
 export const useIndex = () => use((index ??= load('data/index.json').then((i) => ({ ...i, today: dayIn(new Date(), i.timeZone) }))));
 
-export const DIFFICULTIES = ['Easy', 'Medium', 'Hard'];
-/** LeetCode's own difficulty colours. */
-const DIFFICULTY_COLOR = { Easy: '#1cbaba', Medium: '#ffb700', Hard: '#f63737' };
-export const colorFor = (d) => DIFFICULTY_COLOR[d] ?? '#8a8a8a';
-const rank = (p) => ({ Easy: 0, Medium: 1, Hard: 2 })[p.difficulty] ?? 3;
+export const PLATFORMS = { leetcode: 'LeetCode', codeforces: 'Codeforces', codechef: 'CodeChef' };
+const views = new Map();
+/**
+ * What the page shows: the whole index, or one platform of it, picked with ?platform=. `platforms` lists those
+ * that have problems, and `platform` is the picked one, or null for all.
+ */
+export function useView() {
+  const index = useIndex();
+  const [params] = useSearchParams();
+  const platforms = Object.keys(PLATFORMS).filter((k) => index.problems.some((p) => p.platform === k));
+  const asked = params.get('platform');
+  const platform = platforms.length > 1 && platforms.includes(asked) ? asked : null;
+  const key = platform ?? 'all';
+  // One object per choice, because the counts below are kept per object.
+  if (!views.has(key)) {
+    const problems = index.problems.filter((p) => !platform || p.platform === platform);
+    views.set(key, { ...index, problems, platforms, platform, levels: levelsOf(problems) });
+  }
+  return views.get(key);
+}
+
+/** LeetCode's own difficulties and colours, then ratings in greys. `text` is for words, where the fill is too dark. */
+const LEVELS = {
+  Easy: { color: '#1cbaba' },
+  Medium: { color: '#ffb700', short: 'Med.' },
+  Hard: { color: '#f63737' },
+  Rated: { color: '#8a8a8a' },
+  'Under 1000': { color: '#6b6b6b', short: '<1000', text: '#8f8f8f' },
+  '1000–1399': { color: '#969696' },
+  '1400–1899': { color: '#c4c4c4' },
+  '1900 and up': { color: '#f2f2f2', short: '1900+' },
+  Unrated: { color: '#3d3d3d', text: '#8f8f8f' },
+};
+const DIFFICULTIES = ['Easy', 'Medium', 'Hard'];
+const BANDS = ['Under 1000', '1000–1399', '1400–1899', '1900 and up'];
+const bandOf = ({ rating }) => (!rating ? 'Unrated' : rating < 1000 ? BANDS[0] : rating < 1400 ? BANDS[1] : rating < 1900 ? BANDS[2] : BANDS[3]);
+
+/**
+ * How a set of problems is split by difficulty. LeetCode has Easy, Medium and Hard; Codeforces and CodeChef
+ * have ratings, shown in bands. Together, everything with a rating site behind it is one part, "Rated",
+ * because a rating can't be turned into a LeetCode difficulty.
+ */
+function levelsOf(problems) {
+  const leetcode = problems.some((p) => p.platform === 'leetcode');
+  const rated = problems.some((p) => p.platform !== 'leetcode');
+  const names = !rated ? DIFFICULTIES : leetcode ? [...DIFFICULTIES, 'Rated'] : BANDS;
+  const of = (p) => (p.platform === 'leetcode' ? p.difficulty : leetcode ? 'Rated' : bandOf(p));
+  const extra = problems.some((p) => !names.includes(of(p)));
+  const list = [...names, ...(extra ? ['Unrated'] : [])].map((name) => ({ name, short: name, text: LEVELS[name].color, ...LEVELS[name] }));
+  return { list, of: (p) => (names.includes(of(p)) ? of(p) : 'Unrated') };
+}
+
+/** The words and colour of one problem's own difficulty or rating. */
+export function badgeOf(p) {
+  if (p.platform !== 'leetcode') return { label: p.rating ? String(p.rating) : '—', color: '#c4c4c4', title: p.rating ? `${PLATFORMS[p.platform]} rating ${p.rating}` : 'No rating yet' };
+  const level = LEVELS[p.difficulty];
+  return { label: level?.short ?? p.difficulty, color: level?.color ?? '#8a8a8a' };
+}
+
+/** Easier first. Ratings are placed roughly among LeetCode's difficulties, for the order only. */
+const rank = (p) => (p.platform === 'leetcode' ? ({ Easy: 0, Medium: 1, Hard: 2 })[p.difficulty] ?? 3 : !p.rating ? 3 : p.rating < 1200 ? 0 : p.rating < 1900 ? 1 : 2);
+const easierFirst = (a, b) => rank(a) - rank(b) || (a.rating ?? 0) - (b.rating ?? 0) || a.id.localeCompare(b.id, 'en', { numeric: true });
 
 /**
  * Topic groves. A problem joins the first family any of its topics belongs to,
@@ -43,12 +101,15 @@ const FAMILIES = [
   { name: 'Windows & Pointers', topics: ['Sliding Window', 'Two Pointers'] },
   { name: 'Prefix Sums', topics: ['Prefix Sum'] },
   { name: 'Bits', topics: ['Bit Manipulation', 'Bitmask'] },
+  { name: 'Games', topics: ['Games', 'Game Theory'] },
+  { name: 'Constructive', topics: ['Constructive Algorithms'] },
   { name: 'Greedy', topics: ['Greedy'] },
   { name: 'Hashing', topics: ['Hash Table', 'Counting', 'Hash Function'] },
   { name: 'Math', topics: ['Math', 'Number Theory', 'Geometry', 'Combinatorics', 'Probability and Statistics'] },
   { name: 'Strings', topics: ['String', 'String Matching'] },
   { name: 'Sorting', topics: ['Sorting', 'Counting Sort', 'Bucket Sort', 'Merge Sort'] },
-  { name: 'Simulation', topics: ['Simulation', 'Matrix'] },
+  { name: 'Brute Force', topics: ['Brute Force', 'Enumeration'] },
+  { name: 'Implementation', topics: ['Implementation', 'Simulation', 'Matrix'] },
   { name: 'Arrays', topics: ['Array'] },
 ];
 const familyByTopic = new Map(FAMILIES.flatMap((f) => f.topics.map((t) => [t, f.name])));
@@ -70,7 +131,7 @@ export function topicGroups(index) {
   if (known) return known;
   const by = new Map();
   for (const p of index.problems) by.set(familyOf(p), [...(by.get(familyOf(p)) ?? []), p]);
-  const out = [...by].map(([name, problems]) => ({ name, problems: problems.sort((a, b) => rank(a) - rank(b) || a.number - b.number) }))
+  const out = [...by].map(([name, problems]) => ({ name, problems: problems.sort((a, b) => easierFirst(a, b)) }))
     .sort((a, b) => b.problems.length - a.problems.length || a.name.localeCompare(b.name));
   groupCache.set(index, out);
   return out;
@@ -84,14 +145,14 @@ export function solvedDays(index) {
   const by = new Map();
   for (const p of index.problems) for (const d of p.days) by.set(d, [...(by.get(d) ?? []), p]);
   const out = [...by].sort((a, b) => b[0].localeCompare(a[0]))
-    .map(([date, ps]) => ({ date, problems: ps.sort((a, b) => rank(a) - rank(b) || a.number - b.number), mix: countMix(ps) }));
+    .map(([date, ps]) => ({ date, problems: ps.sort((a, b) => easierFirst(a, b)), mix: countMix(index, ps) }));
   dayCache.set(index, out);
   return out;
 }
 
-export function countMix(ps) {
-  const m = { Easy: 0, Medium: 0, Hard: 0 };
-  for (const p of ps) m[p.difficulty] = (m[p.difficulty] ?? 0) + 1;
+export function countMix(index, ps) {
+  const m = Object.fromEntries(index.levels.list.map((l) => [l.name, 0]));
+  for (const p of ps) m[index.levels.of(p)]++;
   return m;
 }
 
@@ -130,11 +191,11 @@ export function streaks(index) {
   return { current, longest, active: days.length };
 }
 
-/** LeetCode topic tags by how many problems carry them, most first. */
+/** Topics by how many problems carry them, most first. */
 export function topicCounts(index) {
   const by = new Map();
   for (const p of index.problems) for (const t of p.topics) by.set(t, [...(by.get(t) ?? []), p]);
-  return [...by].map(([topic, ps]) => ({ topic, count: ps.length, mix: countMix(ps) }))
+  return [...by].map(([topic, ps]) => ({ topic, count: ps.length, mix: countMix(index, ps) }))
     .sort((a, b) => b.count - a.count || a.topic.localeCompare(b.topic));
 }
 
@@ -144,7 +205,7 @@ export function monthTotals(index) {
   const first = days.at(-1)?.date.slice(0, 7) ?? index.today.slice(0, 7);
   const out = [];
   for (let m = first; m <= index.today.slice(0, 7); ) {
-    out.push({ month: m, total: 0, mix: { Easy: 0, Medium: 0, Hard: 0 }, active: 0 });
+    out.push({ month: m, total: 0, mix: countMix(index, []), active: 0 });
     const y = +m.slice(0, 4), mo = +m.slice(5, 7);
     m = mo === 12 ? `${y + 1}-01` : `${y}-${String(mo + 1).padStart(2, '0')}`;
   }
@@ -155,7 +216,7 @@ export function monthTotals(index) {
     o.active++;
     for (const p of d.problems) {
       o.total++;
-      o.mix[p.difficulty] = (o.mix[p.difficulty] ?? 0) + 1;
+      o.mix[index.levels.of(p)]++;
     }
   }
   return out;

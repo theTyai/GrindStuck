@@ -1,11 +1,12 @@
 import { useEffect } from 'react';
 import { Navigate, useSearchParams } from 'react-router';
-import { byDate, countMix, solvedDays, useIndex } from '../data';
+import { byDate, countMix, solvedDays, useView } from '../data';
 import { DayList } from '../log/DayList';
 import { Heatmap } from '../log/Heatmap';
 import { Learning } from '../log/Learning';
 import { Milestones } from '../log/Milestones';
 import { Solved } from '../log/Solved';
+import { Empty, PlatformFilter } from '../log/PlatformFilter';
 import { Trends } from '../log/Trends';
 
 const valid = (d) => !!d && /^\d{4}-\d{2}-\d{2}$/.test(d) && !Number.isNaN(Date.parse(d));
@@ -17,7 +18,7 @@ const SINCE = new Intl.DateTimeFormat('en-US', { month: 'short', year: 'numeric'
  * Everything comes from the same index; the picked date lives in ?date=.
  */
 export function LogPage() {
-  const index = useIndex();
+  const index = useView();
   const map = byDate(index);
   const days = solvedDays(index); // newest first
   const [params, setParams] = useSearchParams();
@@ -30,14 +31,17 @@ export function LogPage() {
     document.title = 'GrindStuck';
   }, []);
 
-  const pick = (d) => setParams({ date: d }, { replace: true, preventScrollReset: true });
+  const pick = (d) => setParams({ ...(index.platform && { platform: index.platform }), date: d }, { replace: true, preventScrollReset: true });
+
+  if (!index.problems.length) return <Empty />;
 
   return (
     <article className="page wide log">
+      <PlatformFilter view={index} />
       <Milestones index={index} />
       <div className="log-top">
         <section className="panel solved-panel" aria-label="Problems solved">
-          <Solved mix={countMix(index.problems)} />
+          <Solved key={index.platform} levels={index.levels.list} mix={countMix(index, index.problems)} />
         </section>
         <DayList index={index} date={date} day={map.get(date)} />
       </div>
@@ -46,7 +50,7 @@ export function LogPage() {
           <h2 id="base-h">Activity</h2>
           <p><b>{index.problems.length}</b> problems on <b>{days.length}</b> days since {SINCE.format(new Date(`${first}T00:00:00Z`))}</p>
         </header>
-        <Heatmap byDate={map} first={first} today={index.today} timeZone={index.timeZone} selected={date} onPick={pick} />
+        <Heatmap byDate={map} levels={index.levels.list} leetcode={index.problems.some((p) => p.platform === 'leetcode')} first={first} today={index.today} timeZone={index.timeZone} selected={date} onPick={pick} />
       </section>
       <div className="log-insights">
         <Learning index={index} />

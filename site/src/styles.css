@@ -60,9 +60,9 @@ h1, h2 { margin: 0; font-weight: 650; letter-spacing: -0.01em; }
 .ms-unit { color: var(--soft); font-size: 13px; }
 
 /* Solved counts beside the picked day. */
-.log-top { display: grid; grid-template-columns: minmax(300px, 0.9fr) minmax(0, 2.1fr); gap: inherit; align-items: stretch; }
+.log-top { display: grid; grid-template-columns: minmax(330px, 0.9fr) minmax(0, 2.1fr); gap: inherit; align-items: stretch; }
 .solved-panel { display: grid; }
-.solved { display: flex; align-items: center; justify-content: center; gap: clamp(24px, 2.6vw, 44px); padding: 24px; }
+.solved { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: clamp(24px, 2.6vw, 44px); padding: 24px; }
 .solved-ring { position: relative; width: clamp(150px, 12vw, 200px); flex: none; }
 .solved-ring svg { display: block; width: 100%; }
 .ring-track { fill: none; stroke: var(--raise); stroke-width: 6; stroke-linecap: round; }
@@ -114,7 +114,7 @@ h1, h2 { margin: 0; font-weight: 650; letter-spacing: -0.01em; }
 .tags span { font-size: 11.5px; color: var(--soft); background: #161616; border: 1px solid var(--line); border-radius: 6px; padding: 0 7px; line-height: 19px; }
 .tags .more { color: var(--dim); }
 .badge { color: var(--c); font-size: 12.5px; font-weight: 600; text-align: right; }
-.prow-links { display: flex; gap: 8px; }
+.prow-links { display: flex; flex-wrap: wrap; gap: 8px; }
 .btn { display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; font-weight: 500; text-decoration: none; color: var(--ink); background: #151515; border: 1px solid var(--line-2); border-radius: 8px; padding: 5px 10px; transition: background .15s, border-color .15s; white-space: nowrap; }
 .btn svg { width: 13px; height: 13px; color: var(--soft); }
 .btn:hover { background: #1f1f1f; border-color: #3a3a3a; }
@@ -176,8 +176,8 @@ button.heat-cell.sel { outline: 2px solid var(--ink); outline-offset: 1px; }
 .text-btn { margin-top: 14px; background: none; border: 0; padding: 4px 0; color: var(--soft); font: inherit; font-size: 13px; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
 .text-btn:hover { color: var(--ink); }
 
-.keys { display: flex; gap: 14px; }
-.keys span { display: inline-flex; align-items: center; gap: 6px; }
+.keys { display: flex; flex-wrap: wrap; gap: 4px 14px; }
+.keys span { white-space: nowrap; display: inline-flex; align-items: center; gap: 6px; }
 .keys i { width: 9px; height: 9px; border-radius: 3px; }
 .trend-read { display: flex; flex-wrap: wrap; gap: 4px 12px; min-height: 22px; margin: -6px 0 12px; color: var(--dim); font-size: 13px; }
 .trend-read b { color: var(--ink); font-weight: 600; }
@@ -208,10 +208,11 @@ button.heat-cell.sel { outline: 2px solid var(--ink); outline-offset: 1px; }
   .milestones { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .ms:nth-child(4) { border-left: 0; padding-left: 4px; }
   .ms:nth-child(n+4) { border-top: 1px solid var(--line); }
-  .log-insights { grid-template-columns: 1fr; }
+  .log-insights { grid-template-columns: minmax(0, 1fr); }
+  .solved { gap: 18px; padding: 20px 16px; }
 }
 @media (max-width: 860px) {
-  .log-top { grid-template-columns: 1fr; }
+  .log-top { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 560px) {
   .daylist { --row: 108px; }
@@ -233,3 +234,18 @@ button.heat-cell.sel { outline: 2px solid var(--ink); outline-offset: 1px; }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; scroll-behavior: auto !important; }
 }
+
+/* Platform filter, and the page before the first solution. */
+.platforms { display: flex; flex-wrap: wrap; gap: 6px; }
+.topics .platforms { margin-bottom: 16px; }
+.platforms a { text-decoration: none; padding: 6px 12px; border: 1px solid transparent; border-radius: 8px; color: var(--soft); font-size: 14px; }
+.platforms a:hover { color: var(--ink); background: var(--raise); }
+.platforms a[aria-current] { color: var(--ink); background: var(--raise); border-color: var(--line-2); }
+.platforms span { color: var(--soft); margin-left: 4px; font-variant-numeric: tabular-nums; }
+/* More than three parts: a list instead of tiles, so it fits beside the ring. */
+.solved-split.many { gap: 6px; min-width: 118px; }
+.solved-split.many li { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding: 5px 12px; white-space: nowrap; }
+.solved-split.many b { font-size: 15px; }
+.nothing { max-width: 34em; padding: 12vh 0; }
+.nothing h1 { font-size: 30px; margin-bottom: 10px; }
+.nothing p { color: var(--soft); font-size: 17px; }

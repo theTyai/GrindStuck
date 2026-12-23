@@ -1,9 +1,9 @@
 import { useState } from 'react';
-import { DIFFICULTIES, colorFor, topicCounts } from '../data';
+import { topicCounts } from '../data';
 
 const SHOWN = 12;
 
-/** "What You're Learning": LeetCode topic tags by how many solved problems carry them. */
+/** "What You're Learning": topics by how many solved problems carry them. */
 export function Learning({ index }) {
   const [all, setAll] = useState(false);
   const topics = topicCounts(index);
@@ -29,11 +29,11 @@ export function Learning({ index }) {
           const strong = i === 0;
           const weak = t.count === least && topics.length > 1;
           return (
-            <li key={t.topic} className={strong ? 'strong' : weak ? 'weak' : ''} title={DIFFICULTIES.map((d) => `${d} ${t.mix[d] ?? 0}`).join(' · ')}>
+            <li key={t.topic} className={strong ? 'strong' : weak ? 'weak' : ''} title={index.levels.list.map((l) => `${l.name} ${t.mix[l.name]}`).join(' · ')}>
               <span className="bar-name">{t.topic}</span>
               <span className="bar-track" aria-hidden="true">
                 <span className="bar-fill" style={{ width: `${(t.count / max) * 100}%` }}>
-                  {DIFFICULTIES.map((d) => (t.mix[d] ? <i key={d} style={{ flexGrow: t.mix[d], background: colorFor(d) }} /> : null))}
+                  {index.levels.list.map((l) => (t.mix[l.name] ? <i key={l.name} style={{ flexGrow: t.mix[l.name], background: l.color }} /> : null))}
                 </span>
               </span>
               <b className="bar-n">{t.count}</b>

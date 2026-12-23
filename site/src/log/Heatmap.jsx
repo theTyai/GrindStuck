@@ -1,6 +1,5 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { LEETCODE_ZONE, resetTime } from '../day.js';
-import { DIFFICULTIES, colorFor } from '../data';
 
 const MONTH = new Intl.DateTimeFormat('en-US', { month: 'short', timeZone: 'UTC' });
 const TIP = new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
@@ -35,7 +34,7 @@ function blocks(first, last) {
  * The base of the page: one block of week columns per month, from the first month with a
  * solve to this month, scrolled to the newest end. Drag, swipe, scroll or use the arrow keys.
  */
-export function Heatmap({ byDate, first, today, timeZone, selected, onPick }) {
+export function Heatmap({ byDate, levels, leetcode, first, today, timeZone, selected, onPick }) {
   const scroller = useRef(null);
   const drag = useRef(null);
   const keyed = useRef(false);
@@ -160,7 +159,7 @@ export function Heatmap({ byDate, first, today, timeZone, selected, onPick }) {
         })}
       </div>
       <div className="heat-foot">
-        <p>{timeZone === LEETCODE_ZONE ? `LeetCode day, resets at ${resetTime()} your time` : `Days counted in ${timeZone.replaceAll('_', ' ')} time`}</p>
+        <p>{timeZone === LEETCODE_ZONE ? `${leetcode ? 'LeetCode day, resets' : 'A new day starts'} at ${resetTime()} your time` : `Days counted in ${timeZone.replaceAll('_', ' ')} time`}</p>
         <p className="heat-legend" aria-hidden="true">
           <span>Less</span>
           {[0, 1, 2, 3, 4].map((l) => <i key={l} className={`heat-cell h${l}`} />)}
@@ -173,7 +172,7 @@ export function Heatmap({ byDate, first, today, timeZone, selected, onPick }) {
           <b>{tipN ? `${tipN} ${tipN === 1 ? 'problem' : 'problems'} solved` : 'No problems solved'}</b>
           {tipDay && (
             <span className="tip-mix">
-              {DIFFICULTIES.map((d) => <span key={d} style={{ color: colorFor(d) }}>{d} {tipDay.mix[d] ?? 0}</span>)}
+              {levels.map((l) => <span key={l.name} style={{ color: l.text }}>{l.short} {tipDay.mix[l.name]}</span>)}
             </span>
           )}
         </div>

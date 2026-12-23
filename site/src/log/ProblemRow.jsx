@@ -1,4 +1,4 @@
-import { colorFor, solutionUrl } from '../data';
+import { PLATFORMS, badgeOf, solutionUrl } from '../data';
 
 const TAGS = 3;
 
@@ -9,9 +9,11 @@ const CodeIcon = () => (
   <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 4 2 8l3.5 4M10.5 4 14 8l-3.5 4" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" /></svg>
 );
 
-/** One problem: number, title, difficulty, its topic tags, and buttons to LeetCode and the solution on GitHub. */
+/** One problem: number, title, difficulty, its topic tags, and buttons to its page and the solution on GitHub. */
 export function ProblemRow({ index, p }) {
   const gh = solutionUrl(index, p);
+  const site = PLATFORMS[p.platform];
+  const badge = badgeOf(p);
   const more = p.topics.length - TAGS;
   return (
     <li className="prow">
@@ -26,9 +28,9 @@ export function ProblemRow({ index, p }) {
           </p>
         )}
       </div>
-      <span className="badge" style={{ '--c': colorFor(p.difficulty) }}>{p.difficulty === 'Medium' ? 'Med.' : p.difficulty}</span>
+      <span className="badge" style={{ '--c': badge.color }} title={badge.title}>{badge.label}</span>
       <span className="prow-links">
-        <a className="btn" href={p.url} target="_blank" rel="noreferrer" aria-label={`${p.title} on LeetCode`}><Out />LeetCode</a>
+        <a className="btn" href={p.url} target="_blank" rel="noreferrer" aria-label={`${p.title} on ${site}`}><Out />{site}</a>
         {gh && <a className="btn gh" href={gh} target="_blank" rel="noreferrer" aria-label={`Solution to ${p.title} on GitHub`}><CodeIcon />{p.langName || 'Code'}</a>}
       </span>
     </li>

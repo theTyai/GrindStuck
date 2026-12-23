@@ -1,7 +1,7 @@
 /**
- * Reads ../leetcode/<number>-<slug>/meta.json and writes the site's data to
- * public/data/index.json: every problem with the days it was solved on.
- * Solve days are LeetCode days, which start at 00:00 UTC. SITE_TIME_ZONE picks another zone.
+ * Reads the meta.json of every problem folder in ../leetcode, ../codeforces and ../codechef and writes the
+ * site's data to public/data/index.json: every problem with the days it was solved on. Any of the three may
+ * be missing. Days start at 00:00 UTC on all of them, as on LeetCode. SITE_TIME_ZONE picks another zone.
  * If a meta.json has no solve times, the folder's git commit dates are used.
  */
 import { execFileSync } from 'node:child_process';
@@ -9,10 +9,11 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { LEETCODE_ZONE, dayIn } from '../src/day.js';
+import { topicNames } from '../src/topics.js';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(here, '../..');
-const SOURCE = join(ROOT, 'leetcode');
+const PLATFORMS = ['leetcode', 'codeforces', 'codechef'];
 const OUT = resolve(here, '../public/data');
 const TIME_ZONE = process.env.SITE_TIME_ZONE || LEETCODE_ZONE;
 
@@ -53,48 +54,62 @@ function branchName() {
   }
 }
 
-if (!existsSync(SOURCE)) {
-  // On Vercel this means "Include files outside of the Root Directory in the Build Step" is off.
-  console.error(`site data: ${SOURCE} not found. The site is built from ../leetcode, so the build needs the whole repository.`);
-  process.exit(1);
+/** The problem's own page, for a meta.json without a link. */
+function pageOf(platform, meta, number) {
+  if (platform === 'codeforces') return `https://codeforces.com/problemset/problem/${String(number).replace(/^(\d+)/, '$1/')}`;
+  if (platform === 'codechef') return `https://www.codechef.com/problems/${number}`;
+  return `https://leetcode.com/problems/${meta.slug}/`;
 }
-const folders = existsSync(SOURCE) ? readdirSync(SOURCE).filter((f) => existsSync(join(SOURCE, f, 'meta.json'))) : [];
+
+const folders = PLATFORMS.flatMap((platform) =>
+  existsSync(join(ROOT, platform))
+    ? readdirSync(join(ROOT, platform)).filter((f) => existsSync(join(ROOT, platform, f, 'meta.json'))).sort().map((folder) => ({ platform, folder }))
+    : [],
+);
+if (!folders.length) {
+  // On Vercel this can also mean "Include files outside of the Root Directory in the Build Step" is off.
+  console.warn(`site data: no solutions in ${ROOT}. The site will say so. If there are some, check that the build gets the whole repository.`);
+}
 
 rmSync(OUT, { recursive: true, force: true });
 mkdirSync(OUT, { recursive: true });
 
 const problems = [];
-for (const folder of folders.sort()) {
-  const dir = join(SOURCE, folder);
+for (const { platform, folder } of folders) {
+  const dir = join(ROOT, platform, folder);
   let meta;
   try {
     meta = JSON.parse(readFileSync(join(dir, 'meta.json'), 'utf8'));
   } catch {
-    console.warn(`skipped ${folder}: meta.json is not valid JSON`);
+    console.warn(`skipped ${platform}/${folder}: meta.json is not valid JSON`);
     continue;
   }
   const file = meta.file && existsSync(join(dir, meta.file)) ? meta.file : readdirSync(dir).find((f) => f.startsWith('solution.'));
   if (!file) {
-    console.warn(`skipped ${folder}: no solution file`);
+    console.warn(`skipped ${platform}/${folder}: no solution file`);
     continue;
   }
   const ext = file.split('.').pop();
-  const number = Number(meta.number ?? meta.id ?? folder.split('-')[0]);
+  // LeetCode numbers its problems. The others have codes: 1296A, FLOW001.
+  const code = folder.split('-')[0];
+  const number = platform === 'leetcode' ? Number(meta.number ?? meta.id ?? code) : (meta.problem ?? code);
   const latest = meta.latest ?? {};
 
   let times = (meta.solves ?? []).map((s) => s.solvedAt).filter(Boolean);
   if (!times.length && latest.solvedAt) times = [latest.solvedAt];
-  if (!times.length) times = gitDates(`leetcode/${folder}`);
+  if (!times.length) times = gitDates(`${platform}/${folder}`);
   times.sort();
 
   problems.push({
+    id: `${platform}:${number}`,
+    platform,
     number,
-    slug: meta.slug ?? folder.replace(/^\d+-/, ''),
+    slug: meta.slug ?? folder.slice(code.length + 1),
     title: meta.title ?? folder,
-    url: meta.url ?? `https://leetcode.com/problems/${meta.slug}/`,
-    difficulty: meta.difficulty ?? 'Unknown',
-    topics: (meta.topics ?? []).map((t) => t.name ?? t),
-    folder: `leetcode/${folder}`,
+    url: meta.url ?? pageOf(platform, meta, number),
+    ...(platform === 'leetcode' ? { difficulty: meta.difficulty ?? 'Unknown' } : { rating: Number(meta.rating) || null }),
+    topics: topicNames(platform, (meta.topics ?? []).map((t) => t.name ?? t)),
+    folder: `${platform}/${folder}`,
     file,
     lang: ext,
     langName: latest.langName ?? ext,
@@ -108,7 +123,7 @@ const index = {
   today: dayIn(new Date(), TIME_ZONE),
   repo: repoName(),
   branch: branchName(),
-  problems: problems.sort((a, b) => (b.solvedAt ?? '').localeCompare(a.solvedAt ?? '') || a.number - b.number),
+  problems: problems.sort((a, b) => (b.solvedAt ?? '').localeCompare(a.solvedAt ?? '') || a.id.localeCompare(b.id, 'en', { numeric: true })),
 };
 writeFileSync(join(OUT, 'index.json'), JSON.stringify(index));
 console.log(`site data: ${problems.length} problems, ${new Set(problems.flatMap((p) => p.days)).size} days, time zone ${TIME_ZONE}`);

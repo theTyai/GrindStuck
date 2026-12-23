@@ -19,7 +19,10 @@ function DayRedirect() {
 }
 
 function Shell() {
-  const { pathname } = useLocation();
+  const { pathname, search } = useLocation();
+  // The picked platform stays picked on the other page.
+  const platform = new URLSearchParams(search).get('platform');
+  const keep = platform ? `?platform=${encodeURIComponent(platform)}` : '';
   useEffect(() => {
     window.scrollTo(0, 0);
   }, [pathname]);
@@ -29,8 +32,8 @@ function Shell() {
       <header className="top">
         <NavLink to="/" className="brand" end>GrindStuck</NavLink>
         <nav aria-label="Pages">
-          <NavLink to="/" end>Log</NavLink>
-          <NavLink to="/topics">Topics</NavLink>
+          <NavLink to={`/${keep}`} end>Log</NavLink>
+          <NavLink to={`/topics${keep}`}>Topics</NavLink>
         </nav>
       </header>
       <main id="main">

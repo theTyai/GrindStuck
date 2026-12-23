@@ -1,5 +1,4 @@
 import { useRef, useState } from 'react';
-import { DIFFICULTIES, colorFor } from '../data';
 import { ProblemRow } from './ProblemRow';
 
 const LONG = new Intl.DateTimeFormat('en-US', { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
@@ -7,8 +6,8 @@ const PER_PAGE = 3;
 
 /** The picked day's questions, three at a time, so the panel keeps its height however busy the day was. */
 export function DayList({ index, date, day }) {
-  // Keyed by date, so another day starts on its first page.
-  return <DayPages key={date} index={index} date={date} day={day} />;
+  // Keyed by date and platform, so another choice starts on its first page.
+  return <DayPages key={`${date} ${index.platform}`} index={index} date={date} day={day} />;
 }
 
 function DayPages({ index, date, day }) {
@@ -36,7 +35,7 @@ function DayPages({ index, date, day }) {
           <h2 id="daylist-h">{LONG.format(new Date(`${date}T00:00:00Z`))}</h2>
           <p className="day-sum">
             <b>{n}</b> {n === 1 ? 'problem' : 'problems'} solved
-            {day && DIFFICULTIES.map((d) => (day.mix[d] ? <span key={d} className="pill" style={{ color: colorFor(d) }}>{day.mix[d]} {d === 'Medium' ? 'Med.' : d}</span> : null))}
+            {day && index.levels.list.map((l) => (day.mix[l.name] ? <span key={l.name} className="pill" style={{ color: l.text }}>{day.mix[l.name]} {l.short}</span> : null))}
           </p>
         </div>
         {many && (
@@ -65,7 +64,7 @@ function DayPages({ index, date, day }) {
         >
           {pages.map((ps, i) => (
             <ol key={i} className="rows" start={i * PER_PAGE + 1} inert={i !== page}>
-              {ps.map((p) => <ProblemRow key={p.number} index={index} p={p} />)}
+              {ps.map((p) => <ProblemRow key={p.id} index={index} p={p} />)}
             </ol>
           ))}
         </div>
